@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:35:43.742731+00:00",
+  "updated_at": "2026-11-28T23:40:43.218672+00:00",
   "football": [
     {
       "home": "FC Groningen",
@@ -726,8 +726,8 @@
       "away": "New England Revolution",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-      "status": "90'+5'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "1–0",
       "date": "2026-11-28T21:30Z",
       "league": "usa.1",
@@ -738,7 +738,7 @@
       "away": "Independiente",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-      "status": "35'",
+      "status": "40'",
       "state": "in",
       "score": "0–0",
       "date": "2026-11-28T23:00Z",
@@ -1436,14 +1436,6 @@
       "category": "World"
     },
     {
-      "title": "Israeli soldiers kill Palestinian man near Nablus, occupied West Bank - Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3FmVFpMaEkyUnhwNV9tenB4SExYa0xWR0VtUndNdjJxMjk3SEVOQkJjNVFKVjFwTWxnQzctbUdMNkFCUVh4d1lveHpSOFBVOHRWbjV5cTVPbjBQREZFOGw0NXJMMHFfU1Q1SmRBZTFldEJjY1NkdkdnLVNkejV2Z2VIOHExMGk4SlpwajBvODRhc3FCakRqMHg1M3NrSzRVTGNONG94SXhDMGQ1bVpBSmMtbWs4Ump6MVM4UmV6eXVUQzg?oc=5",
-      "source": "Middle East Eye",
-      "date": "Sat, 28 Nov 2026 20:25",
-      "published_at": "2026-11-28T20:25:00+00:00",
-      "category": "Middle East"
-    },
-    {
       "title": "Jeff Minick: Fighting pessimism by focusing on America's beautiful lilies - 1819 News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcElrNjNuTzlJQWZPTjRnYllRUDY0Z2hiX0JUY3VZeHhFQW94X29KNm5MVjlKbk9Id2o4dHFWM092QnRWdWFOLVhwUkdBLXBLUXprem5MMEhYLTY5Y2xXaTZOeTlybER5SmgxX0lUdU90WW5iTWRJWXNRUUs2TnEzTDB4Rm03X2dCckZCZVF5RmZHeUdMeUM0Y2NPSkZYUVFnRmc?oc=5",
       "source": "1819 News",
@@ -1458,6 +1450,14 @@
       "date": "Sat, 28 Nov 2026 20:00",
       "published_at": "2026-11-28T20:00:00+00:00",
       "category": "World"
+    },
+    {
+      "title": "Tens of thousands rally in Georgia for EU - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWRXOHAyU2d6TmFNWDdZODlCRXQyRzFkYXpjWUNxTGdhSW1hZlVOYktGVndldnhlZVFZWkZSVVBsQXhEdXpoeHE5X3JjcDF5WFVaeDNicDI5dUxmZGZ6WUlZSzR0SzVUaXh1RUF0R1Yyb2o4UEtVMW1wM2hhalVXTGhmaG16U2M?oc=5",
+      "source": "Arab News",
+      "date": "Sat, 28 Nov 2026 19:33",
+      "published_at": "2026-11-28T19:33:37+00:00",
+      "category": "Europe"
     },
     {
       "title": "Netanyahu offers to step down - and let Eisenkot rule first - Sky News",
@@ -1476,28 +1476,12 @@
       "category": "Nigeria"
     },
     {
-      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUVuQlFuR2J0eVlYRVBqSmFtT1ppQS15YnRKRDdnV0txN1JEb1p0dFlseDFKMUp1TF9paFJzV3ViTEVQS0VDcy1LS2JiOWI4aVNDemhzZ196MnBYck01MkQ3SkhmcjVOOFNNNVIzU05LdmIzTE1QT3A3cEZ4QkY1Uy0wd2ZUdUh4VUUtcFFrN2VaWkxBSjN4anlhVUsyQTljendTbjVRT0NjeC0tVWFoTmdkV2F2VkpKb2RUcnlaY3pIbkV2RTlR?oc=5",
-      "source": "The Guardian",
-      "date": "Sat, 28 Nov 2026 19:16",
-      "published_at": "2026-11-28T19:16:00+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "It's a Wonderful Life's Karolyn Grimes, 86, returns to the spotlight for new biopic - Daily Express US",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUYzT2tUNzJNMEFvcG5YZGZmcUZBZzBXUFpBRFhwMmhkeUZidVd6V2FqVXN4bHYtcTBkTGRpLUhOcFZOS2ltMnYzc2E5dFEwdUN4dm1rUkFNUEppY0kzeERqeTV0YjBlUVBpSmxNNnhHVER2NXhJaEM0ODdaQWRWTi0zWE9tRW9OazVXTWhKLWtKVGl6SnVFSVdwRGVkV0hiU0MxZGpR0gGmAUFVX3lxTE9RRjNPa1Q3Mk0wQW9wblhkZmZxRkFnMFdQWkFEWHAyaGR5RmJ1V3pXYWpVc3hsdi1xMGRMZGktSE5wVk5LaW0ydjNzYTl0UTB1Q3h2bWtSQU1QSmljSTN4RGp5NXRiMGVRUGlKbE02eEdURHY1eEloQzQ4N1pBZFZOLTNYT21Fb05rNVdNaEota0pUaXpKdUVJV3BEZWRXSGJTQzFkalE?oc=5",
       "source": "Daily Express US",
       "date": "Sat, 28 Nov 2026 19:10",
       "published_at": "2026-11-28T19:10:48+00:00",
       "category": "Entertainment"
-    },
-    {
-      "title": "Dell Technologies (DELL) Pauses AI Server Shipments To Southeast Asia - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0V5Wlk1Q3I5TmxmdU90MUQwRG13eXBDUmZpOFBaZjFzYkV1d0doUUc1OVVuU1Frb0E0MXNzdktJNGVCSVUtZ3lIc2htOU5MMG9HR2RrTVRiVnpxTXJBYkNDdDN0S3otYUxoLWZHV2FwSjRWNU5oM3VGUnp2SjRVTmx1eVFrSDJ5NWdVc2dMWUE0bjRkVTJ5X0tCek0?oc=5",
-      "source": "Yahoo Finance",
-      "date": "Sat, 28 Nov 2026 19:07",
-      "published_at": "2026-11-28T19:07:14+00:00",
-      "category": "Asia"
     },
     {
       "title": "Phil Taylor reveals why he was 'dreading' his return before announcing retirement from competitive darts - The Times of India",
@@ -1516,12 +1500,12 @@
       "category": "America"
     },
     {
-      "title": "Women’s Asian Champions Trophy 2026: India beat China to claim a record fourth crown - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5",
-      "source": "Olympics",
-      "date": "Sat, 28 Nov 2026 18:12",
-      "published_at": "2026-11-28T18:12:00+00:00",
-      "category": "Asia"
+      "title": "Abiodun mourns Senator Adebule, says Nigeria has lost a distinguished voice - Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR2dzUjlUTFhpMVZjT1A0UkpHVFBSWnVNbDF1anhfXzMzUDU2YWRJNERxdy00LU4xR01rNGY5a1FSVzZrQTFRcEpRS3hEcUxUSzFGOGZCbkl2OTBGXzV3Skxwc1lQamNMTmVHZG1KZFVDV0pJcFc3RGNSM1FBamJkOFVEcGswVzU5WTU0WUJDU25Ybl9SNGxXdV9OZ0NMM1pBX0FwYW1IYWJRT1lVUWhjbWJpREV5WVJZTlBNTGUyZw?oc=5",
+      "source": "Premium Times Nigeria",
+      "date": "Sat, 28 Nov 2026 18:55",
+      "published_at": "2026-11-28T18:55:18+00:00",
+      "category": "Nigeria"
     },
     {
       "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike - Al Jazeera",
@@ -1548,12 +1532,12 @@
       "category": "World"
     },
     {
-      "title": "France, UK and six other countries call for Palestinian elections in early 2027 - Al Arabiya English",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbVJQY0NjYXAyNGM1Y2R1RlFpcDRqVW1PVXVLaFlFU2RCYXlBWTVyTHdEeEg5aF9sMVBYTXdoVFQ1eUdpOFBheWIwZDNNdUlUOExTR1ZvdUs2T29mQk13UUJONGUxdElXRlBndUZsd2Z5akNhVFpldTJlb0hWei1KNlRJUXoyOEltQ3RCc3dfZWk3SGZiSHlETzBjYnlMLTlzd1FiLVlhaTJGNTFFWmZ3SHNFVktrMEI5alRha1hKWUwwS0ZxdGU3OTFGN3JEZE4ySXfSAdcBQVVfeXFMT0JZeERwd3lPMlpPcERKdklnT3hHRm8wOUZZeDRMbEdZcXNYSDNaWWVwdjIzTjR3NzZNSENkMDVrR0gwTEViLWlQSlRXNDFPU1ZNbElUOUMyb0VSTVY4NC1VMmFGbUllU0FzVmN6WVRiNDlVR1RQaWdhQ09ZNmV5bS1fTUxubndnZkdMczZ2LUV2Qzh0VkhrcGtxb3l0LXhtU0dISkFuVGFYUFlRenFRckRVVGFaLU9ZYnFrSGFXc1VILXJCWS0tbWZ2MzhFYjdpcDc3dnJ0TVE?oc=5",
-      "source": "Al Arabiya English",
-      "date": "Sat, 28 Nov 2026 17:46",
-      "published_at": "2026-11-28T17:46:00+00:00",
-      "category": "Middle East"
+      "title": "What is the outlook ahead? - Tehran Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51akRZX3prLVhuNXJkb1c5ZlpFeG1hLTNHUkdrbWh3dGl4amgxNDVmTmgxcDRNUVhzcldiWHg3MWxDS19aLUNnMFdVY2pWWTNMSkNwVW5pOGZxcmdoVXRzYUhEcTNEalRWV2hGOWZNTGo5Ums?oc=5",
+      "source": "Tehran Times",
+      "date": "Sat, 28 Nov 2026 17:47",
+      "published_at": "2026-11-28T17:47:37+00:00",
+      "category": "Politics"
     },
     {
       "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports - CBC",
@@ -1804,20 +1788,12 @@
       "category": "America"
     },
     {
-      "title": "Iran war live: Trump reiterates hope of a ‘permanent’ deal with Iran - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-      "source": "Arabian Business",
-      "date": "Sat, 28 Nov 2026 13:39",
-      "published_at": "2026-11-28T13:39:56+00:00",
-      "category": "Middle East"
-    },
-    {
-      "title": "Nigeria's Central Bank Targets Repo and OIS Markets by Early 2027 - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnRVekJtcGdpMThLdXBHT1JFVUF1ZExYMzZkdHVfR1JaX3RjMEJBQTFNNmphVlBlYTRfa01taDFCY3JYMGQ1SHp6NEdfbll0c1QxMnNnSzd4cDV4ckRieGJSc2JJdktzRV9jNGNYT1Bkc0ExYXhtTlZIc2JXZlBJMWpMS0tMUmtzZXl4UzhSX0NzQQ?oc=5",
-      "source": "Briefs Finance",
-      "date": "Sat, 28 Nov 2026 13:30",
-      "published_at": "2026-11-28T13:30:00+00:00",
-      "category": "Nigeria"
+      "title": "Steep Decline of Trust in International Relations Must Lead to Urgent Remedial Actions - Countercurrents",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0NieE05RWt1X3BJaW5HV3VMODRWY0lRUU9veVRYTFZIaEg4emlWMldXVERLZk1yYmxSUmhMcEplb1JKMUE3cHVtU3ItdmY4Ui1PY01mVXNFbm9uODVXT21od1hKMFlXYXExZm5EQVRoWThXUFA0ZkNEdWpwT3RfWXFvc0xpeWRvYVFaMG9TaGR1V0V1VGY5bzdxYmJTdFZVN21fWXBXMWtaS2ZTVmZib1FlV0EzWWJFcU5vYjlZc3M?oc=5",
+      "source": "Countercurrents",
+      "date": "Sat, 28 Nov 2026 13:31",
+      "published_at": "2026-11-28T13:31:46+00:00",
+      "category": "Politics"
     },
     {
       "title": "'Northern Mineral Resources Can Rescue Nigeria From Debt' - analyst reveals Watch Full Interview: https://youtu.be/pOM5iKpI6ZI #trusttvnews #insidethenorth #mining #northernigeria - Instagram",
@@ -1868,14 +1844,6 @@
       "category": "Business"
     },
     {
-      "title": "Secretary General in Ukraine: justice, accountability framework, reforms on the ground – the Council of Europe delivers - www.coe.int",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3hLTkJvcmxzejQ4TWRuOThxNk9VbkZ3X2I5TFJ6Y2l3NGZyUEJ3YnBSNDRZaEhsdUVDd0FBaWs2Z0l3b0U1eXpXbjlnRXpCYmZQZDRQNXJVVkNCY3ROMk14N0VTRDNBWW5paENEQVFYdWxrajZ0RHV2ZVBfZE5WaWxoNjF2aldhNjhNNXhDNk1ydm16Ml9PQ0xkQUZJRWI4Q0pqcWhQWkF4cDgyR1ZuTERmUWV3aWV4SzAycU1fNXlJVWVIM0dsTlpLSXFUVlVmODB0bXY3bV9PX3NDbDAtLVlB?oc=5",
-      "source": "www.coe.int",
-      "date": "Sat, 28 Nov 2026 12:24",
-      "published_at": "2026-11-28T12:24:11+00:00",
-      "category": "Europe"
-    },
-    {
       "title": "GB defeat Germany for first Davis Cup semi in seven years - Davis Cup - The World Cup of Tennis - Davis Cup",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tOGdTY2hlVVJRdnlabGNpRnZtYVhPLVYxU21NU0lCWllhREd6Ui1sUUgwQmEwWXFjak5uUGU1NzdIdXlRdEVqZS12UjQwajhxNEwtYk5VQjl4NmRtSlRTMA?oc=5",
       "source": "Davis Cup",
@@ -1892,6 +1860,14 @@
       "category": "Entertainment"
     },
     {
+      "title": "Secretary General in Ukraine: justice, accountability framework, reforms on the ground – the Council of Europe delivers - Council of Europe",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanRIRmlVRTZjWXdTWVlKNWVvbW1nQjJ1YVY1N3RZRmlKd215STlKTkM0b2RtMnFZdTZWZmxMaDMzSG8zSk13Rk9qQm84a2VkUVp0dlpZRUhzeV9DTHZGRDdhbV9hZURrdXhneDhXV1N3MGdHcTFaZmw2WE5hYW9zWEdQbjBHRTd4UWYxenBvbTRPbW1aelBRTXpaQkV3NV83bDRVc29HZGM4NEZ0TUFxY2pmWVR6Nkk4SFdFYW1ucllpajJweXVHZThtdUlaMmpCNFU2WlVlNVZuc2R5M0RBOHhKMDNRZmc5QnlNdg?oc=5",
+      "source": "Council of Europe",
+      "date": "Sat, 28 Nov 2026 11:30",
+      "published_at": "2026-11-28T11:30:37+00:00",
+      "category": "Europe"
+    },
+    {
       "title": "Olympic gold medallist finally becomes world champion at second attempt - DAZN",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDVlZElpOEtxR0VXVDRPSDFILTI5M1d4WEU3Z0xLWEFqekdWWTI3SE9tRW5kZmV1bDRVZmZreFloMklWeWdKYnZkZEVESG1ZV2JrVjB0QlVrVzhIYXBrT3QxeXFHNHdNNEJWNHVsR0s5RHRCLXZEdkc4cHNWSG13dmJlRTNVWUlPR3R1TzN2bGMtT19sdldZSFVKaGRfQWx2TGxSMWlndS1UeHA4OWhVTXM4RW1qa29TMUtLQw?oc=5",
       "source": "DAZN",
@@ -1906,6 +1882,14 @@
       "date": "Sat, 28 Nov 2026 11:00",
       "published_at": "2026-11-28T11:00:00+00:00",
       "category": "Europe"
+    },
+    {
+      "title": "War in the Middle East: Surge of violence in occupied West Bank - France 24",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZTkwYkt1RHc0NVRNT2g5TjI0eXNCNHdxcmtydmFFR2lHZ0NHRDlIbFEySjZRVzVRR0hqc1NjWENzbDJ1eThWM1k3UVdYMWV5cGVSZDAyNWI3bXBoeGZ0bkYyZXpoT1ZtT0kxMTE2c2NDQlYyWldrWmNjM3ZrWmZQWVczM1MwQQ?oc=5",
+      "source": "France 24",
+      "date": "Sat, 28 Nov 2026 10:04",
+      "published_at": "2026-11-28T10:04:44+00:00",
+      "category": "Middle East"
     },
     {
       "title": "Nigeria's Maria Wophill named Woman of the Year - worldathletics.org",
@@ -1972,14 +1956,6 @@
       "category": "Asia"
     },
     {
-      "title": "Football, politics and dark past: How Germany’s far right recruited World Cup winner - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43czdYYllkdE5sdzdqZTZMNGF0Z1VuZm81U2hxbzRKbU1HbTBMNF9YLWlaalplZ2poV1pVU1JENlMzVHk5MWNPYWNIZFN3dEcyOGxjampfX0Uxc2h0UHc?oc=5",
-      "source": "Ynetnews",
-      "date": "Sat, 28 Nov 2026 09:36",
-      "published_at": "2026-11-28T09:36:52+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "The view from Germany: a German degree should lead to a German career - The PIE News",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rRTB6MXptdWlfc1FwMGVlSy1yWFp6OWhTbXFtU3k0SU9nQVBFdmZKUzhKZWhZM0Z6eTFsYmtrbkZEOTljbXlSWURTTWo2MXZHZjZ6WG9HdUNtMGVGQlN3d05MV3VyUmU0OF9CdjdBa1pyaFU4aHNhN0Zn?oc=5",
       "source": "The PIE News",
@@ -1996,6 +1972,14 @@
       "category": "Europe"
     },
     {
+      "title": "Morning update - Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHRkVDY4MzQ3SU9tOEF0R1FfcHh1MXV2dE9RSEFERThFaTBJZ3JPLXFia3dkVmZ2dDE0d3NTMjdFTjBhZGVsWGpDQUwzR3AwR3ZSdEFUSUlVX3ZaNlllMjk2NzE5akJ1SnU3OFoyVnVFaThVTUxzT3NJYkdYMWhGeg?oc=5",
+      "source": "Middle East Eye",
+      "date": "Sat, 28 Nov 2026 07:58",
+      "published_at": "2026-11-28T07:58:00+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "Competitive Coexistence: Quad, APEC, ASEAN and the changing dynamics of global power - Open Magazine",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXMzU212WDJZbEJHemhreFRWMlVQdTBUWmJ3b293d1hGdEVXWGd3U2Fma2h5S1lUWUZwS2I2bkxpNnNodndQbF95ZkotTkVHQVV5OWY1eklvQjJRV1lsV0xtQkRPTVdUUmt0cFFrTUdCRU1kZHRzajRXd2M2M2swNVNMNzNDc0FIN3p4eWZyR3g1UHIta09heTVFd3R4S3lKMmVwY0hHQ1lmbDloM2VQeWRTZm9yWkxi?oc=5",
       "source": "Open Magazine",
@@ -2004,12 +1988,28 @@
       "category": "Politics"
     },
     {
+      "title": "The Women’s Asian Champions Trophy 2026 witnessed another exciting and action-packed day of hockey - Fédération Internationale de Hockey",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0g0LTgzVGQzWm5BMTNQdGhZWldsc2xMNWJvOUdvc1ItcC10RUs1NHUtSVdqNDM2QUh3MFdyVlRyRDJmSUZSUjZZNmhwXzVZVTl0Wi1pckYyMjE4Z25TUFVXMjFrSG5QSmotMnF1cXh2RW5HTmdaV3huWTlmT2hNSFZXbHpNTHYzWVN2SW5iWUo4a2kxQUtUQmxhb0daUnJ5M3JJc0JhTXUzQVdjWVBBLWEyNDQxa3NmanNLMnRKM2E2c0k?oc=5",
+      "source": "Fédération Internationale de Hockey",
+      "date": "Sat, 28 Nov 2026 07:26",
+      "published_at": "2026-11-28T07:26:48+00:00",
+      "category": "Asia"
+    },
+    {
       "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUxzSTdGSzlyTTZZT2F4VkNKZXNnVzlfa045MlBSNnV5NWJVV3NsMDZUODEzbndqRXl2ZVpFQzJIbXh2OEM5cU9EaE1KX0I5cDM1QTlTeEUwWEZVOHB5T3BtSmtpZzhGMGlxeEc1al9DMHNFT1JJeC15Sk5mWnZVYnB1aVdPR2lpbnlZVk1JUUltMzJYTms4cGpvdG84Y3JEQVJKc3ZYb9IBpwFBVV95cUxQLUxzSTdGSzlyTTZZT2F4VkNKZXNnVzlfa045MlBSNnV5NWJVV3NsMDZUODEzbndqRXl2ZVpFQzJIbXh2OEM5cU9EaE1KX0I5cDM1QTlTeEUwWEZVOHB5T3BtSmtpZzhGMGlxeEc1al9DMHNFT1JJeC15Sk5mWnZVYnB1aVdPR2lpbnlZVk1JUUltMzJYTms4cGpvdG84Y3JEQVJKc3ZYbw?oc=5",
       "source": "Al Jazeera",
       "date": "Sat, 28 Nov 2026 07:23",
       "published_at": "2026-11-28T07:23:08+00:00",
       "category": "Africa"
+    },
+    {
+      "title": "Global politics is surrendered to the algorithm in search of the youth vote… and tries to master it - Diari ARA",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3RhZUgycUJSdHU2WEVOSS10dU5fWGtvallPVmRBdTN3S21SQTd0VjlVN1p3MjJfUkVaSHgtRmFadVNEdjB5aXZnbk5fSnhpLUZxOFpiTzVWZVNROTNsTEc1bDRhVUZFTV9uX0tzU3dza1RfeGVKd0d5VE91VC1lNGppMS1sMnpfcFo5RWNXdmJrckRUVnI1bzFLM1ZxREMtYkpQVGFkN1hiUEtHZlZPTkY3ai1RMXViVlJoQmVyc1ozaXFTZHluWHo4MVhaWl9TOU4wWl9uc2hRblZqR213?oc=5",
+      "source": "Diari ARA",
+      "date": "Sat, 28 Nov 2026 07:07",
+      "published_at": "2026-11-28T07:07:52+00:00",
+      "category": "Politics"
     },
     {
       "title": "Trump’s tariffs have become America’s new normal - Al Jazeera",
@@ -2060,6 +2060,14 @@
       "category": "Business"
     },
     {
+      "title": "Iran Update, November 27, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWp4TXJLZ1puOXhGOU8zUTNhX3dSZXhRMTQ0SzI3aTJjRUV5cFJ1RVJkQVJsUHVhSTh3OExHeEdLSGl6NFZLa1RiNDdrTDU2SkhrdUtJQUxmcm5WLWVwMS1feVIxdE9DMmFDMmpSM05tc2tIa2J4dy1uazJjUjRPNVBXRk50QQ?oc=5",
+      "source": "Institute for the Study of War",
+      "date": "Sat, 28 Nov 2026 04:52",
+      "published_at": "2026-11-28T04:52:21+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "We are rewriting Nigeria’s international sports strategy through science — NSC - The Guardian Nigeria News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjFVRWhoTFptWk5lZXpRR04tVVQ4NVlUS1VySjZkUTA1blZJVGhzTWNEM2NTSnh2V0x2VUlXb3VCYnYwNVhLbGpMRWxhbnRwbWQ2dk5aR0lsSXl5eTFxbU9GYk9JcFg1YXQ5djJOUXJfRHdJOXZGLWxqZjM5c1F5NHNpUHhDam9GNDZRSExUUjdkemN0SG1aRnZreG5MbS1idVkxVw?oc=5",
       "source": "The Guardian Nigeria News",
@@ -2090,14 +2098,6 @@
       "date": "Fri, 27 Nov 2026 21:24",
       "published_at": "2026-11-27T21:24:10+00:00",
       "category": "Asia"
-    },
-    {
-      "title": "Geopolitics of East Med redefined: Türkiye-Libya agreement | Daily Sabah - Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0txaTltem42bjdxa2Vld2ZKdXRTYUdsV0lxSmRLSS1YM2kxU1JYQkZrZVJ4MDhZSm5hQVA1VnJEUkxRcUh2NmxfMzYyM0JpeFljWjhlZTd4RVdkR1Q1bUlyUm9fdmN5MVdubS14Z2ZicDhjaTZpYTJvc1lfbW5LUHdhSkNmc2owbTU1aHV6anlYU1RfTjBrQUJYWjJXR3JmY3l4ZkdHNNIBpwFBVV95cUxNd0txaTltem42bjdxa2Vld2ZKdXRTYUdsV0lxSmRLSS1YM2kxU1JYQkZrZVJ4MDhZSm5hQVA1VnJEUkxRcUh2NmxfMzYyM0JpeFljWjhlZTd4RVdkR1Q1bUlyUm9fdmN5MVdubS14Z2ZicDhjaTZpYTJvc1lfbW5LUHdhSkNmc2owbTU1aHV6anlYU1RfTjBrQUJYWjJXR3JmY3l4ZkdHNA?oc=5",
-      "source": "Daily Sabah",
-      "date": "Fri, 27 Nov 2026 21:05",
-      "published_at": "2026-11-27T21:05:00+00:00",
-      "category": "Politics"
     },
     {
       "title": "Trump's new tariffs aim to prise global trade from China's grip - Japan Today",
@@ -2138,6 +2138,14 @@
       "date": "Fri, 27 Nov 2026 18:31",
       "published_at": "2026-11-27T18:31:00+00:00",
       "category": "Business"
+    },
+    {
+      "title": "IIEA tribute to Pádraig Murphy - IIEA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85REIyQVBjc0dkdzVoRnVtTlR4Vk1DOTZsY2cxVkw4TV9sdTlUeGNicklZVlBicXhTNXRaaHlmOHh1Q0ZYYnd6aHp1MzRkY1VWcDdYQy1Xd0UtRWNURFQyTTBzTDJYWWtEa3V5TW92Z2lUSHF5?oc=5",
+      "source": "IIEA",
+      "date": "Fri, 27 Nov 2026 18:30",
+      "published_at": "2026-11-27T18:30:59+00:00",
+      "category": "Politics"
     },
     {
       "title": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough - BBC",
@@ -2188,20 +2196,20 @@
       "category": "Sports"
     },
     {
-      "title": "News in brief: European Commission adopts revised taxonomy criteria - Responsible Investor",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFlyV1F4UlU5QkVmOW9ndkZMU1FfWFFTMGlDb2p0SHlaeHpFRHAyeFRqOFhleTk0X1NiZGJhc2NJZldGZlZjUE80MGd5NzM5OWdPYkhXVmp4WGxCX0RnN25KbkF2Tjk5SGg4TDkzcVJsLU1VNlVUeE9XWFJ3dmJxMDNnVUp1S1h4alpNa3VQSjNTSHQ1WVRhdVNvQ1h5RWx4NHZHbFQ5OA?oc=5",
-      "source": "Responsible Investor",
-      "date": "Fri, 27 Nov 2026 15:44",
-      "published_at": "2026-11-27T15:44:38+00:00",
-      "category": "Europe"
+      "title": "The future of global security: New threats, new rules - Harvard Kennedy School",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHF2cmIwZW96QjRBQU5RYnBpY09mVlZiVXlNalotMXhjYUhfNHl0OUlMemI2Q2JSVDVzY1NoNm1sVTEtYkhaRm50RU0tVzJVVl9Wc1ZOSGdDUWRzbkVDREY4MGlXOHZ3TnRTbG5VZ2RJNXpoN3hJeXBDQWQ4dElQanZhMEZSdmRNQ0pyU042SVVaVDNk?oc=5",
+      "source": "Harvard Kennedy School",
+      "date": "Fri, 27 Nov 2026 13:12",
+      "published_at": "2026-11-27T13:12:09+00:00",
+      "category": "Politics"
     },
     {
-      "title": "How should Britain pursue closer relations with the EU? - Britain’s World",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0U3ZqdHY2QU8xZ180ejgxU1J6Vnh2V3ZVeEZfdHpEdHdWcXVwOXJ6YnN4Q3VIUE1TUnBXOHo3MlQzTENDNHlXZXZ3SFBxZHoyaC1tb0VjbzRhWU5CNTlPUVJEVDY?oc=5",
-      "source": "Britain’s World",
-      "date": "Fri, 27 Nov 2026 14:15",
-      "published_at": "2026-11-27T14:15:14+00:00",
-      "category": "Politics"
+      "title": "South Africa next on IFC’s risk-transfer map, then Turkey and Asia - 9fin",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yOUpraWJhNXpBejRKQUJzSlgwTDFFQkdEMWhQallPaEZXWjd4amNIWnBReHc5MG1sWENRWmhINEd4RU5zTnQxWjNPS0Y3c2t0WHdKby01UzVqTU80c0FmdjBLMVFwRlJNOUE?oc=5",
+      "source": "9fin",
+      "date": "Fri, 27 Nov 2026 11:39",
+      "published_at": "2026-11-27T11:39:47+00:00",
+      "category": "Asia"
     },
     {
       "title": "Vision Bank opens in Abu Dhabi, targets global businesses - Gulf News",
@@ -2266,14 +2274,6 @@
       "date": "Fri, 27 Nov 2026 06:00",
       "published_at": "2026-11-27T06:00:00+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Emin Alper explains the meaning behind his film 'Salvation' - Al Majalla",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlo1dkJOUHN6RWFnUHJJbkhxcV9mZDJGSnc2NUdaVnB3OTcwXzktemZfU042VUkzX04xb3FQRUpYMl9SVDVrTVE2VmxKLUY3cWtKTzBURktlaFNfd1IyUmdUZlBoTThYTDJJLVdlTnhhVU4yMzE2UGJHWWphVzVQTXI4YkRzMjR3MW5aNk0weVY4Uk1UbWhTLXJvRnM0OTJfaVljVEQwUTMydkQ0Y2VjLQ?oc=5",
-      "source": "Al Majalla",
-      "date": "Fri, 27 Nov 2026 03:49",
-      "published_at": "2026-11-27T03:49:33+00:00",
-      "category": "Politics"
     },
     {
       "title": "Singapore Budget 2024: Initiatives and support measures to help businesses thrive - Singapore Economic Development Board (EDB)",
