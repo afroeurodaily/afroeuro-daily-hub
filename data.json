@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:45:46.111056+00:00",
+  "updated_at": "2026-11-28T19:50:44.285006+00:00",
   "football": [
     {
       "home": "FC Groningen",
@@ -594,7 +594,7 @@
       "away": "Alverca",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "status": "80'",
+      "status": "85'",
       "state": "in",
       "score": "0–2",
       "date": "2026-11-28T18:00Z",
@@ -606,7 +606,7 @@
       "away": "Colombe Sportiv Du Dja Et Lobo",
       "home_logo": "",
       "away_logo": "",
-      "status": "45'",
+      "status": "HT",
       "state": "in",
       "score": "1–0",
       "date": "2026-11-28T19:00Z",
@@ -618,9 +618,9 @@
       "away": "San Jose Earthquakes",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-      "status": "5'",
+      "status": "10'",
       "state": "in",
-      "score": "0–0",
+      "score": "1–0",
       "date": "2026-11-28T19:30Z",
       "league": "usa.1",
       "league_name": "MLS"
@@ -630,9 +630,9 @@
       "away": "Genoa",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "3'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-11-28T19:45Z",
       "league": "ita.1",
       "league_name": "Serie A"
@@ -642,9 +642,9 @@
       "away": "Strasbourg",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "1'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-11-28T19:45Z",
       "league": "fra.1",
       "league_name": "Ligue 1"
@@ -654,9 +654,9 @@
       "away": "Lille",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "5'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-11-28T19:45Z",
       "league": "fra.1",
       "league_name": "Ligue 1"
@@ -666,9 +666,9 @@
       "away": "Troyes",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "5'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-11-28T19:45Z",
       "league": "fra.1",
       "league_name": "Ligue 1"
@@ -678,9 +678,9 @@
       "away": "Lorient",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "5'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-11-28T19:45Z",
       "league": "fra.1",
       "league_name": "Ligue 1"
@@ -1348,22 +1348,6 @@
   ],
   "news": [
     {
-      "title": "Netanyahu offers to step down - and let Eisenkot rule first - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDhxTVFuRWkzbUhlMXZqOFZCelVjZmZpWHRuMDhRamc3bHNRWFZfWE1kMFBaRnJMaV9EM0tTZzJCcXRhMGVoR05vbXF1bF94Wk0yNzlBcTF4VjBtd1dlTTZ0ZXVTUVBhb0k0bHhKVjExOTlvZXlOZVQ2dFIzdmpvc3dGcU5seXk2MXJBT1cxZmJYWFl4dUZUUQ?oc=5",
-      "source": "Sky News",
-      "date": "Sat, 28 Nov 2026 19:33",
-      "published_at": "2026-11-28T19:33:34+00:00",
-      "category": "World"
-    },
-    {
-      "title": "Sam Burns' family story: How parents Todd and Beth's college football backgrounds, his childhood backyard - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxObk41dm1raVk1b1M4VUR4VURsU0ZhNTRlNVVGZmNrdjlIWjlNanFxd0pYWDdGZDRJRjJvNG1pMVBQcGZrWThncDRQbWxWUWJIeEdBN1JvV1A5d2h0ZnFMNTEtZ0pmVjMtd19fOW1oTmdjR0JSeUZaSTdEMVE4dmdBYVhKU01lMFJlWlVTUFpPZFVFZldFX3hxSmJzQWQxTDk2b2l3UmdUNG4yeWpsSWFkVWt3QTNIVm5ISGRqOEllczE3WmV5UFZadDNZbWtCQVhGbEJ3WkswNDF6c19ESjRNdWlDNkpmYXN6MnZQckVTWFI0V2RyZ0tBUy1hMGhwR3J2WU84SVRLOVp4TXhWdFlCNnJNOEx4cnRodG13WGZNY3loUnBaVEpORV81OGRyMFZWUEp6X0FpbWdEZTVyUWZNTWR0R1hoQTB3dEFlSS1jeFN4NXZ6WUd5dmQ1Ung4NGtJRXo3WWRsRkpxU3JwY3ljUS1iUTRIeFQ4SWFnd2sxcFgwRDdjVDhN0gGMA0FVX3lxTE1zSW9pUFhHeUMyOUFxbUE5aG43VEFkSUI1MlVuZV9fNlRDMndqNkk2OWRCR21wM2R4MkNKVFgtNjI5UWtVSExpSHpUUWhRUHFObl9zbVJ0NFZlRXhLeDh4bmNVTUltcVFJelJVLUFoVUVGbWRfc3pCNVRSWnRQY2JOS0huRWRud29GcVlZd3JiZmNhNnZ5NW5UMUlTZ0FfM3hGWm5fVFBGQnBVMDlMbWhacGV0SjdYQldkTHgxLWZMSDVBRWN2SFlfTjhFWW9xbjdPeWNwSVBhMUhFTzFrdWpONlVSM3p2cjJncTZLQlBCT1dEUmJfUzU4V2xVc2phVmxhVWVONEhvSmtibk54dTZpV3JLU1R6SmlNRHJBWDVYTkJKNWZMREpHZ1IzSXJUbnhsTGZGMjFORGVYYUtVVm83ZHdYMkJCV01LMElLVGlQbDBVNEREV3Y1VHBwb2RvMzZEWS1WQkktS0w2eS1XblFoMDJMMHgyZF9aLTduVjNJb1FCOUZVN1RHV1ZpTA?oc=5",
-      "source": "The Times of India",
-      "date": "Sat, 28 Nov 2026 19:30",
-      "published_at": "2026-11-28T19:30:00+00:00",
-      "category": "Sports"
-    },
-    {
       "title": "Phil Taylor reveals why he was 'dreading' his return before announcing retirement from competitive darts - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPUzNpWHFkMURNWHVHSUhKU2xWRkZ4VWZrSVJSbkwyOFZ1VFl6RExGcnZRYlpBM3Z6Y0w3Y2dIeEF2TkFJbGxtU0xMYWN1WHRkeDdsT1JTWWtrREhILUc2WUFIaXV3OFg0YnVxa2tPcExMU3dOM2M3Q0t1LUxJS0x3c3NEamR1SklYdDBjRmlQcWVsSGVXX1FKREdMNTRiYWlpbWt3VkplMVJ1TGxwZ2U2bXhWSnVpaE4tZFJPZTRNTlNMU254OXdJbVpRWkN3czVoanF0MGIycjhNb3lxQVFOdXgzY3haVU8wT1hESHlMbjg4REY1azZ6RXRWVnpCYm5GWkdUUDBoeWt5U2ZHMGJYcTVsVmZiQy0wTS1URTBvc1BnN2NEeVBURXppWDgwSG1aTnR4N1ZMbHNzcmthdXd5aWVCdTNlYWpVWWRQMzZmNnVsUmJyQnVNMnRIdEt1R1hTUXRkeDE5dmIzUWdC0gGiAkFVX3lxTE54ZllpNkdfSDQ5ekxycXY5LUlWQ1RJNGNiUTJpQ3h2a2xZUXZIUGJaZmp1dXlQVHhTWkd6YjFRN0hBdnV3S2VyNkdPSDF0cWxwN0ZWZDhpY2lBN1lXVVBSc1p5eGo2aXFKd2RHUFlSV3ZLXzBNQkRlaTdlQ3ZVUE15Q1gxaF90TXI3cWpfcWhEM2xLM3pvNHh5QVpOLVZsbHBjSUhZVGw4OXVNTG5yYS1VRkI1VmdUM0drOE1SNTRQRzZhSHlWTkRtal9uUUxvT2pHUzhOa1ZmSUY5SVZKLXZsTlNXVlpLTEtZV2hYOFFidjlRelppbGxnTDVpTXVBWmloQld0Q1VGbVhSaGZiaDJsQjlGdGxrQnVvLWZnTnR5dFdR?oc=5",
       "source": "The Times of India",
@@ -1378,6 +1362,14 @@
       "date": "Sat, 28 Nov 2026 18:56",
       "published_at": "2026-11-28T18:56:00+00:00",
       "category": "America"
+    },
+    {
+      "title": "Alpine skiing: Alice Robinson spoils Mikaela Shiffrin's Killington return to win foggy World Cup giant slalom - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmo4Q1B4VkkzelBiWXFyLWxWODZvcThPWDRSMFRlUmRyLXRBdTdnYlFqdXRZbzlWU1lTOVdRaHdINnhCV0pRaHF0aWJpOWg1Y1ZGcXltR0xqRmVFcVh3NHQ3SkRjalFiSGxqTzVLaFd2S2xGbEJZQ2JqZlAyZjFpMmFjLWhpM2pOZFZKS0ltbkJiWGs0Zkg4QnYwaU1XZFR5R3NPZFlBVC1TZGhCTjNYVFJodnFNaHFJR2xUVQ?oc=5",
+      "source": "Olympics",
+      "date": "Sat, 28 Nov 2026 18:46",
+      "published_at": "2026-11-28T18:46:00+00:00",
+      "category": "World"
     },
     {
       "title": "Q: Where does Nigeria stand on the Nasarawa mining project? - 'The project will be a failure if nothing changes in two years' - Professor K'tso responds Watch Full Interview: https://youtu.be/pOM5iKpI6ZI #trusttvnews #in",
@@ -1476,6 +1468,14 @@
       "category": "Germany"
     },
     {
+      "title": "Reuters Sports News Summary - Devdiscourse",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUDJNNExfVmpzVEtSY2U0MEtZUW4tT2hZZVNNQmhuazBkZmdLZWFXWEhqYkhJT0ttUWM3QnNLT0hfdVdFNXUtNjRJbzg0bC1aREI4NG9JN3BSYV9DSFZOU0c0Rkg1aDVwRHJndzB3eEpKdy1YQkpKdkV1bmluelhQSmo0MlJXRnJBczZHYzZuUdIBlAFBVV95cUxOQUo1ekRGS1AxNHBiV3hhODJuVUVPWVV4UGF0QUcxNE5IaVg3Rzc1NlZSZFFadXRxVGp3bnZCaUxldk1tXzZQS0NHa2NjSGx5RjNEZkxlQld6bmw0U0JVdVd1Y0twRVpEWXl1R0VEUnYtR25fN180LTNSYjVOTFA5UVd1ZGxxUjRCWkdDS1RWYXo4NWF5?oc=5",
+      "source": "Devdiscourse",
+      "date": "Sat, 28 Nov 2026 16:56",
+      "published_at": "2026-11-28T16:56:22+00:00",
+      "category": "Sports"
+    },
+    {
       "title": "Will trains in Spain bring down the government? - Sky News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDBFU2hIUzVrZEhOME5yTzdPT2tVZ2d4R2JoeW8yMG1oeV9YYXBfSmRWcktvV1VMdlhEYVpVY3pqOHZKRzZGVzV0cEVjTHU1cWdRQnJlVkRQcWlSYzMxTFZSOUxGaC10T0lodmxQR1Q4NGRWQzIzSGlNYVlVOEQtS1ZaZl9xS1ZXVXc?oc=5",
       "source": "Sky News",
@@ -1514,6 +1514,14 @@
       "date": "Sat, 28 Nov 2026 16:13",
       "published_at": "2026-11-28T16:13:18+00:00",
       "category": "Asia"
+    },
+    {
+      "title": "Maria Wophill: Six things to know about 2026 World Athletics Woman of the Year - Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMmM0dGNPSm5VNVN1a0hKTGZQT2ZDN0dGUXdVbkFMZ2x1M1NacE9WdWZXWS0yMEZlSENDdlBocHpPTmxsekxtS0R5T3R0N2JsbjZUTVY3bzNvOWkzZlFaRkRuNHh1b2dTSXR0bmVabXAzMU02UXpkSFpRanR2REt2NmZuQ2gzRWdBc09IUDI0ek5sZ2lUeGtnZFJnUnNMZW4wS3dJRzZsX2RJUS1KS3VGZXp5NnZqSjA?oc=5",
+      "source": "Business News Nigeria",
+      "date": "Sat, 28 Nov 2026 16:05",
+      "published_at": "2026-11-28T16:05:09+00:00",
+      "category": "Sports"
     },
     {
       "title": "Algerians vote in municipal and provincial elections - Africanews",
@@ -1578,6 +1586,14 @@
       "date": "Sat, 28 Nov 2026 15:07",
       "published_at": "2026-11-28T15:07:40+00:00",
       "category": "Nigeria"
+    },
+    {
+      "title": "Nigerian Sports Administrator Maria Wophill Receives Top Honour From World Athletics - Arise News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkFBQy10azIyZlZDRldJVFE2bW1odVRzRTZJT0xNelBMQlgxRVRkRUdfdnJGZzFwSlV4SXJoemVyWjduSmhXZnJvVThoaE85QkM5TTdOVjR1Z0M2VnMya29oakJSTDlydE1xeW9OV1RRQTZvU09fZEs1SUlYY3Nwd29yRXUwWlJVeEFWbkpLanhSdHFxZENwY2FXSG0yTGc1Zy1STURQX0pCQQ?oc=5",
+      "source": "Arise News",
+      "date": "Sat, 28 Nov 2026 15:05",
+      "published_at": "2026-11-28T15:05:47+00:00",
+      "category": "Sports"
     },
     {
       "title": "Avalanche season begins on Germany’s Zugspitze as experts urge swift rescues - Yahoo News UK",
@@ -1700,6 +1716,14 @@
       "category": "Nigeria"
     },
     {
+      "title": "Secretary General in Ukraine: justice, accountability framework, reforms on the ground – the Council of Europe delivers - www.coe.int",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3hLTkJvcmxzejQ4TWRuOThxNk9VbkZ3X2I5TFJ6Y2l3NGZyUEJ3YnBSNDRZaEhsdUVDd0FBaWs2Z0l3b0U1eXpXbjlnRXpCYmZQZDRQNXJVVkNCY3ROMk14N0VTRDNBWW5paENEQVFYdWxrajZ0RHV2ZVBfZE5WaWxoNjF2aldhNjhNNXhDNk1ydm16Ml9PQ0xkQUZJRWI4Q0pqcWhQWkF4cDgyR1ZuTERmUWV3aWV4SzAycU1fNXlJVWVIM0dsTlpLSXFUVlVmODB0bXY3bV9PX3NDbDAtLVlB?oc=5",
+      "source": "www.coe.int",
+      "date": "Sat, 28 Nov 2026 12:24",
+      "published_at": "2026-11-28T12:24:11+00:00",
+      "category": "Europe"
+    },
+    {
       "title": "Kenya: Spiritans to discuss migrants’ rights and interfaith dialogue - Vatican News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlZLRjdxeGlnY0tvc1hoQUZFOUU0em1ZYk96UDNtZTNrdVJDbzl6TTUyMUpoOWliYjNCYW1OWDZkekpqSEl2dXdMS3ZBSFRZcTNoSlk1bDJVNEhkYldzellxd3RvUWJ1cFpaczY5bWJTRkxPRmNaOTJhWFFtYXlmT3lHdHRFcVFJYXBQNUd6bENCVkNQOEZnblJYdHZhcUZyUWxMejVwSjgwbDZ4VVc2V2ZBa2oyQVJt?oc=5",
       "source": "Vatican News",
@@ -1730,14 +1754,6 @@
       "date": "Sat, 28 Nov 2026 11:54",
       "published_at": "2026-11-28T11:54:55+00:00",
       "category": "Germany"
-    },
-    {
-      "title": "Secretary General in Ukraine: justice, accountability framework, reforms on the ground – the Council of Europe delivers - Council of Europe",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanRIRmlVRTZjWXdTWVlKNWVvbW1nQjJ1YVY1N3RZRmlKd215STlKTkM0b2RtMnFZdTZWZmxMaDMzSG8zSk13Rk9qQm84a2VkUVp0dlpZRUhzeV9DTHZGRDdhbV9hZURrdXhneDhXV1N3MGdHcTFaZmw2WE5hYW9zWEdQbjBHRTd4UWYxenBvbTRPbW1aelBRTXpaQkV3NV83bDRVc29HZGM4NEZ0TUFxY2pmWVR6Nkk4SFdFYW1ucllpajJweXVHZThtdUlaMmpCNFU2WlVlNVZuc2R5M0RBOHhKMDNRZmc5QnlNdg?oc=5",
-      "source": "Council of Europe",
-      "date": "Sat, 28 Nov 2026 11:30",
-      "published_at": "2026-11-28T11:30:37+00:00",
-      "category": "Europe"
     },
     {
       "title": "Moët Hennessy Travel Retail hosts VIP dinner series across Asia - TRBusiness",
@@ -1852,6 +1868,14 @@
       "category": "Germany"
     },
     {
+      "title": "Labour united on Europe? That would be a first - The Observer",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON0ltX1JnYXdZc0MzVldlSWVlLUpQaXpnOHZwQUZJMGo1R2dHQ1gyWEJnWFF4YnJqM0NpeWpZZVhZeDlPM1FoU3lqQUdRcGczZEpqQ2REVERiUm9COFNyYl8yRHByQnYtZ2h0SHpPbDhhSzF3UTNOR0NlcjMxOW5DOUdlY0VTbnhIVDM2Wk00cVpUSWtS?oc=5",
+      "source": "The Observer",
+      "date": "Sat, 28 Nov 2026 08:57",
+      "published_at": "2026-11-28T08:57:07+00:00",
+      "category": "Europe"
+    },
+    {
       "title": "EU Fishing Sector Key to Europe’s Strategic Autonomy - The Fishing Daily",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTNCd2Rqa1JPaVRzeFhxMVdFRE9OUndHWmV5ZlI5X0dwMXBkTXB2aXctX2VadjY2NWtCeHFoclEtdGNnVGpmUmN0T25HZmNSMnRreGNxaThGTV85YzA3WWV1VUU3R0RMbGJkaVhZekpKaUpXc2tMN1hFZWIwY3lRd01vSXNuQklveEd4UTFrWmVTWEZsUkNz?oc=5",
       "source": "The Fishing Daily",
@@ -1956,14 +1980,6 @@
       "category": "Entertainment"
     },
     {
-      "title": "Best and worst places in Europe for young people to find a job - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeTFIalk0cVg3QnhYc1h0djNBLWF2TlZsVHdVX05pNWJxdWhRTXE2SWdCU2UtSno0R3ZveHQzMkJhbnlza0JZbHdLa2V3aFhXcldLbktGQXhxZGV1RndOU05LYkRWdXh2aU16LUtYN092d1dBTTZQdUVnS1BPLWhPVzQwUHN4Zw?oc=5",
-      "source": "Yahoo Finance UK",
-      "date": "Sat, 28 Nov 2026 05:59",
-      "published_at": "2026-11-28T05:59:00+00:00",
-      "category": "Europe"
-    },
-    {
       "title": "Maritime security vital for global trade, economy, says President Murmu - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNi1Eb2llQ3htcHJlYmhRNGRoM0YzYjlydVpWMDYxd2hXZVhTMTVhWWJXYWJYX0pUbzZzTE9wWG0zbWQxTHBacFY4emduU3hkcl9uS0xFaHZhU2hJMV9uVEhqRUpKMTQ2VmdfMGFZbVdsZjRIYkRyTkhTRk9pMXYyTlJaVGpMRS1rLWpnUC1pMzZzR1F2eHF3b1hfN2dPV0J5YkxyR19nZVIzQXFOVzFKMGx0RXhLb2IySW5ocFhwLXBQbkJHUWhMRm9IS20tUW_SAdQBQVVfeXFMTndFMV9HVWZONmlrN0ZsSnBBcjV5Uy1YZFJ0cG9mUkxkTkdjV1o0ZWhOeU5SVUhJRXhYdGIzSURiT0ZjUHpFcG1PUmhybVhvOGg5V0Z2NFBWenctQjdtVU91OVRfb0d3OGRmSWFkblIzc21IZnNiYnFPTXJyODk5WXJ4VlZuMzg1a1kxX3AyenlycGU3REhxX29NcUpzNUVSbVVFYU45TmlLT21ac2VHZ1BKZFEzY3hYQ0ZQZmk5QUtHdlNUb3FhM3YxeHI3Wmw4b2VlSTQ?oc=5",
       "source": "Business Standard",
@@ -2036,14 +2052,6 @@
       "category": "Entertainment"
     },
     {
-      "title": "What to watch this weekend in international sports - CBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzBic0FDazB0WXAxTXVyWk83T3pLbG9QNkNzRjd1UUQ5SGVvOUVaZXFuSnRCVXNYaE53amNxUmNBTUR6OUlESGsxaERvNXhHN18tNldhRVltOERBNW5ZYl9GWlQxeUdqNEt6TnQ0V3YtLVpuSE9sUk5pYVZzdHJlRDVxUnphY0k?oc=5",
-      "source": "CBC",
-      "date": "Fri, 27 Nov 2026 22:15",
-      "published_at": "2026-11-27T22:15:29+00:00",
-      "category": "Sports"
-    },
-    {
       "title": "Decommissioning projects in Germany and Switzerland near completion - World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmZNMWdhYzZOUk9RY1NKVWtDbENwWkpaS2xLbUt4N0M1eTROZndCS2xGdDRudmEzdlJpcmd5dW9qQ0JIczFVMG0wZm9BTE1rTVBGT19hX3ZjVXZESThqZm80TFdIeUR0VlhLYW02Wk9jT2otcUYxNDRuYnBWWlRVNF94bnhVNnFzZWpETERoNVEyUUg2RFBkSlJMYVMtekF0ZXNiaV9YQmtSeTA?oc=5",
       "source": "World Nuclear News",
@@ -2098,14 +2106,6 @@
       "date": "Fri, 27 Nov 2026 19:03",
       "published_at": "2026-11-27T19:03:18+00:00",
       "category": "Africa"
-    },
-    {
-      "title": "Qatar GP: Kimi Antonelli dominates first practice from George Russell at Lusail International Circuit - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3UyVXJLdkpic0c3eG5KLVU2Q3p2TTNNR0l5LUdrdVBPLXota0hvU1Jsd0phbGFGZl93QWFTY09BS3daTjNKSnlVMFQ2NndnTmFveGNHTWJva2U5QmlTMlpHNHhCaWN1TTVzU0lQbDV1WnZldWo3UWwwM2dYeW9QVmQ4NE9Pdm1TUU9hb2ZZZ2MyQjkzSlJpSXNaa3ZHb1ZMWVV4UDdYMFhHcXoyR29NdUd6OWk1RWkzcWFxSVVqWi1XYXp1alVCbWRHRkNDM21VeWNCSWF3UXJrWDQ?oc=5",
-      "source": "Sky Sports",
-      "date": "Fri, 27 Nov 2026 18:37",
-      "published_at": "2026-11-27T18:37:48+00:00",
-      "category": "Sports"
     },
     {
       "title": "DFC Africa commitments pass $14.5bn as its investment cap rises to $205bn - Energy News Network",
@@ -2164,11 +2164,19 @@
       "category": "Sports"
     },
     {
-      "title": "Saudi crown prince stepped in over quiet American push to fracture OPEC, sources say - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWFLWDFQMXNWNm02Q1FkX0VXSlc2bW1aSXpUYldfeXVnQ1FtX2RVSFY4YTNmMEtubzhWX0ZwUWJtOVBuX3RBNmxMWENBSFg4UmxQVkcxZHpxZ2E0RWdUcUpoVVhZeUdoX0RJVnNWenJQMEY2SDFfdDd2OTI4WHZaLU4tTG45Nm9SNEFjLUNpVkZuTHVGSVhvajRERU9yLWJMQzNpb1FYeXVCUWFyaUpJ?oc=5",
-      "source": "The Independent",
-      "date": "Fri, 27 Nov 2026 16:00",
-      "published_at": "2026-11-27T16:00:00+00:00",
+      "title": "ITA approves Strategic Plan for 2027–2030 - Inside The Games",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3lPdW1lZndka2VkQTh6MklteGFlaUFaU194aF90bjR0X0xJS2dfMnVGOWRnMTZIQ1ZEbWF6QWRWRG11WE9fNXR2blUtZUNZSzFZd2w4VEpfSEtkRTIzSWFxOUVORU5fMkFxMWpJOWZkX3pTaWJMQzhlZzdMNmp0X2tPSVdaUE12?oc=5",
+      "source": "Inside The Games",
+      "date": "Fri, 27 Nov 2026 16:02",
+      "published_at": "2026-11-27T16:02:48+00:00",
+      "category": "Sports"
+    },
+    {
+      "title": "Dow Jones Americas Select REIT (^DWAMRT) latest stock news and headlines - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVUgxYWZwSEVwcWhhR2taWUZFWUlia0EtOFd3djI0RFQ0UnZHMGNkcDlUOFlBUFVsZ1NrOVQyYUpaNWotVXc1T05OZExWM1FENExhbHhWaXVCTklsVmxF?oc=5",
+      "source": "Yahoo Finance UK",
+      "date": "Fri, 27 Nov 2026 16:01",
+      "published_at": "2026-11-27T16:01:13+00:00",
       "category": "America"
     },
     {
@@ -2290,14 +2298,6 @@
       "date": "Thu, 26 Nov 2026 22:41",
       "published_at": "2026-11-26T22:41:45+00:00",
       "category": "Middle East"
-    },
-    {
-      "title": "Pep Guardiola on Ronaldo's international retirement: Cristiano must leave the way he deserves - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTjBpbFNYRHdnRnRZVVJtYlNsZmYxSVBQSU9VOVJFdWRVazczZUZfUWVtNEVvMUZrdG5DeHFaZFB1aTFTT1VkU2otSEthZU4wTzY2cDlQaDlKX1Awbkw4bnVGX2NHbkF5NnEwaDZLeHpKMl9WWk5uSFRZQzcyWk02WWxjYkxOamN0cXVwLXRjVHptR3ZaRU5nVDhvSUd6S2dwOUpLNmZ3azEwaWFweVpqOFQ0b3JvSDFiRlJra1dhS2UwMXZsUS1HUWd6eFp6am1PQWt2ZmU5Wkg?oc=5",
-      "source": "Sky Sports",
-      "date": "Thu, 26 Nov 2026 21:09",
-      "published_at": "2026-11-26T21:09:23+00:00",
-      "category": "Sports"
     },
     {
       "title": "Why Conflicts Begin—and Why They Are So Hard to End: An International Relations Reading of “Chiikawa” - Nippon.com",
