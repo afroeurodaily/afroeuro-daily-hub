@@ -400,7 +400,8 @@ viewLabel.textContent = '👁 Views';
 viewLabel.style.cssText =
   'display:block;font-size:13px;color:#667986;padding:8px 0;';
 
-actions.before(viewLabel);
+actions.prepend(viewLabel);
+viewLabel.style.flexBasis = '100%';
 
 async function loadViewCount() {
   try {
