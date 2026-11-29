@@ -202,7 +202,7 @@ async function getVisitorSession() {
   });
 
   if (!response.ok) {
-    throw new Error('Unable to create visitor session');
+    throw new Error(await response.text());
   }
 
   const data = await response.json();
@@ -272,7 +272,7 @@ async function toggleInteraction(table, button, offLabel, onLabel) {
 
   } catch (error) {
     console.error(error);
-    alert('Action failed. Please try again.');
+    alert(error.message);
   } finally {
     button.disabled = false;
   }
