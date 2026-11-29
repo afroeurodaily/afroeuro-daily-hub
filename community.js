@@ -185,39 +185,75 @@ const saveButton = actionButton('🔖 Save');
 const shareButton = actionButton('↗ Share');
 // Get or create an anonymous Supabase session
 async function getVisitorSession() {
-  let accessToken = localStorage.getItem('afroeuro_access_token');
-  let userId = localStorage.getItem('afroeuro_user_id');
+  const renewSession = async () => {
+    const accessToken = localStorage.getItem('afroeuro_access_token');
+    const userId = localStorage.getItem('afroeuro_user_id');
+    const refreshToken = localStorage.getItem('afroeuro_refresh_token');
+    const expiresAt = Number(localStorage.getItem('afroeuro_expires_at') || 0);
 
-  if (accessToken && userId) {
-    return { accessToken, userId };
-  }
+    if (accessToken && userId && expiresAt > Date.now() + 60000) {
+      return { accessToken, userId };
+    }
 
-  const response = await fetch(url + '/auth/v1/signup', {
-    method: 'POST',
-    headers: {
+    const headers = {
       apikey: key,
       'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({})
-  });
+    };
 
-  if (!response.ok) {
-    throw new Error(await response.text());
+    let response;
+
+    if (refreshToken) {
+      response = await fetch(
+        url + '/auth/v1/token?grant_type=refresh_token',
+        {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            refresh_token: refreshToken
+          })
+        }
+      );
+
+      if (!response.ok) {
+        throw new Error(await response.text());
+      }
+    } else {
+      response = await fetch(url + '/auth/v1/signup', {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({})
+      });
+    }
+
+    if (!response.ok) {
+      throw new Error(await response.text());
+    }
+
+    const data = await response.json();
+
+    if (!data.access_token || !data.user?.id || !data.refresh_token) {
+      throw new Error('Visitor session failed');
+    }
+
+    localStorage.setItem('afroeuro_access_token', data.access_token);
+    localStorage.setItem('afroeuro_user_id', data.user.id);
+    localStorage.setItem('afroeuro_refresh_token', data.refresh_token);
+    localStorage.setItem(
+      'afroeuro_expires_at',
+      String(Date.now() + data.expires_in * 1000)
+    );
+
+    return {
+      accessToken: data.access_token,
+      userId: data.user.id
+    };
+  };
+
+  if (navigator.locks) {
+    return navigator.locks.request('afroeuro-visitor-session', renewSession);
   }
 
-  const data = await response.json();
-
-  accessToken = data.access_token;
-  userId = data.user?.id;
-
-  if (!accessToken || !userId) {
-    throw new Error('Anonymous login failed');
-  }
-
-  localStorage.setItem('afroeuro_access_token', accessToken);
-  localStorage.setItem('afroeuro_user_id', userId);
-
-  return { accessToken, userId };
+  return renewSession();
 }
 
 
