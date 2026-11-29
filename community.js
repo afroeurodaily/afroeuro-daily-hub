@@ -444,7 +444,7 @@ commentButton.addEventListener('click', async () => {
           post_id: post.id,
           user_id: userId,
           content: content.trim(),
-          approved: true
+          approved: false
         })
       }
     );
@@ -454,7 +454,7 @@ commentButton.addEventListener('click', async () => {
     }
 
     await loadComments();
-alert('Comment published successfully!');
+alert('Comment submitted. Awaiting approval.');
 
   } catch (error) {
     console.error(error);
