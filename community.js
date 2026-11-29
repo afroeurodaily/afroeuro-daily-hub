@@ -146,10 +146,10 @@ async function loadCommunityPosts() {
 const actions = document.createElement('div');
 
 actions.style.cssText = `
-  display:flex;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
   align-items:center;
-  gap:10px;
-  flex-wrap:wrap;
+  gap:4px;
   margin-top:18px;
   padding-top:14px;
   border-top:1px solid #e5edf0;
@@ -161,14 +161,19 @@ function actionButton(label) {
   button.textContent = label;
 
   button.style.cssText = `
-    border:1px solid #d5e0e5;
-    background:#ffffff;
-    color:#142b3b;
-    border-radius:999px;
-    padding:9px 13px;
-    font-weight:600;
-    cursor:pointer;
-  `;
+  border:1px solid #d5e0e5;
+  background:#ffffff;
+  color:#142b3b;
+  border-radius:999px;
+  padding:10px 2px;
+  font-size:12px;
+  font-weight:600;
+  width:100%;
+  min-width:0;
+  box-sizing:border-box;
+  white-space:nowrap;
+  cursor:pointer;
+`;
 
   actions.append(button);
   return button;
