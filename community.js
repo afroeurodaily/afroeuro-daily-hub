@@ -379,7 +379,16 @@ const commentArea = document.createElement('div');
 commentArea.style.cssText =
   'margin-top:16px;line-height:1.6;overflow-wrap:anywhere;';
 
-card.append(commentArea);
+const commentPanel = document.createElement('details');
+
+const commentToggle = document.createElement('summary');
+
+commentToggle.textContent = 'View / Hide Comments';
+
+commentToggle.style.cssText =
+  'cursor:pointer;font-weight:700;padding:12px 0;color:#142b3b;';
+
+commentPanel.append(commentToggle, commentArea);
 
 async function loadComments() {
   try {
@@ -486,7 +495,7 @@ shareButton.addEventListener('click', async () => {
   }
 });
 
-card.append(actions);
+card.append(actions, commentPanel);
       fragment.append(card);
     });
 
