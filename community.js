@@ -314,14 +314,36 @@ async function toggleInteraction(table, button, offLabel, onLabel) {
   }
 }
 
-likeButton.addEventListener('click', () =>
-  toggleInteraction(
+async function loadLikeCount() {
+  try {
+    const response = await fetch(
+      url + '/rest/v1/public_post_like_counts?post_id=eq.' +
+      encodeURIComponent(post.id),
+      { headers: { apikey: key }, cache: 'no-store' }
+    );
+
+    if (!response.ok) return;
+
+    const rows = await response.json();
+    const count = rows[0]?.like_count || 0;
+    const liked = likeButton.textContent.includes('Liked');
+
+    likeButton.textContent =
+      (liked ? '♥ Liked' : '♡ Like') + ' (' + count + ')';
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+likeButton.addEventListener('click', async () => {
+  await toggleInteraction(
     'post_likes',
     likeButton,
     '♡ Like',
     '♥ Liked'
-  )
-);
+  );
+  await loadLikeCount();
+});
 
 saveButton.addEventListener('click', () =>
   toggleInteraction(
@@ -371,7 +393,7 @@ async function restoreInteractions() {
   }
 }
 
-restoreInteractions();
+restoreInteractions().finally(loadLikeCount);
 
 // COMMENT SECTION
 const commentArea = document.createElement('div');
