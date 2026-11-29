@@ -36,7 +36,7 @@ async function loadCommunityPosts() {
 
   try {
     const response = await fetch(
-      url + '/rest/v1/posts?select=id,category,title,description,image_url,video_url,link_url&published=eq.true&order=created_at.desc&limit=50',
+      url + '/rest/v1/posts?select=id,category,title,description,image_url,video_url,link_url,created_at&published=eq.true&order=created_at.desc&limit=50',
       {
         headers: { apikey: key },
         cache: 'no-store'
