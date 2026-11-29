@@ -221,93 +221,216 @@ async function getVisitorSession() {
 }
 
 
-// LIKE
-likeButton.addEventListener('click', async () => {
+// LIKE AND SAVE TOGGLE
+async function toggleInteraction(table, button, offLabel, onLabel) {
+  button.disabled = true;
+
   try {
     const { accessToken, userId } = await getVisitorSession();
 
-    const response = await fetch(url + '/rest/v1/post_likes', {
-      method: 'POST',
-      headers: {
-        apikey: key,
-        Authorization: 'Bearer ' + accessToken,
-        'Content-Type': 'application/json',
-        Prefer: 'return=minimal'
-      },
-      body: JSON.stringify({
-        post_id: post.id,
-        user_id: userId
-      })
+    const endpoint = url + '/rest/v1/' + table;
+
+    const filter =
+      '?post_id=eq.' + encodeURIComponent(post.id) +
+      '&user_id=eq.' + encodeURIComponent(userId);
+
+    const headers = {
+      apikey: key,
+      Authorization: 'Bearer ' + accessToken,
+      'Content-Type': 'application/json',
+      Prefer: 'return=minimal'
+    };
+
+    const check = await fetch(endpoint + filter, {
+      headers
     });
 
-    if (response.ok) {
-      likeButton.textContent = '♥ Liked';
+    if (!check.ok) throw new Error(await check.text());
+
+    const rows = await check.json();
+    const exists = rows.length > 0;
+
+    const response = await fetch(
+      exists ? endpoint + filter : endpoint,
+      {
+        method: exists ? 'DELETE' : 'POST',
+        headers,
+        ...(exists ? {} : {
+          body: JSON.stringify({
+            post_id: post.id,
+            user_id: userId
+          })
+        })
+      }
+    );
+
+    if (!response.ok) {
+      throw new Error(await response.text());
     }
+
+    button.textContent = exists ? offLabel : onLabel;
+
   } catch (error) {
     console.error(error);
+    alert('Action failed. Please try again.');
+  } finally {
+    button.disabled = false;
   }
-});
+}
 
+likeButton.addEventListener('click', () =>
+  toggleInteraction(
+    'post_likes',
+    likeButton,
+    '♡ Like',
+    '♥ Liked'
+  )
+);
 
-// SAVE
-saveButton.addEventListener('click', async () => {
+saveButton.addEventListener('click', () =>
+  toggleInteraction(
+    'post_saves',
+    saveButton,
+    '🔖 Save',
+    '✓ Saved'
+  )
+);
+
+// RESTORE LIKES AND SAVES
+async function restoreInteractions() {
+  const accessToken = localStorage.getItem('afroeuro_access_token');
+  const userId = localStorage.getItem('afroeuro_user_id');
+
+  if (!accessToken || !userId) return;
+
+  const headers = {
+    apikey: key,
+    Authorization: 'Bearer ' + accessToken
+  };
+
+  const filter =
+    '?post_id=eq.' + encodeURIComponent(post.id) +
+    '&user_id=eq.' + encodeURIComponent(userId);
+
+  for (const [table, button, label] of [
+    ['post_likes', likeButton, '♥ Liked'],
+    ['post_saves', saveButton, '✓ Saved']
+  ]) {
+    try {
+      const response = await fetch(
+        url + '/rest/v1/' + table + filter,
+        { headers }
+      );
+
+      if (response.ok) {
+        const rows = await response.json();
+
+        if (rows.length) {
+          button.textContent = label;
+        }
+      }
+    } catch (error) {
+      console.error(error);
+    }
+  }
+}
+
+restoreInteractions();
+
+// COMMENT SECTION
+const commentArea = document.createElement('div');
+
+commentArea.style.cssText =
+  'margin-top:16px;line-height:1.6;overflow-wrap:anywhere;';
+
+card.append(commentArea);
+
+async function loadComments() {
   try {
-    const { accessToken, userId } = await getVisitorSession();
+    const headers = { apikey: key };
 
-    const response = await fetch(url + '/rest/v1/post_saves', {
-      method: 'POST',
-      headers: {
-        apikey: key,
-        Authorization: 'Bearer ' + accessToken,
-        'Content-Type': 'application/json',
-        Prefer: 'return=minimal'
-      },
-      body: JSON.stringify({
-        post_id: post.id,
-        user_id: userId
-      })
+    const token = localStorage.getItem('afroeuro_access_token');
+
+    if (token) {
+      headers.Authorization = 'Bearer ' + token;
+    }
+
+    const response = await fetch(
+      url + '/rest/v1/post_comments?select=content&post_id=eq.' +
+      encodeURIComponent(post.id) +
+      '&approved=eq.true',
+      { headers }
+    );
+
+    if (!response.ok) return;
+
+    const comments = await response.json();
+
+    commentArea.replaceChildren();
+
+    add(commentArea, 'strong', 'Comments (' + comments.length + ')');
+
+    comments.forEach(comment => {
+      const item = add(commentArea, 'p', comment.content);
+
+      item.style.cssText =
+        'background:#f4f7f8;padding:10px;border-radius:10px;margin:8px 0;';
     });
 
-    if (response.ok) {
-      saveButton.textContent = '✓ Saved';
-    }
   } catch (error) {
     console.error(error);
   }
-});
+}
 
+loadComments();
 
-// COMMENT
 commentButton.addEventListener('click', async () => {
   const content = prompt('Write your comment:');
 
   if (!content || !content.trim()) return;
 
+  commentButton.disabled = true;
+
   try {
     const { accessToken, userId } = await getVisitorSession();
 
-    const response = await fetch(url + '/rest/v1/post_comments', {
-      method: 'POST',
-      headers: {
-        apikey: key,
-        Authorization: 'Bearer ' + accessToken,
-        'Content-Type': 'application/json',
-        Prefer: 'return=minimal'
-      },
-      body: JSON.stringify({
-        post_id: post.id,
-        user_id: userId,
-        content: content.trim(),
-        approved: false
-      })
-    });
+    const response = await fetch(
+      url + '/rest/v1/post_comments',
+      {
+        method: 'POST',
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + accessToken,
+          'Content-Type': 'application/json',
+          Prefer: 'return=minimal'
+        },
+        body: JSON.stringify({
+          post_id: post.id,
+          user_id: userId,
+          content: content.trim(),
+          approved: false
+        })
+      }
+    );
 
-    if (response.ok) {
-      commentButton.textContent = '✓ Comment sent';
-      alert('Comment submitted for approval.');
+    if (!response.ok) {
+      throw new Error(await response.text());
     }
+
+    add(
+      commentArea,
+      'p',
+      'Your comment: ' + content.trim() +
+      ' (Awaiting approval)'
+    );
+
+    alert('Comment submitted for approval.');
+
   } catch (error) {
     console.error(error);
+    alert('Unable to submit comment.');
+  } finally {
+    commentButton.disabled = false;
   }
 });
 shareButton.addEventListener('click', async () => {
