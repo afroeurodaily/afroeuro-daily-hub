@@ -142,7 +142,193 @@ async function loadCommunityPosts() {
       }
 
       addLink(card, post.link_url, 'Read more →');
+// Post interaction buttons
+const actions = document.createElement('div');
 
+actions.style.cssText = `
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:18px;
+  padding-top:14px;
+  border-top:1px solid #e5edf0;
+`;
+
+function actionButton(label) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = label;
+
+  button.style.cssText = `
+    border:1px solid #d5e0e5;
+    background:#ffffff;
+    color:#142b3b;
+    border-radius:999px;
+    padding:9px 13px;
+    font-weight:600;
+    cursor:pointer;
+  `;
+
+  actions.append(button);
+  return button;
+}
+
+const likeButton = actionButton('♡ Like');
+const commentButton = actionButton('💬 Comment');
+const saveButton = actionButton('🔖 Save');
+const shareButton = actionButton('↗ Share');
+// Get or create an anonymous Supabase session
+async function getVisitorSession() {
+  let accessToken = localStorage.getItem('afroeuro_access_token');
+  let userId = localStorage.getItem('afroeuro_user_id');
+
+  if (accessToken && userId) {
+    return { accessToken, userId };
+  }
+
+  const response = await fetch(url + '/auth/v1/signup', {
+    method: 'POST',
+    headers: {
+      apikey: key,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({})
+  });
+
+  if (!response.ok) {
+    throw new Error('Unable to create visitor session');
+  }
+
+  const data = await response.json();
+
+  accessToken = data.access_token;
+  userId = data.user?.id;
+
+  if (!accessToken || !userId) {
+    throw new Error('Anonymous login failed');
+  }
+
+  localStorage.setItem('afroeuro_access_token', accessToken);
+  localStorage.setItem('afroeuro_user_id', userId);
+
+  return { accessToken, userId };
+}
+
+
+// LIKE
+likeButton.addEventListener('click', async () => {
+  try {
+    const { accessToken, userId } = await getVisitorSession();
+
+    const response = await fetch(url + '/rest/v1/post_likes', {
+      method: 'POST',
+      headers: {
+        apikey: key,
+        Authorization: 'Bearer ' + accessToken,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal'
+      },
+      body: JSON.stringify({
+        post_id: post.id,
+        user_id: userId
+      })
+    });
+
+    if (response.ok) {
+      likeButton.textContent = '♥ Liked';
+    }
+  } catch (error) {
+    console.error(error);
+  }
+});
+
+
+// SAVE
+saveButton.addEventListener('click', async () => {
+  try {
+    const { accessToken, userId } = await getVisitorSession();
+
+    const response = await fetch(url + '/rest/v1/post_saves', {
+      method: 'POST',
+      headers: {
+        apikey: key,
+        Authorization: 'Bearer ' + accessToken,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal'
+      },
+      body: JSON.stringify({
+        post_id: post.id,
+        user_id: userId
+      })
+    });
+
+    if (response.ok) {
+      saveButton.textContent = '✓ Saved';
+    }
+  } catch (error) {
+    console.error(error);
+  }
+});
+
+
+// COMMENT
+commentButton.addEventListener('click', async () => {
+  const content = prompt('Write your comment:');
+
+  if (!content || !content.trim()) return;
+
+  try {
+    const { accessToken, userId } = await getVisitorSession();
+
+    const response = await fetch(url + '/rest/v1/post_comment', {
+      method: 'POST',
+      headers: {
+        apikey: key,
+        Authorization: 'Bearer ' + accessToken,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal'
+      },
+      body: JSON.stringify({
+        post_id: post.id,
+        user_id: userId,
+        content: content.trim(),
+        approved: false
+      })
+    });
+
+    if (response.ok) {
+      commentButton.textContent = '✓ Comment sent';
+      alert('Comment submitted for approval.');
+    }
+  } catch (error) {
+    console.error(error);
+  }
+});
+shareButton.addEventListener('click', async () => {
+  const shareData = {
+    title: post.title || 'AFROEURO Daily Hub',
+    text: post.title || '',
+    url: window.location.href
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else {
+      await navigator.clipboard.writeText(window.location.href);
+      shareButton.textContent = '✓ Link copied';
+
+      setTimeout(() => {
+        shareButton.textContent = '↗ Share';
+      }, 2000);
+    }
+  } catch (error) {
+    console.error(error);
+  }
+});
+
+card.append(actions);
       fragment.append(card);
     });
 
