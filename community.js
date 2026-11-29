@@ -127,6 +127,45 @@ async function loadCommunityPosts() {
 
       add(card, 'span', post.category || 'News', 'chip');
       add(card, 'h3', post.title || '');
+const fullText = post.description || '';
+
+const description = add(card, 'p', fullText);
+
+description.style.cssText =
+  'line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;';
+
+if (fullText.length > 300) {
+  const shortText =
+    fullText.slice(0, 300).replace(/\s+\S*$/, '') + '...';
+
+  description.textContent = shortText;
+
+  const readButton = document.createElement('button');
+  readButton.type = 'button';
+  readButton.textContent = 'Read more ↓';
+  readButton.setAttribute('aria-expanded', 'false');
+
+  readButton.style.cssText =
+    'display:block;background:none;border:0;color:#087b60;font-size:14px;font-weight:700;padding:0;margin:0 0 14px;cursor:pointer;';
+
+  let expanded = false;
+
+  readButton.onclick = () => {
+    expanded = !expanded;
+    description.textContent = expanded ? fullText : shortText;
+    readButton.textContent = expanded ? 'Read less ↑' : 'Read more ↓';
+    readButton.setAttribute('aria-expanded', String(expanded));
+  };
+
+  card.append(readButton);
+}
+
+if (videoURL) {
+  addLink(card, videoURL, 'Open video separately →');
+}
+
+addLink(card, post.link_url, 'Read full story →');
+
 if (post.created_at) {
   const postDate = new Date(post.created_at);
 
@@ -144,25 +183,12 @@ if (post.created_at) {
       });
 
     dateLabel.style.cssText =
-      'font-size:12px;color:#667986;margin:8px 0 14px;';
+      'font-size:12px;color:#667986;margin:14px 0 8px;';
 
     card.append(dateLabel);
   }
 }
-      const description = add(
-        card,
-        'p',
-        post.description || ''
-      );
 
-      description.style.cssText =
-        'line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;';
-
-      if (videoURL) {
-        addLink(card, videoURL, 'Open video separately →');
-      }
-
-      addLink(card, post.link_url, 'Read more →');
 // Post interaction buttons
 const actions = document.createElement('div');
 
