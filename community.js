@@ -127,7 +127,28 @@ async function loadCommunityPosts() {
 
       add(card, 'span', post.category || 'News', 'chip');
       add(card, 'h3', post.title || '');
+if (post.created_at) {
+  const postDate = new Date(post.created_at);
 
+  if (!isNaN(postDate.getTime())) {
+    const dateLabel = document.createElement('div');
+
+    dateLabel.textContent =
+      'AFROEURO Daily Hub · ' +
+      postDate.toLocaleString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+
+    dateLabel.style.cssText =
+      'font-size:12px;color:#667986;margin:8px 0 14px;';
+
+    card.append(dateLabel);
+  }
+}
       const description = add(
         card,
         'p',
