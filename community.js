@@ -394,7 +394,76 @@ async function restoreInteractions() {
 }
 
 restoreInteractions().finally(loadLikeCount);
+// POST VIEW COUNTER
+const viewLabel = document.createElement('span');
+viewLabel.textContent = '👁 Views';
+viewLabel.style.cssText =
+  'display:block;font-size:13px;color:#667986;padding:8px 0;';
 
+actions.before(viewLabel);
+
+async function loadViewCount() {
+  try {
+    const response = await fetch(
+      url + '/rest/v1/public_post_view_counts?post_id=eq.' +
+      encodeURIComponent(post.id),
+      {
+        headers: { apikey: key },
+        cache: 'no-store'
+      }
+    );
+
+    if (!response.ok) return;
+
+    const rows = await response.json();
+    const count = rows[0]?.view_count || 0;
+    viewLabel.textContent = '👁 ' + count + ' views';
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+async function registerView() {
+  try {
+    const { accessToken, userId } =
+      await getVisitorSession();
+
+    const response = await fetch(
+      url + '/rest/v1/post_views',
+      {
+        method: 'POST',
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + accessToken,
+          'Content-Type': 'application/json',
+          Prefer: 'return=minimal'
+        },
+        body: JSON.stringify({
+          post_id: post.id,
+          user_id: userId
+        })
+      }
+    );
+
+    if (!response.ok && response.status !== 409) {
+      throw new Error(await response.text());
+    }
+  } catch (error) {
+    console.error(error);
+  } finally {
+    await loadViewCount();
+  }
+}
+
+const viewObserver = new IntersectionObserver(entries => {
+  if (entries.some(entry => entry.isIntersecting)) {
+    viewObserver.disconnect();
+    registerView();
+  }
+}, { threshold: 0.5 });
+
+viewObserver.observe(viewLabel);
+loadViewCount();
 // COMMENT SECTION
 const commentArea = document.createElement('div');
 
