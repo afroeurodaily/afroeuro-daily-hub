@@ -400,8 +400,9 @@ viewLabel.textContent = '👁 Views';
 viewLabel.style.cssText =
   'display:block;font-size:13px;color:#667986;padding:8px 0;';
 
-actions.prepend(viewLabel);
-viewLabel.style.flexBasis = '100%';
+card.append(viewLabel);
+viewLabel.style.marginBottom = '10px';
+actions.style.flexWrap = 'wrap';
 
 async function loadViewCount() {
   try {
