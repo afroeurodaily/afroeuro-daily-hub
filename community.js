@@ -286,7 +286,7 @@ commentButton.addEventListener('click', async () => {
   try {
     const { accessToken, userId } = await getVisitorSession();
 
-    const response = await fetch(url + '/rest/v1/post_comment', {
+    const response = await fetch(url + '/rest/v1/post_comments', {
       method: 'POST',
       headers: {
         apikey: key,
