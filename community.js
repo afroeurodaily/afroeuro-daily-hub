@@ -413,6 +413,9 @@ async function loadComments() {
 
     commentArea.replaceChildren();
 
+commentToggle.textContent =
+  'View comments (' + comments.length + ')';
+
     add(commentArea, 'strong', 'Comments (' + comments.length + ')');
 
     comments.forEach(comment => {
