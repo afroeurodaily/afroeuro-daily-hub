@@ -48,7 +48,36 @@ async function loadCommunityPosts() {
     }
 
     const posts = await response.json();
+    const linkedPostId = new URLSearchParams(
+  window.location.search
+).get('post');
 
+if (
+  linkedPostId &&
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(linkedPostId) &&
+  !posts.some(post => String(post.id) === linkedPostId)
+) {
+  try {
+    const linkedResponse = await fetch(
+      url + '/rest/v1/posts?select=id,category,title,description,image_url,video_url,link_url,created_at&published=eq.true&id=eq.' +
+      encodeURIComponent(linkedPostId) + '&limit=1',
+      {
+        headers: { apikey: key },
+        cache: 'no-store'
+      }
+    );
+
+    if (linkedResponse.ok) {
+      const linkedPosts = await linkedResponse.json();
+
+      if (linkedPosts.length) {
+        posts.unshift(linkedPosts[0]);
+      }
+    }
+  } catch (error) {
+    console.error(error);
+  }
+}
     const snapshot = JSON.stringify(posts);
 
     if (container.dataset.snapshot === snapshot) {
