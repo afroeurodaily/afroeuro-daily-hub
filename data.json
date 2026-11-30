@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:50:48.641281+00:00",
+  "updated_at": "2026-11-30T21:55:51.006017+00:00",
   "football": [
     {
       "home": "ADO Den Haag",
@@ -510,8 +510,8 @@
       "away": "Getafe",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-      "status": "90'+2'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "0–0",
       "date": "2026-11-30T20:00Z",
       "league": "esp.1",
@@ -522,9 +522,9 @@
       "away": "FC Famalicao",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "status": "77'",
+      "status": "82'",
       "state": "in",
-      "score": "3–0",
+      "score": "4–0",
       "date": "2026-11-30T20:15Z",
       "league": "por.1",
       "league_name": "Primeira Liga"
@@ -534,7 +534,7 @@
       "away": "Braga",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "status": "73'",
+      "status": "78'",
       "state": "in",
       "score": "1–0",
       "date": "2026-11-30T20:15Z",
@@ -980,14 +980,6 @@
       "category": "Business"
     },
     {
-      "title": "U.N. warns hunger will deepen in Middle East as war, fuel costs and aid cuts collide - Japan Today",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUNlUWVXUjAtNk4tbTBGRlpiYVRkX0tzMXd5Tmc2WVBHam5zVW1CMFJZc01TaWUzY0xUcERGbUNMNWJMTUtwVE1adHdyNlNEeDlFdUV1LTNtZEJVdWNYaHc2aExvU2gtTGNGM1RfSGRpT0V4R2VjVUpmM0lfMWZHUGQweUliTDRmTEVOTmtNUS15YlBDWFZ5bWltWFlpOXQ1WDF3VTdrNEdReTN2TktzXzV6QmQwWjhzb1BuUzhaNzE2VWJ5Y0JISDk5UlE1ZEpD?oc=5",
-      "source": "Japan Today",
-      "date": "Mon, 30 Nov 2026 21:31",
-      "published_at": "2026-11-30T21:31:10+00:00",
-      "category": "Middle East"
-    },
-    {
       "title": "A Note from Holly Longdale and Ion Hazzikostas — World of Warcraft - Blizzard News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9NNXR1d2huSjVLcHdKQk1iTE1OLWtnNEJTUkpNeUpadE4tTWxFcDh6bDQ0TlNhSTl3UDd2WEkyTzN2czQwMXNtRHlfdlRSX2JIM2taR3NnSG1Wc1RJMUJLNGplUFNVM1JCcGFvOW83NFQ2Yk8zWDZkYzhybnViWUd2S0EzWFNmRzJBV3pPM051VllkbS0tbnozVQ?oc=5",
       "source": "Blizzard News",
@@ -1010,6 +1002,22 @@
       "date": "Mon, 30 Nov 2026 21:07",
       "published_at": "2026-11-30T21:07:21+00:00",
       "category": "World"
+    },
+    {
+      "title": "Lionesses reporter notebook: Three key questions ahead of pivotal World Cup playoff with Ukraine - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXRPb2w1M3FWZW0zQzZJZXFQZnF3bmozX2dkV0dJUkdQSlFIZ0YwcmdCMVV1YVROTVhsUzgyclZnNmZLMGI2djJoRnJWMmIzc1o2bmFuYnNIOWdZdzdYY3NQdkxFUDZ3MHlwZktuUUlzWGZRaHUxMzIxa3JIcE9RRXpOV2VuS19ySU5sNE9EUXN6TWdBbVg3aF9ycXBRRXpRb2J5NVlYYklTYWV4eVB1c0FFc3NTSFVPS2xyOU1SSW9QLThrNFR2ejM0LWF3bjVOeW1oellqN1VXdzNn?oc=5",
+      "source": "Sky Sports",
+      "date": "Mon, 30 Nov 2026 21:05",
+      "published_at": "2026-11-30T21:05:14+00:00",
+      "category": "World"
+    },
+    {
+      "title": "Paige Spiranac calls her glamorous social media image a 'uniform' as she explains the reason behind it - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxObWhnbkFoazhZclYtOUdzWFN0S1ZGaHZkdjVOMm9aWms5WGxjRktpTjZGVEU2ei1BUXJSc1RsVkJTcV9rWWRST0RHcU94S3ZybjNnT3RGX21FMGhNSmt4UzhPV1Q2bFpEb2pINWxEZkZCSjVJNkg0UDJRM01wanBmVEVvX2d5SDRFdkU4QThZX2ZHWndqLWJoQ2pucktBSFpHY2k4SS1teUd6N012dkI4N0dKclU1YnQwNW9ZcXk1RGJPazN3TlozQnRuVDhjbEt4dmloYmFXdkZtMFlmakpQTTZhN0RyOUlzamctdFNrUTJ4blB1TExmWS1VbjRFTU1fTUxKMzVVZXQ0aTA4ZnVueFQ4cG9mVnVrbGfSAZ8CQVVfeXFMUE1wczBiUmxzRWg3VnA2TGVoRUt0UmJkU2k3b1JKQVA0Q3l6eExKZHRLOUdWTjUtNTQwaF9tQlBuVC04azdVUFhPWkwxSWNmUVpsdFJRbDN6bE1RVGNLN2tPT0ZtMVRGVUdzUVVnNTdDUEs1X0lBYVkwcy1HUXppcWRhWlZpR1BZZXNMMzJOUUoyaUZUOEVtRGJoaVhXQkVJRmVuWWdybVgydW0tZWRiNG9YS0FtVXNjRkhhT0FPWlduaGx3dTJlZ2ZjeGhINkJpLUtIV3p6WG1JYlZZaG5RZXlyeGpKaUxfVngxcUoxYUpXTFAtQ1dlWjYtSENackNUQWVfVGEwUlNtMFR6NjlWbVRLcnFqMEpIa1NkejlwaG8?oc=5",
+      "source": "The Times of India",
+      "date": "Mon, 30 Nov 2026 21:00",
+      "published_at": "2026-11-30T21:00:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "Robby Berger recalls awkward Rory McIlroy encounter as golfer admits he had never heard of Bob Does Sport - The Times of India",
@@ -1132,14 +1140,6 @@
       "category": "Sports"
     },
     {
-      "title": "French court upholds Sarkozy jail term over Libya financing - Africanews",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEFkNDhWcEU4dlhETkN5UjBhUFJaSHlJazQxM1lxeEdGQ2M5ci1LcmFodDdQekNadG45SHRSbjRKMXh5bEU2ZUhIeTUzTjU5R0hZMWx1R2VKcmlFMllsNG55NkZsZlR0bVJfUmo4TTF1OEw2cGM1cTEycEVnbEJPS3V0V0QyajFNdjNON0d0bnJTNmdhTTN6bUhzQk02akxhR3ZJTNIBpAFBVV95cUxOTEFkNDhWcEU4dlhETkN5UjBhUFJaSHlJazQxM1lxeEdGQ2M5ci1LcmFodDdQekNadG45SHRSbjRKMXh5bEU2ZUhIeTUzTjU5R0hZMWx1R2VKcmlFMllsNG55NkZsZlR0bVJfUmo4TTF1OEw2cGM1cTEycEVnbEJPS3V0V0QyajFNdjNON0d0bnJTNmdhTTN6bUhzQk02akxhR3ZJTA?oc=5",
-      "source": "Africanews",
-      "date": "Mon, 30 Nov 2026 19:50",
-      "published_at": "2026-11-30T19:50:47+00:00",
-      "category": "Africa"
-    },
-    {
       "title": "EU’s centre left was once mighty; now it’s out of power almost everywhere. What went wrong? - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2lUb1dGN2VqeldhMmg5dVAzX3VhWjJfNlpYRWNoVnR6aUxCOXZzRUg5SzEzYnczYklLaHI0VjF6cjBTU0Z4X3dMcGVNaFV2UjMwZV9NQ1NFX3h5ZnlXdnpFR2ZCZ0M1QW5qQlFMVnpDT00tamxIZTVMX29KWWxjS0RXSHpYOW9XOGtZYWxIQUFETHp6V3hxQ1d6aXZxcnI1MUk0dkdINndJZ0ZacXJBSC1YSVdMZw?oc=5",
       "source": "The Guardian",
@@ -1178,14 +1178,6 @@
       "date": "Mon, 30 Nov 2026 19:23",
       "published_at": "2026-11-30T19:23:04+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "Nigeria’s Dangote refinery raises $2.05bn in IPO billed as Africa’s largest, ahead of December 1 listing - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONWhoYW9QNkJrcHFHVHg1d0hVb2hMUVIwblpJOXBUYXo1a3VZMzROSXdVcFIzaVpreTdFWEZOR3Y1TjlpcFdia3JIWWlFZTFiNWNlZkEyYVpYVnFYdF9RUTF1dDBpWHFLdlo4Mndna1ZpQUYwaEJDdkM1ZjZ3aVRMdHA0X0FsOVNxZXY5Vy0teGxsVGhMMmN0ZVBRSXFuS1Q5TzRRakRsU21QY2dWSkF5bEdGei05U0QxMnJ1WWcwRHA5ODFnR2JVbFRvVXNOOF9PWGx1Qg?oc=5",
-      "source": "IntelliNews",
-      "date": "Mon, 30 Nov 2026 19:07",
-      "published_at": "2026-11-30T19:07:29+00:00",
-      "category": "Nigeria"
     },
     {
       "title": "How Michael Schumacher's wife Corinna protected his family's privacy after the accident that changed thei - The Times of India",
@@ -1268,14 +1260,6 @@
       "category": "Politics"
     },
     {
-      "title": "Mondesire Moderates Discussion on Black Internationalism and East Africa’s Place in the Global Order - Boston University",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcnhZa2VYZjVVUXkzTGNxd3pVbUxOcVFISF95R0VFbTUxaTJLMm9GRXplYVRNSTJHUVR6d1Z5ZXliLUdiMFcwN1lCN214Vm5HZHlaR2V0VGI3bl9oV1FGWVlubGp5TzRsQTlDTzU2bEZBaWNhY3JvalhsbWRHSEo4dEkwSktsQUI2UVhQT1doSXhHV2VZQ0xDYTVwRl9pX2VhaFlkUHdqdEN5cmNYbmRDNDBOMWh5d1c5eWhBNERsdXIzVHNWckVCMjVDSGlfZWk3Z01Ia0VpUVBzVlk?oc=5",
-      "source": "Boston University",
-      "date": "Mon, 30 Nov 2026 18:00",
-      "published_at": "2026-11-30T18:00:40+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "Capturing America's tiniest falcon - Phys.org",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CUkZKRk1JenVaZFREV0VoWVhBdDVCQkcyUUQ1UzREN1o1bUthTk9ycXlOUkdtaHJZMVk4cTVRY005M2pvUVZLNTRiRHNKWlRiMTZpRWFOTEdIc2ZicFFXMFRkM3RMRzdibXV5cUhTMGZNS25mTFE?oc=5",
       "source": "Phys.org",
@@ -1292,20 +1276,20 @@
       "category": "Europe"
     },
     {
-      "title": "Again, US delivers additional military equipment to Nigeria to boost counterterrorism operations - PRNigeria News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PR0RZVVVSdjJncGVEMEhsRExUdEpWa2VYM1FBbVAwUUg2QU5NZTk1N015dlhyUzlGWGFJVFVTVy1VNGNQX3BJM181bkdwMDJTajBEU3BzeExZZnN0ZElnNjZPM2RLck5CVks0?oc=5",
-      "source": "PRNigeria News",
-      "date": "Mon, 30 Nov 2026 17:58",
-      "published_at": "2026-11-30T17:58:19+00:00",
-      "category": "Nigeria"
-    },
-    {
       "title": "Former Edinburgh teacher Iain Wares sentenced for sex attack in South Africa - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EV0FBQVAzRE5vaDVsRnlSOHE5OGNNc1RhNVpDR295aWJXX1lzcDFNNTJFZHpJUHFrZDB1eTczYjRtd2wwV3FnRjhMU1VEV1ZsYWxPZExteFYxdEU?oc=5",
       "source": "BBC",
       "date": "Mon, 30 Nov 2026 17:56",
       "published_at": "2026-11-30T17:56:34+00:00",
       "category": "Africa"
+    },
+    {
+      "title": "Prince Harry and Meghan Markle will celebrate Christmas in California despite UK return - Daily Express US",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlRIM1lkRDh1NHN3UEJoLXFqaGk3Tmw2ajBzTGMwZVVQRnVBaExjbmFhSFJkWS12SXF4OFZUSUdBcEFjaUt1djg1RG5yTWljWFFWekotWHc2bTZ2bVBCRkQ0UkJIREkzZm8wQy14YWxidlZFUGRZMnZic2dJY2pKTWc0OC12MVRqOVl4R3JzVkNoQklmX1BhMFJTU1lvU1RLaUI5T3Vqd9IBpwFBVV95cUxPNlRIM1lkRDh1NHN3UEJoLXFqaGk3Tmw2ajBzTGMwZVVQRnVBaExjbmFhSFJkWS12SXF4OFZUSUdBcEFjaUt1djg1RG5yTWljWFFWekotWHc2bTZ2bVBCRkQ0UkJIREkzZm8wQy14YWxidlZFUGRZMnZic2dJY2pKTWc0OC12MVRqOVl4R3JzVkNoQklmX1BhMFJTU1lvU1RLaUI5T3Vqdw?oc=5",
+      "source": "Daily Express US",
+      "date": "Mon, 30 Nov 2026 17:56",
+      "published_at": "2026-11-30T17:56:19+00:00",
+      "category": "Entertainment"
     },
     {
       "title": "German Coalition Agrees on Reform of Renewable Energy Subsidies - Bloomberg.com",
@@ -1380,12 +1364,28 @@
       "category": "Germany"
     },
     {
+      "title": "Littler draws Kist in World Championship first round - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIQ0JoRHdpZDRqaF9hNFA0YlY2c2pfamM3c2xMSDA4Z3dxYk5HVVpUZnVBUkhpd3QwcWhNOVZMY043YmhUQlhqSGMweTNrQm1aMHdKOXEtSm5CN1h4d3ktU2JoWFg?oc=5",
+      "source": "BBC",
+      "date": "Mon, 30 Nov 2026 17:09",
+      "published_at": "2026-11-30T17:09:01+00:00",
+      "category": "World"
+    },
+    {
       "title": "Americas Qualifiers: Rosters confirmed for November 30 - FIBA",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTE1XeHNZak5mT3hSQmRVT2pzMEVKelJnU0ZnZUg5MGt0LXhWZEpJVml0b0ZpVUZ4S216TGZ4ZktPdUx3R2c0eFU4Tjg3Nk5SWjJURnhGRkVnSUxDSVBUSzBrOGw3cWl6Tkp6Y2F6UmxyX3RTWjRLOGkxNlBucktlUlM0bEk0TDJybnptc05hdm84VDZUU0JKWlduNE5KbFdNUEtkeFBlVUY5cThJYWdjVDVabFotakJJZ3ZMY0x2SkJnaUpESHVFYWtXWmoyd0xzZy12Nlh1R3JzRE1XUG1BMW1mSVlLQlBIX1FQSQ?oc=5",
       "source": "FIBA",
       "date": "Mon, 30 Nov 2026 17:06",
       "published_at": "2026-11-30T17:06:36+00:00",
       "category": "America"
+    },
+    {
+      "title": "UN food agencies warn of new hunger hotspots as El Niño fears mount - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQk5sb2ZLaUZ3ei1ONjgtYVc0dTFsWDdYMEt2NGJaOFlWNzB5Y0lLYXVXZ2JJTzRyREJCUmpLdWg5T1p6d2NBOEVlaE9jbzIzbzVGeVZ2Z21lSUtfR0pYSDVqLThGOXJYZ0RfTWZWVUE3TVhseDNuMGwyZlhDbFhidVZOMnBOS0I2dVNFZ0xOc1czclE0OGI4M1VzTjZYSXNhNUpDb2JBbUtlQWRYMF9r0gGvAUFVX3lxTFBCTmxvZktpRnd6LU42OC1hVzR1MWxYN1gwS3Y0Ylo4WVY3MHljSUthdVdnYklPNHJEQkJSakt1aDlPWnp3Y0E4RWVoT2NvMjNvNUZ5VnZnbWVJS19HSlhINWotOEY5clhnRF9NZlZVQTdNWGx4M24wbDJmWENsWGJ1Vk4ycE5LQjZ1U0VnTE5zVzNyUTQ4YjgzVXNONlhJc2E1SkNvYkFtS2VBZFgwX2s?oc=5",
+      "source": "Africanews",
+      "date": "Mon, 30 Nov 2026 17:04",
+      "published_at": "2026-11-30T17:04:05+00:00",
+      "category": "Africa"
     },
     {
       "title": "A militant group in Nigeria ramps up homemade drones for attacks on the military - The Independent",
@@ -1428,6 +1428,14 @@
       "category": "Politics"
     },
     {
+      "title": "Can the US ever quit the Middle East? - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mNlVpVGRxRXFPMmYzM0Q2RmR5MkRpYS1fNXZIVl9OLW9sTE9pWFVmX0VkSFlvZHZ5aTdGaWtvX3RpRUdWcUdlLUppXzdCUU1FUVZoU0ZGSWl2QTFaM1RXdjZPYXNYMWstV3NncU03RnY2X2ZGbVVCaXI0UXh1Zw?oc=5",
+      "source": "DW.com",
+      "date": "Mon, 30 Nov 2026 16:35",
+      "published_at": "2026-11-30T16:35:28+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "Nissan puts factory chief at heart of Americas strategy - Automotive Manufacturing Solutions",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0pCSE5POHFDRy12R3JpTWp5QVZqM3hTRV84dWpDM01pZEJlNWNSWW5zNjhHdDdrb2hNZWlESDF2ZlJuZHh5eG9qU3l3aWhnOHZtNFdSRURHSEdKLVlicENzUktwLXgtblhEOWFFYUU2V2dzbzFnZ3hhUjJQalF6NlV6NUNGenk0dVgzN2lOX2F3MVlrYmlOYVY2akJXMHZoVV80NjZhanRoYlpQS3ZkVjlGU3VwdWVzSWYtbURR?oc=5",
       "source": "Automotive Manufacturing Solutions",
@@ -1452,12 +1460,20 @@
       "category": "Politics"
     },
     {
-      "title": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software - Press Gazette",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
-      "source": "Press Gazette",
-      "date": "Mon, 30 Nov 2026 16:09",
-      "published_at": "2026-11-30T16:09:59+00:00",
-      "category": "World"
+      "title": "Nigeria, Saudi-Led Coalition Launch New Counterterrorism Programmes - PRNigeria News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSFNXLVZEUjFhNG9JQlRvc0RseFlzRmdSX09PT0hVS3VBT2RNUFp0LXc5V2dGbUdGLUpCcndPdHlwSkxVVm5ZVV82akZGd2RfcF9iRFNQSkJKSGx4NXQ0cVNBclhhWlM5SVdNYzJQRTJtZw?oc=5",
+      "source": "PRNigeria News",
+      "date": "Mon, 30 Nov 2026 16:28",
+      "published_at": "2026-11-30T16:28:28+00:00",
+      "category": "Nigeria"
+    },
+    {
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFVhSExDVm12MzBPOGFmZ1JXV05PX2gtX2s5TlR1Qk00Z3owZEVHV244WUh1M1VxOXBtczNxaW9BNmMzZmZhQnNIbHpmS05EeTZiSVdMcnBTMlhGR3B4R2hvTnpxMV9vTU9ScEo1YVFlMjNiV2ZRcVpiTU5KZElQT2NnR3VheHl2ZXBBV2NYeHRLQlZoUWNFTWZSQ0w1Zzliejlj?oc=5",
+      "source": "The Guardian",
+      "date": "Mon, 30 Nov 2026 16:26",
+      "published_at": "2026-11-30T16:26:00+00:00",
+      "category": "Politics"
     },
     {
       "title": "STR Opens Subsea Technology Hub In Sharjah To Serve Middle East Offshore Sectors - Ocean News & Technology",
@@ -1468,28 +1484,12 @@
       "category": "Middle East"
     },
     {
-      "title": "Norway warns Gaza ceasefire remains ‘extremely fragile,’ backs Palestinian statehood - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXFCY1ExYmMwS0hqRWVsNmduQ3RBdTJscUw5NEtrSnRweFJZdGRjTV9SVzNBY2MtQ2JjQTdZNGZMS3h1VlpKZnpoVm9QbDg1ZF9aUURpNjdMNi13RG9LN3l3bnV2SXNvYjNCbVprOHJSSTRrLXZRUDVQd0pXalN2bldoNUc5aHFyeU9QdHZZa3YxMkVxUVIzLXVQajNfMFNhOGJOc0JHc1U1Qk9SeGNTTVVXRHdSTzhVSVVzaVFoY28xc03SAcgBQVVfeXFMUDVIak1zd2NRZEkyMzFCLVlRS3h5MjZ1ME4wRkVWZ3N3T1p4cHRiMkNyTGRTT3g1Rlh3S1pEdGJmRVJidGZoZDlqalpvVmZoMWg3bmRTOURqOUc3QjVlblFoOUV1OXJta1daMFJzYmsybjZSTHFybDdOeENrM1pMV1c1US1xNWNBYW5FYUhhYnl0Y0xnMkNraUZrOENRSUFYcXI4NzlFR2lHY0lvRlRTb1dNdmJmZ0syazlSbnpjYnQwenRnU2hCdHk?oc=5",
-      "source": "Middle East Monitor",
-      "date": "Mon, 30 Nov 2026 16:06",
-      "published_at": "2026-11-30T16:06:00+00:00",
-      "category": "Middle East"
-    },
-    {
       "title": "Royal reunion ‘not likely this year’ due to ‘state of relations’ between Harry and William - Daily Express US",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGJDdzdxaVBOenlIUV9nWHdqbVRnTDZTRGJJTGVxU1l6b1NGS25JcGtyeVVGcXNaWDZNTkc2eWZMQmhQZklldFg0c3M5U3RQdUQ3UnRieFNsM2pBRnpMZ3Q5QlhvWXQ2dmhXR2xYWnIwWjhUWVAtMDZiT3daX2l3Ni1Pc3BLNDladmVtV1JOVnUxQ1BvZjdKdkg4YmRRQlhVdjFladIBpAFBVV95cUxQTGJDdzdxaVBOenlIUV9nWHdqbVRnTDZTRGJJTGVxU1l6b1NGS25JcGtyeVVGcXNaWDZNTkc2eWZMQmhQZklldFg0c3M5U3RQdUQ3UnRieFNsM2pBRnpMZ3Q5QlhvWXQ2dmhXR2xYWnIwWjhUWVAtMDZiT3daX2l3Ni1Pc3BLNDladmVtV1JOVnUxQ1BvZjdKdkg4YmRRQlhVdjFlaQ?oc=5",
       "source": "Daily Express US",
       "date": "Mon, 30 Nov 2026 16:04",
       "published_at": "2026-11-30T16:04:29+00:00",
       "category": "Entertainment"
-    },
-    {
-      "title": "Vancouver fencing World Cup relocated over Russian athlete entry ban - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEVEczhnUzZOOW1TZkU5RHFYOFBnOHpuYk1RTWhiR2F5TnFlcVRHcl9JMWswYnBRQmxULWpxaS1Rb3UtMWVUSUtCR0RsT3FhUVhfQjRMaG1zRkUtaEJnUjliZU9OU3lYQ0pUTW9tcTZIR2RKa1J2T3FrakMyR05yT2NEbEtSUW1SUUtvT1RR?oc=5",
-      "source": "Yahoo",
-      "date": "Mon, 30 Nov 2026 15:59",
-      "published_at": "2026-11-30T15:59:00+00:00",
-      "category": "Sports"
     },
     {
       "title": "Germany seeks partners to phaseout the most potent greenhouse gas in the world - Chemistry World",
@@ -1524,6 +1524,14 @@
       "category": "Europe"
     },
     {
+      "title": "Five baobab trees saved from export replanted in nature reserve - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQdIBqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQQ?oc=5",
+      "source": "Africanews",
+      "date": "Mon, 30 Nov 2026 15:39",
+      "published_at": "2026-11-30T15:39:48+00:00",
+      "category": "Africa"
+    },
+    {
       "title": "Remarks by USG DiCarlo to the Security Council on the Middle East [as delivered] - DPPA",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVW94aGtBTTVQT1hhRGZBYXpvMjhUOGxxdmxzZXQ1Q2FFeW5ZU0ZoN3dkV0xRaHVpcDVnR01mZmdVaERoUkVwcjJMelI2T1kwWTFpeVVTcDRFblF0M3dkSS1XS3pSYlBUSVltcWFndFhZNml4SGlGZm15Mk9VN0pqSW1YWE4wNXUwRHdyZ01vRXM0TGxWYWgybjdtNkRMUzhmMUUtMHlva1lCYXJ5QnlTYl9JOG5XZw?oc=5",
       "source": "DPPA",
@@ -1556,28 +1564,12 @@
       "category": "Africa"
     },
     {
-      "title": "MSCI GERMANY COUNTRY SE GRTR EU (^733395-EUR-GRTR) latest stock news and headlines - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzYnhld1daR2ZvU0dLVmhkbUJuNVl6akJjUUdMSjJhQVktMXUzbXduS2plX1FiQW12S3NiVnBMVnloRlVQODdKa193cTRjZGJmRGRlamZWTHRzMW9OWWZNa3hRV000ZVlBdWpn?oc=5",
-      "source": "Yahoo Finance UK",
-      "date": "Mon, 30 Nov 2026 15:03",
-      "published_at": "2026-11-30T15:03:57+00:00",
-      "category": "Germany"
-    },
-    {
       "title": "Abbiati Casino Equipment appoints Brad Broderick as Head of Sales for the Americas - Yogonet",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0tFUnBCdE9KRmxfdVo2V0VSVFh5RkU3Zmd4Nld5SHlNQW0tRGJJODg4Y2I3OTdCNFduX2JQYTJ0YnI2aVE3S2hsTE1xem9QeEV2Y1Y5VVZpZEpIVDhuQ1pBYzVFdnZUNmttLWlsblpmRjB2VHd3aDkxUFZZdS12TzVjNzBETE5jMWZxTkt4NENGcXMxLTEtYzhRRGl1WlZQSkt1TG9MSVJWaU56Yk5ORTV2eWpDSFNzUDJOMllQcXRHZmhVTGxnVEFkQWRpLW9sYmI4YXNPbzhCd28?oc=5",
       "source": "Yogonet",
       "date": "Mon, 30 Nov 2026 14:45",
       "published_at": "2026-11-30T14:45:58+00:00",
       "category": "America"
-    },
-    {
-      "title": "Spain set for sharp turn in immigration policy after conservatives take power - Africanews",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjZIaGtQblpEcmVZQnpqVGo3NXFNS1U5X3RfNWNqQzlaNGZVWGlLeGRFWnRxVUItNGIwU1B1VE84ZFBGY3Q4dWhLa0tZUUNva2FubGZfc2J2cFRldGswUFdzeWxoMXkxYUlTblp0ZDZ3MWNaYkwzWHVXSGx5NFA1bFV2WlZjbm1kXzNMOVU3aGxHaEwwa0hBYWRCb1F3OWZ6MDMxT0VsUlhnOTRkOURlNk5uRDlua1RTdUt4d9IBvAFBVV95cUxOTjZIaGtQblpEcmVZQnpqVGo3NXFNS1U5X3RfNWNqQzlaNGZVWGlLeGRFWnRxVUItNGIwU1B1VE84ZFBGY3Q4dWhLa0tZUUNva2FubGZfc2J2cFRldGswUFdzeWxoMXkxYUlTblp0ZDZ3MWNaYkwzWHVXSGx5NFA1bFV2WlZjbm1kXzNMOVU3aGxHaEwwa0hBYWRCb1F3OWZ6MDMxT0VsUlhnOTRkOURlNk5uRDlua1RTdUt4dw?oc=5",
-      "source": "Africanews",
-      "date": "Mon, 30 Nov 2026 14:39",
-      "published_at": "2026-11-30T14:39:20+00:00",
-      "category": "Africa"
     },
     {
       "title": "China-ASEAN FTA 3.0 takes effect on Dec 1, unlocking new business opportunities through deeper institutional cooperation: experts - Global Times",
@@ -1604,12 +1596,28 @@
       "category": "Asia"
     },
     {
+      "title": "Trump opposes renewed Israeli strikes on Iran before formation of new government - Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzdIMHQwVUl6R2hhejJKUnMxdHFtUjNTVUpjaXZwRFRfMldYd0NnZ2g3cUk3NHYtX0N3T18zODQ4LUktV1FxNmJ2d2w5ZUhLRURwWFd1MEQ2TnVjb2JMV1ZJdWxIWXdZVzVLYU1lVFhGTzZpUEtiTkVWTVNjbWNhd2tyNjBSU2JZTFQ4U0hMU0J5VC00N2xnelRCS3pES2RidVZhejBwN2RkVkFVVGJQN2VtMUduNlBNZC1JNHhRYmlaQdIBxwFBVV95cUxPUlFkbXY0YkdlVHp4VWM2SkVTNGRvVm1YS1RuN21nQVh0VGt5UWdLM1BmMjF5Z1lHZkJTcmN0RXJrUTU3ZHpmVkZ4QTFqTnBwaFA5c0NPOUMzWFZBWjVHb0ZucWtaVDlzRXkxT09GY3RVSUhxT3BOenVzMzc4TzNwUVA2akgxNlNXMkZ2eFczY0hlWkFOZHZyQ2pZcEFDd0tXbWgxX0tGdGRrLUNWY2swYnp5dzRkbm5CQWV6c2hFMXR0Mm8teTJz?oc=5",
+      "source": "Middle East Monitor",
+      "date": "Mon, 30 Nov 2026 14:08",
+      "published_at": "2026-11-30T14:08:00+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "Europe advised to invest billions in AI to keep pace on research - Research Professional News",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOERySGtxQVZHbFRCUDJKTkhhTUh3enhhY2pQbW4yUUQyZ2VJQ1ZrbVh1TkE2a0dFQ1pET2FNOWEzcFdZeld0YXNIRDN4YUlUVTdRcDhISWZ4U2JTaXFfNUR2MzRjR3VWaThNMkl5cjQyN3Z2VFpkaW5mUzFORDA1VlV0dU1MN21mbVBhb1R0M28wTnFLTloxdjNCQ0xHUnhBREw1VGFSNWZJdVkxeFBNNjdVVG4xVm5GUlhZMFRQY3hDcVFxRmY3ZkJqVnFUa2dweWlGOWlOYw?oc=5",
       "source": "Research Professional News",
       "date": "Mon, 30 Nov 2026 13:52",
       "published_at": "2026-11-30T13:52:21+00:00",
       "category": "Europe"
+    },
+    {
+      "title": "Nigeria's economy expands nearly 5% in Q3, fastest in over five years - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR09OYnhKR0xtRF94YkY2emZFN3daSXUwRmEzMzhYZ1FoM21Yc1BOcVBTcTZ2ZlRvVmMyRUJzODFXaEJYVGU0VS1CVzhGa3lIeEN1V2VtTnEtMlgwU0RrTncwNk9INi15d3Rkd1VMMEtRNERxcVZTSEJhS0NKRnBpaWpXZV9fMXNtNDBFWnZxNlNNYjBzangtMDRyZW11UFVUOWZLQzY5ZW5nb2VMcDFoLXp1T1EzZDZUTmdpTw?oc=5",
+      "source": "marketscreener.com",
+      "date": "Mon, 30 Nov 2026 13:50",
+      "published_at": "2026-11-30T13:50:27+00:00",
+      "category": "Nigeria"
     },
     {
       "title": "German police close Christmas market in city of Trier, citing possible threat - Anadolu Ajansı",
@@ -1692,6 +1700,14 @@
       "category": "Entertainment"
     },
     {
+      "title": "German film industry expresses alarm at 2027 funding shortfall - Screen Daily",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0xIQU5sNS1fRi1ZRXVxV3E5WUk2QV9HNWFCY2xTdkozTlpLSFlZZEhnWi1lMVozalE2blNTWkFOZld0cTRkb2V2dTVkTzZ1Nl9pM05UeFVNUHQ4RUNad2xoS2FleUNySmNNbU9EdVNfRDIyT1hsMDFnQUJ2eU9LcU95cGRUbmMtQzFWWWhtNDI5dVNwUmdiNGVNdjY2OW90TFBVczFvTHpKajN6YWk4Uw?oc=5",
+      "source": "Screen Daily",
+      "date": "Mon, 30 Nov 2026 12:30",
+      "published_at": "2026-11-30T12:30:09+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "School assembly news headlines for December 1, 2026: Top national, international, sports and business news - Education Times",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMzJCdVNtQWZxZzFYdlVSc21hZ0Q1UUFHclpKaGdMenBvT1dvUXJOallSbWFmX29YVGFYRERON3FKaW1hUlYzWGIzN0Rpbnlma21pb2tkUG12ejVERTZjZHhzVHFxTWFwaUpqTHl5c0k1RzhPZWdIa3RFV3JFQ3ExUVNCRjQ1VTNnYk5oLWxqZ0JjTEV5TUk3Rld0bW8yb191MlRxV3JOcWZyT3ZoMm1DN1VBXzRVTExXbm5JVF9LaHYwb1BqS2dxeE10M0dZS3hOcDhBWmZUQUxqal9DVGdJcllpVktoa05YdUpVMTZtNkNuZWxXVmJV?oc=5",
       "source": "Education Times",
@@ -1746,14 +1762,6 @@
       "date": "Mon, 30 Nov 2026 11:04",
       "published_at": "2026-11-30T11:04:29+00:00",
       "category": "Business"
-    },
-    {
-      "title": "New Zealand's Jordie Barrett named world player of the year - BBC",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRWstcU5qVVdPV0JlclJLVGRpMVNzQjlZaEhKWmtsLVlRTTBJdFJYY0xPLVQxQkg5S09sZjBIVGtMOWRTOHZRallEXzlLWEw2YWREZ3RRZ0ZOck9SYmgzZ0p6LUJNSl9VaF83ag?oc=5",
-      "source": "BBC",
-      "date": "Mon, 30 Nov 2026 11:03",
-      "published_at": "2026-11-30T11:03:16+00:00",
-      "category": "World"
     },
     {
       "title": "Symposium on Emotions and International Law: Emotions and Conflict Management - Opinio Juris",
@@ -1876,6 +1884,14 @@
       "category": "Nigeria"
     },
     {
+      "title": "Europe must step up to defend the ICC - Prospect Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWRseGZPSGs1Q0tKblY3R1JxdGlOdVEzNEpEWGczRzlpVWJNV3p6WmxKZW1fQU1vcmo4XzBYMnF2NENjTi1lclY4RFViRXVxWnFvV1hWcXUwWHZKY1dUOGlkcldsWDNrVm1uakx4UU1XVnJ5T2tkQTJ4aWc2dlhkYURqWmgtX2RmdzVtZkVxVHJYR1FweUV6Y3BqWElnSlVQVVdNRzVkUHhXQQ?oc=5",
+      "source": "Prospect Magazine",
+      "date": "Mon, 30 Nov 2026 06:02",
+      "published_at": "2026-11-30T06:02:37+00:00",
+      "category": "Politics"
+    },
+    {
       "title": "‘We drilled all the easy wells’: Is America’s fracking boom over? - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTi1oMFJoYk5TTXIzU0NUZGVGUjN1NlE2SnBZNGFlVGZGUDdVSmlwaGJvLTJmUlExMG1EUFctelgtSVMxZkNZaVlnYklnbzdCaDNac2U4NVlma3poWFM0TU9aWFlZNTVEZnpOLXQ4SjVZTnFYTlpoRWw2NDY4R2pGTmpZTno?oc=5",
       "source": "Financial Times",
@@ -1892,28 +1908,12 @@
       "category": "Entertainment"
     },
     {
-      "title": "John Wayne’s son responds as officials debate stripping airport named after star - Daily Express US",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEhfX0VGUEl2QW5GNEdOanFDTkN5aHFOZEFta0x5NXJfa19BdVV2T1ZaQ2tRSFU1QXlyM28ySFN4WnBWZU04SVoxdWdfRUw3ZzJTUm54TEN1ZE1Tdk5hOU1UbTZELXE0OTR4ZDNmLTR3ZXN2YkkyOXJydW1tazZ2ZmxEUWFiVkVVQ0hGZmxXYmxBMUdlT3N2S1FidXh5aXZ1Z1pVQXNmQlIwUlpDaFHSAa4BQVVfeXFMT3RIX19FRlBJdkFuRjRHTmpxQ05DeWhxTmRBbWtMeTVyX2tfQXVVdk9WWkNrUUhVNUF5cjNvMkhTeFpwVmVNOElaMXVnX0VMN2cyU1JueExDdWRNU3ZOYTlNVG02RC1xNDk0eGQzZi00d2VzdmJJMjlycnVtbWs2dmZsRFFhYlZFVUNIRmZsV2JsQTFHZU9zdktRYnV4eWl2dWdaVUFzZkJSMFJaQ2hR?oc=5",
-      "source": "Daily Express US",
-      "date": "Mon, 30 Nov 2026 04:34",
-      "published_at": "2026-11-30T04:34:00+00:00",
-      "category": "Entertainment"
-    },
-    {
       "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
       "source": "McKinsey & Company",
       "date": "Mon, 30 Nov 2026 00:00",
       "published_at": "2026-11-30T00:00:00+00:00",
       "category": "Business"
-    },
-    {
-      "title": "COP31: Antalya’s no-deal outcome isn’t the real story - Lowy Institute",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEhfZ2VvNlZIcFNOdFhzRlRGa1g2UjREUGlWRGVXTjFQX0pJaTM5WjZ2QV9Hb3A0MzdIZjhwTkpuQlF3Um12UWRqYlljM0VyOTJjbF8yNWRVTGh5SlBnRmtTMkh3ZFdIbnpHUmdaOHlfT1hDZXY3S2JNeXJWV3JfZllhUWk5M2E2dGowWTNVcGFaT0ZCaTNSYUhEWlV1WkU?oc=5",
-      "source": "Lowy Institute",
-      "date": "Sun, 29 Nov 2026 23:05",
-      "published_at": "2026-11-29T23:05:00+00:00",
-      "category": "Politics"
     },
     {
       "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes - The Guardian",
