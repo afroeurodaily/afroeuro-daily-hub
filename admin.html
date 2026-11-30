@@ -522,6 +522,56 @@ async function loadComments() {
 }
 
 $('refreshComments').onclick = loadComments;
+// AFROEURO Analytics Connection
+
+async function loadAdminAnalytics() {
+  const fields = {
+    analyticsVisitors: 'unique_viewers',
+    analyticsActive: 'active_users',
+    analyticsViews: 'post_views',
+    analyticsPosts: 'published_posts',
+    analyticsLikes: 'total_likes',
+    analyticsComments: 'total_comments'
+  };
+
+  try {
+    const { data, error } =
+      await db.rpc('admin_analytics');
+
+    if (error) throw error;
+
+    for (const [id, key] of Object.entries(fields)) {
+      const element = document.getElementById(id);
+      if (element) {
+        element.textContent = data[key] ?? 0;
+      }
+    }
+  } catch (error) {
+    console.error('Analytics:', error.message);
+    for (const id of Object.keys(fields)) {
+      const element = document.getElementById(id);
+      if (element) element.textContent = '—';
+    }
+  }
+}
+
+db.auth.onAuthStateChange((event, session) => {
+  setTimeout(() => {
+    if (session) {
+      loadAdminAnalytics();
+    } else {
+      document.querySelectorAll('#analyticsPanel h2[id]')
+        .forEach(el => el.textContent = '—');
+    }
+  }, 0);
+});
+
+setInterval(async () => {
+  const { data } = await db.auth.getSession();
+  if (data.session) loadAdminAnalytics();
+}, 30000);
+
+// End AFROEURO Analytics Connection
 </script>  
 </body>
 </html>
