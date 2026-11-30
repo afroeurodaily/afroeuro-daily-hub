@@ -74,7 +74,7 @@ async function loadCommunityPosts() {
       const card = document.createElement('article');
       card.className = 'card';
       card.style.minWidth = '0';
-
+      card.id = 'post-' + post.id;
       const imageURL = safeURL(post.image_url);
       const videoURL = safeURL(post.video_url);
 
@@ -616,17 +616,21 @@ alert('Comment submitted. Awaiting approval.');
   }
 });
 shareButton.addEventListener('click', async () => {
+  const postURL = new URL(window.location.href);
+  postURL.searchParams.set('post', post.id);
+  postURL.hash = '';
+
   const shareData = {
     title: post.title || 'AFROEURO Daily Hub',
     text: post.title || '',
-    url: window.location.href
+    url: postURL.href
   };
 
   try {
     if (navigator.share) {
       await navigator.share(shareData);
     } else {
-      await navigator.clipboard.writeText(window.location.href);
+      await navigator.clipboard.writeText(postURL.href);
       shareButton.textContent = '✓ Link copied';
 
       setTimeout(() => {
@@ -644,7 +648,28 @@ card.append(actions, commentPanel);
 
     container.replaceChildren(fragment);
     container.dataset.snapshot = snapshot;
+const requestedPost = new URLSearchParams(
+  window.location.search
+).get('post');
 
+if (requestedPost && !container.dataset.postOpened) {
+  const targetPost = document.getElementById(
+    'post-' + requestedPost
+  );
+
+  if (targetPost) {
+    container.dataset.postOpened = 'true';
+
+    targetPost.style.scrollMarginTop = '100px';
+
+    requestAnimationFrame(() => {
+      targetPost.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    });
+  }
+}
   } catch (error) {
     if (!container.dataset.snapshot) {
       container.textContent =
