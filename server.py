@@ -71,6 +71,21 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path=urlparse(self.path).path
+        if path == '/data.json':
+            from urllib.request import urlopen
+            try:
+                with urlopen(
+                    'https://raw.githubusercontent.com/afroeurodaily/afroeuro-daily-hub/main/data.json',
+                    timeout=8
+                ) as response:
+                    fresh_data = response.read()
+                json.loads(fresh_data)
+            except Exception:
+                pass
+            else:
+                self.send(fresh_data, 200, 'application/json; charset=utf-8')
+                return
+
 
         static_files = {
             '/data.json': ('data.json', 'application/json; charset=utf-8'),
