@@ -2,6 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+  <!-- AFROEURO Google Analytics -->
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+  dataLayer.push(arguments);
+}
+
+function startAfroEuroAnalytics() {
+  if (window.afroAnalyticsStarted) return;
+  window.afroAnalyticsStarted = true;
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-QMQG4TXT1R';
+  document.head.appendChild(script);
+
+  gtag('js', new Date());
+  gtag('config', 'G-QMQG4TXT1R', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+}
+</script>
+<!-- End Google Analytics -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071b2b">
 <link rel="icon" type="image/png" href="/favicon.PNG">
@@ -753,5 +778,70 @@ setInterval(loadRates, 3600000);
 setInterval(loadFeeds, 30000);
 </script>
 <script src="./community.js"></script>
+<!-- AFROEURO Cookie Consent -->
+<div id="afroCookieBanner" hidden style="position:fixed;bottom:0;left:0;right:0;background:#071b2b;color:white;padding:20px;z-index:99999;box-shadow:0 -4px 20px #0003;">
+  <strong>We respect your privacy</strong>
+  <p style="font-size:14px;line-height:1.6;">
+    We use optional Google Analytics cookies to understand how visitors use AFROEURO Daily Hub. You can accept or reject analytics cookies.
+  </p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;">
+    <button id="afroAccept" type="button" style="background:white;color:#071b2b;padding:12px 20px;border:0;border-radius:8px;cursor:pointer;">
+      Accept analytics
+    </button>
+    <button id="afroReject" type="button" style="background:white;color:#071b2b;padding:12px 20px;border:0;border-radius:8px;cursor:pointer;">
+      Reject analytics
+    </button>
+  </div>
+</div>
+
+<button id="afroCookieSettings" type="button" style="position:fixed;bottom:8px;left:8px;z-index:9998;background:#071b2b;color:white;border:1px solid white;border-radius:6px;padding:8px;font-size:12px;cursor:pointer;">
+  Cookie settings
+</button>
+
+<script>
+(function () {
+  const key = 'afroAnalyticsConsent';
+  const banner = document.getElementById('afroCookieBanner');
+  const measurement = 'G-QMQG4TXT1R';
+
+  let consent = localStorage.getItem(key);
+
+  window['ga-disable-' + measurement] = consent !== 'accepted';
+
+  if (consent === 'accepted') {
+    startAfroEuroAnalytics();
+  } else if (consent !== 'rejected') {
+    banner.hidden = false;
+  }
+
+  document.getElementById('afroAccept').onclick = function () {
+    localStorage.setItem(key, 'accepted');
+    window['ga-disable-' + measurement] = false;
+    startAfroEuroAnalytics();
+    banner.hidden = true;
+  };
+
+  document.getElementById('afroReject').onclick = function () {
+    localStorage.setItem(key, 'rejected');
+    window['ga-disable-' + measurement] = true;
+
+    document.cookie.split(';').forEach(function (cookie) {
+      const name = cookie.split('=')[0].trim();
+      if (name === '_ga' || name.startsWith('_ga_')) {
+        ['', location.hostname, '.' + location.hostname].forEach(function (domain) {
+          document.cookie = name + '=; Max-Age=0; path=/' + (domain ? '; domain=' + domain : '');
+        });
+      }
+    });
+
+    location.reload();
+  };
+
+  document.getElementById('afroCookieSettings').onclick = function () {
+    banner.hidden = false;
+  };
+})();
+</script>
+<!-- End AFROEURO Cookie Consent -->
 </body>
 </html>
