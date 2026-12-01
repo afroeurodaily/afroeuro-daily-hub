@@ -421,14 +421,41 @@ likeButton.addEventListener('click', async () => {
   await loadLikeCount();
 });
 
-saveButton.addEventListener('click', () =>
-  toggleInteraction(
+async function loadSaveCount() {
+  try {
+    const response = await fetch(
+      url + '/rest/v1/public_post_save_counts?select=save_count&post_id=eq.' +
+      encodeURIComponent(post.id),
+      {
+        headers: { apikey: key },
+        cache: 'no-store'
+      }
+    );
+
+    if (!response.ok) return;
+
+    const rows = await response.json();
+    const count = Number(rows[0]?.save_count || 0);
+    const saved = saveButton.textContent.includes('Saved');
+
+    saveButton.textContent =
+      (saved ? '✓ Saved' : '🔖 Save') + ' (' + count + ')';
+
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+saveButton.addEventListener('click', async () => {
+  await toggleInteraction(
     'post_saves',
     saveButton,
     '🔖 Save',
     '✓ Saved'
-  )
-);
+  );
+
+  await loadSaveCount();
+});
 
 // RESTORE LIKES AND SAVES
 async function restoreInteractions() {
@@ -469,7 +496,10 @@ async function restoreInteractions() {
   }
 }
 
-restoreInteractions().finally(loadLikeCount);
+restoreInteractions().finally(() => {
+  loadLikeCount();
+  loadSaveCount();
+});
 // POST VIEW COUNTER
 const viewLabel = document.createElement('span');
 viewLabel.textContent = '👁 Views';
