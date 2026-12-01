@@ -559,57 +559,113 @@ commentToggle.style.cssText =
 
 commentPanel.append(commentToggle, commentArea);
 
+const commentList = document.createElement('div');
+const commentInput = document.createElement('textarea');
+const submitComment = document.createElement('button');
+const commentStatus = document.createElement('div');
+
+commentInput.placeholder = 'Write your comment here...';
+commentInput.setAttribute('aria-label', 'Write your comment');
+commentInput.rows = 3;
+commentInput.maxLength = 1000;
+
+commentInput.style.cssText =
+  'width:100%;box-sizing:border-box;padding:12px;border:1px solid #d5e0e5;border-radius:12px;font-size:16px;margin:12px 0;resize:vertical;';
+
+submitComment.type = 'button';
+submitComment.textContent = 'Post comment';
+
+submitComment.style.cssText =
+  'background:#087b60;color:white;border:0;border-radius:10px;padding:12px 20px;font-weight:700;cursor:pointer;width:100%;';
+
+commentStatus.style.cssText =
+  'font-size:13px;color:#667986;margin:10px 0;';
+
+commentStatus.setAttribute('role', 'status');
+commentStatus.textContent =
+  'Comments are subject to approval.';
+
+commentArea.append(
+  commentList,
+  commentInput,
+  submitComment,
+  commentStatus
+);
+
 async function loadComments() {
   try {
-    const headers = { apikey: key };
-
-    const token = localStorage.getItem('afroeuro_access_token');
-
-    if (token) {
-      headers.Authorization = 'Bearer ' + token;
-    }
+    const { accessToken } = await getVisitorSession();
 
     const response = await fetch(
       url + '/rest/v1/post_comments?select=content&post_id=eq.' +
       encodeURIComponent(post.id) +
       '&approved=eq.true',
-      { headers }
+      {
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + accessToken
+        }
+      }
     );
 
-    if (!response.ok) return;
+    if (!response.ok) {
+      throw new Error(await response.text());
+    }
 
     const comments = await response.json();
 
-    commentArea.replaceChildren();
+    commentList.replaceChildren();
 
-commentToggle.textContent =
-  'View comments (' + comments.length + ')';
+    commentToggle.textContent =
+      'View comments (' + comments.length + ')';
 
-    add(commentArea, 'strong', 'Comments (' + comments.length + ')');
+    if (!comments.length) {
+      add(commentList, 'p', 'No comments yet.');
+    }
 
     comments.forEach(comment => {
-      const item = add(commentArea, 'p', comment.content);
+      const item = document.createElement('p');
+      item.textContent = comment.content;
 
       item.style.cssText =
-        'background:#f4f7f8;padding:10px;border-radius:10px;margin:8px 0;';
+        'background:#f4f7f8;padding:12px;border-radius:10px;margin:8px 0;overflow-wrap:anywhere;';
+
+      commentList.append(item);
     });
 
   } catch (error) {
     console.error(error);
+    commentList.textContent =
+      'Unable to load comments. Please try again.';
   }
 }
 
-loadComments();
+commentButton.addEventListener('click', () => {
+  commentPanel.open = true;
+  commentInput.focus();
+  loadComments();
+});
 
-commentButton.addEventListener('click', async () => {
-  const content = prompt('Write your comment:');
+commentPanel.addEventListener('toggle', () => {
+  if (commentPanel.open) loadComments();
+});
 
-  if (!content || !content.trim()) return;
+submitComment.addEventListener('click', async () => {
+  const content = commentInput.value.trim();
 
-  commentButton.disabled = true;
+  if (!content) {
+    commentStatus.textContent =
+      'Please write a comment first.';
+    return;
+  }
+
+  submitComment.disabled = true;
+  commentInput.disabled = true;
+  submitComment.textContent = 'Posting...';
 
   try {
-    const { accessToken, userId } = await getVisitorSession();
+    const { accessToken, userId } =
+      await getVisitorSession();
 
     const response = await fetch(
       url + '/rest/v1/post_comments',
@@ -624,7 +680,7 @@ commentButton.addEventListener('click', async () => {
         body: JSON.stringify({
           post_id: post.id,
           user_id: userId,
-          content: content.trim(),
+          content: content,
           approved: false
         })
       }
@@ -634,14 +690,22 @@ commentButton.addEventListener('click', async () => {
       throw new Error(await response.text());
     }
 
+    commentInput.value = '';
+    commentStatus.style.color = '#087b60';
+    commentStatus.textContent =
+      'Comment submitted successfully. Awaiting approval.';
+
     await loadComments();
-alert('Comment submitted. Awaiting approval.');
 
   } catch (error) {
     console.error(error);
-    alert('Unable to submit comment.');
+    commentStatus.style.color = '#c62828';
+    commentStatus.textContent =
+      'Unable to submit comment. Please try again.';
   } finally {
-    commentButton.disabled = false;
+    submitComment.disabled = false;
+    commentInput.disabled = false;
+    submitComment.textContent = 'Post comment';
   }
 });
 shareButton.addEventListener('click', async () => {
