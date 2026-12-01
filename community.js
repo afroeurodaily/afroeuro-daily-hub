@@ -627,9 +627,15 @@ async function loadComments() {
 
     commentList.replaceChildren();
 
-    commentToggle.textContent =
-      'View comments (' + comments.length + ')';
+    const totalComments = comments.reduce(
+  (total, comment) =>
+    total + 1 + (comment.comment_replies || []).length,
+  0
+);
 
+commentToggle.textContent =
+  'View comments (' + totalComments + ')';
+commentButton.textContent = '💬 Comment (' + totalComments + ')';
     if (!comments.length) {
       add(commentList, 'p', 'No comments yet.');
     }
