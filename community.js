@@ -608,7 +608,7 @@ async function loadComments() {
     const { accessToken, userId } = await getVisitorSession();
 
     const response = await fetch(
-      url + '/rest/v1/post_comments?select=id,user_id,content,display_name,created_at,edited_at,comment_likes(user_id),comment_replies(id,user_id,display_name,content,created_at)&post_id=eq.' +
+      url + '/rest/v1/post_comments?select=id,user_id,content,display_name,created_at,edited_at,comment_likes(user_id),comment_replies(id,user_id,display_name,content,created_at,parent_reply_id)&post_id=eq.' +
       encodeURIComponent(post.id) +
       '&approved=eq.true',
       {
@@ -791,6 +791,7 @@ replyList.style.cssText =
   'margin-left:18px;padding-left:12px;border-left:2px solid #d5e0e5;margin-top:10px;';
 
 const replies = comment.comment_replies || [];
+let parentReplyId = null;
 
 replies.sort((a, b) =>
   new Date(a.created_at) - new Date(b.created_at)
@@ -800,7 +801,7 @@ replies.forEach(reply => {
   const replyItem = document.createElement('div');
 
   replyItem.style.cssText =
-    'background:white;border-radius:10px;padding:12px;margin:8px 0;';
+    'background:white;border-radius:10px;padding:12px;margin:8px 0;overflow-wrap:anywhere;';
 
   const replyName =
     (reply.display_name || '').trim() || 'Guest visitor';
@@ -816,34 +817,66 @@ replies.forEach(reply => {
     replyName.charAt(0).toUpperCase();
 
   replyAvatar.style.cssText =
-    'width:30px;height:30px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;';
-replyAvatar.style.background =
-  avatarColor(replyAvatar.textContent);
+    'width:30px;height:30px;flex-shrink:0;border-radius:50%;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;';
 
-replyProfile.append(replyAvatar);
-add(replyProfile, 'strong', replyName);
-replyItem.append(replyProfile);
+  replyAvatar.style.background =
+    avatarColor(replyAvatar.textContent);
 
-const replyingTo = add(
-  replyItem,
-  'div',
-  'Replying to @' + displayName
-);
+  replyProfile.append(replyAvatar);
+  add(replyProfile, 'strong', replyName);
+  replyItem.append(replyProfile);
 
-replyingTo.style.cssText =
-  'color:#087b60;font-size:12px;font-weight:600;margin:8px 0 4px;';
+  const parentReply = replies.find(
+    r => r.id === reply.parent_reply_id
+  );
+
+  const targetName = parentReply
+    ? (parentReply.display_name || '').trim() || 'Guest visitor'
+    : displayName;
+
+  const replyingTo = add(
+    replyItem,
+    'div',
+    'Replying to @' + targetName
+  );
+
+  replyingTo.style.cssText =
+    'color:#087b60;font-size:12px;font-weight:600;margin:8px 0 4px;';
+
   const replyMessage =
     add(replyItem, 'p', reply.content || '');
 
   replyMessage.style.cssText =
     'margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere;';
 
-  const replyTime = add(replyItem, 'small',
-    new Date(reply.created_at).toLocaleString('en-GB'));
+  const replyTime = add(
+    replyItem,
+    'small',
+    new Date(reply.created_at).toLocaleString('en-GB')
+  );
 
   replyTime.style.cssText =
     'color:#667986;font-size:11px;';
 
+  const nestedReplyButton =
+    document.createElement('button');
+
+  nestedReplyButton.type = 'button';
+  nestedReplyButton.textContent = '↩ Reply';
+
+  nestedReplyButton.style.cssText =
+    'display:block;background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:8px 0;';
+
+  nestedReplyButton.onclick = () => {
+    if (sendReply.disabled) return;
+    parentReplyId = reply.id;
+    replyLabel.textContent = 'Replying to @' + replyName;
+    replyInput.setAttribute('aria-label', 'Reply to ' + replyName);
+    replyBox.style.display = 'block';
+    replyInput.focus();
+  };
+
+  replyItem.append(nestedReplyButton);
   replyList.append(replyItem);
 });
 
@@ -895,11 +928,17 @@ replyBox.append(replyInput, replyControls);
 item.append(replyBox);
 
 replyButton.onclick = () => {
+  if (sendReply.disabled) return;
+
+  parentReplyId = null;
+  replyLabel.textContent = 'Replying to @' + displayName;
+  replyInput.setAttribute('aria-label', 'Reply to ' + displayName);
   replyBox.style.display = 'block';
   replyInput.focus();
 };
 
 cancelReply.onclick = () => {
+  parentReplyId = null;
   replyBox.style.display = 'none';
   replyInput.value = '';
 };
@@ -932,11 +971,12 @@ sendReply.onclick = async () => {
         },
         body: JSON.stringify({
           comment_id: comment.id,
-          user_id: session.userId,
-          display_name: visitorName,
-          content: replyContent
-        })
-      }
+parent_reply_id: parentReplyId,
+user_id: session.userId,
+display_name: visitorName,
+content: replyContent
+    })
+    }
     );
 
     if (!result.ok) {
