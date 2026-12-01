@@ -605,10 +605,10 @@ commentArea.append(
 
 async function loadComments() {
   try {
-    const { accessToken } = await getVisitorSession();
+    const { accessToken, userId } = await getVisitorSession();
 
     const response = await fetch(
-      url + '/rest/v1/post_comments?select=content,display_name,created_at&post_id=eq.' +
+      url + '/rest/v1/post_comments?select=id,user_id,content,display_name,created_at,edited_at&post_id=eq.' +
       encodeURIComponent(post.id) +
       '&approved=eq.true',
       {
@@ -663,7 +663,120 @@ async function loadComments() {
         'font-size:11px;color:#667986;';
     }
   }
+if (comment.edited_at) {
+  const edited = add(item, 'small', 'Edited');
+  edited.style.cssText =
+    'color:#667986;font-size:11px;';
+}
 
+if (userId && comment.user_id === userId) {
+  const controls = document.createElement('div');
+
+  controls.style.cssText =
+    'display:flex;gap:18px;margin-top:10px;';
+
+  const editButton = document.createElement('button');
+  editButton.type = 'button';
+  editButton.textContent = '✎ Edit';
+
+  editButton.style.cssText =
+    'background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:4px;';
+
+  const deleteButton = document.createElement('button');
+  deleteButton.type = 'button';
+  deleteButton.textContent = '🗑 Delete';
+
+  deleteButton.style.cssText =
+    'background:none;border:0;color:#c62828;font-weight:600;cursor:pointer;padding:4px;';
+
+  editButton.onclick = async () => {
+    const updated = prompt(
+      'Edit your comment:',
+      comment.content
+    );
+
+    if (updated === null) return;
+
+    const content = updated.trim();
+
+    if (!content || content.length > 1000) {
+      alert('Enter between 1 and 1000 characters.');
+      return;
+    }
+
+    try {
+      const session = await getVisitorSession();
+
+      const result = await fetch(
+        url + '/rest/v1/rpc/edit_own_comment',
+        {
+          method: 'POST',
+          headers: {
+            apikey: key,
+            Authorization: 'Bearer ' + session.accessToken,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            p_comment_id: comment.id,
+            p_content: content
+          })
+        }
+      );
+
+      if (!result.ok || await result.json() !== true) {
+        throw new Error('Edit failed');
+      }
+
+      await loadComments();
+
+    } catch (error) {
+      console.error(error);
+      alert('Unable to edit comment. Please try again.');
+    }
+  };
+
+  deleteButton.onclick = async () => {
+    if (!confirm('Delete your comment permanently?')) {
+      return;
+    }
+
+    try {
+      const session = await getVisitorSession();
+
+      const result = await fetch(
+        url + '/rest/v1/post_comments?id=eq.' +
+        encodeURIComponent(comment.id),
+        {
+          method: 'DELETE',
+          headers: {
+            apikey: key,
+            Authorization: 'Bearer ' + session.accessToken,
+            Prefer: 'return=representation'
+          }
+        }
+      );
+
+      if (!result.ok) {
+        throw new Error('Delete failed');
+      }
+
+      const deleted = await result.json();
+
+      if (!deleted.length) {
+        throw new Error('Comment not deleted');
+      }
+
+      await loadComments();
+
+    } catch (error) {
+      console.error(error);
+      alert('Unable to delete comment. Please try again.');
+    }
+  };
+
+  controls.append(editButton, deleteButton);
+  item.append(controls);
+}
   commentList.append(item);
 });
 
