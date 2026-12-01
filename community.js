@@ -608,7 +608,7 @@ async function loadComments() {
     const { accessToken, userId } = await getVisitorSession();
 
     const response = await fetch(
-      url + '/rest/v1/post_comments?select=id,user_id,content,display_name,created_at,edited_at&post_id=eq.' +
+      url + '/rest/v1/post_comments?select=id,user_id,content,display_name,created_at,edited_at,comment_likes(user_id),comment_replies(id,user_id,display_name,content,created_at)&post_id=eq.' +
       encodeURIComponent(post.id) +
       '&approved=eq.true',
       {
@@ -640,11 +640,30 @@ async function loadComments() {
   item.style.cssText =
     'background:#f4f7f8;padding:12px;border-radius:10px;margin:8px 0;overflow-wrap:anywhere;';
 
-  const name = add(item, 'strong',
-    comment.display_name || 'Guest visitor');
+  const displayName =
+  (comment.display_name || '').trim() || 'Guest visitor';
 
-  name.style.cssText =
-    'color:#142b3b;font-size:14px;';
+const profile = document.createElement('div');
+
+profile.style.cssText =
+  'display:flex;align-items:center;gap:10px;margin-bottom:8px;';
+
+const avatar = document.createElement('div');
+
+avatar.textContent = displayName.charAt(0).toUpperCase();
+
+avatar.style.cssText =
+  'width:38px;height:38px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;';
+
+const name = document.createElement('strong');
+
+name.textContent = displayName;
+
+name.style.cssText =
+  'color:#142b3b;font-size:14px;';
+
+profile.append(avatar, name);
+item.append(profile);
 
   const message = add(item, 'p',
     comment.content || '');
@@ -668,6 +687,197 @@ if (comment.edited_at) {
   edited.style.cssText =
     'color:#667986;font-size:11px;';
 }
+const reactions = document.createElement('div');
+
+reactions.style.cssText =
+  'display:flex;gap:18px;margin-top:10px;align-items:center;';
+
+const likes = comment.comment_likes || [];
+
+let liked = likes.some(like => like.user_id === userId);
+let likeCount = likes.length;
+
+const likeButton = document.createElement('button');
+likeButton.type = 'button';
+
+likeButton.style.cssText =
+  'background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:4px;';
+
+function updateLikeButton() {
+  likeButton.textContent =
+    (liked ? '❤️' : '🤍') + ' Like (' + likeCount + ')';
+  likeButton.setAttribute('aria-pressed', String(liked));
+}
+
+updateLikeButton();
+
+likeButton.onclick = async () => {
+  likeButton.disabled = true;
+
+  try {
+    const session = await getVisitorSession();
+
+    const headers = {
+      apikey: key,
+      Authorization: 'Bearer ' + session.accessToken,
+      'Content-Type': 'application/json',
+      Prefer: 'return=representation'
+    };
+
+    const endpoint = url + '/rest/v1/comment_likes';
+
+    const result = liked
+      ? await fetch(
+          endpoint + '?comment_id=eq.' +
+          encodeURIComponent(comment.id) +
+          '&user_id=eq.' +
+          encodeURIComponent(session.userId),
+          { method: 'DELETE', headers }
+        )
+      : await fetch(endpoint, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            comment_id: comment.id,
+            user_id: session.userId
+          })
+        });
+
+    if (!result.ok) {
+      throw new Error(await result.text());
+    }
+
+    const changed = await result.json();
+
+    if (!changed.length) {
+      throw new Error('Like not updated');
+    }
+
+    likeCount += liked ? -1 : 1;
+    liked = !liked;
+
+    updateLikeButton();
+
+  } catch (error) {
+    console.error(error);
+    alert('Unable to update like. Please try again.');
+  } finally {
+    likeButton.disabled = false;
+  }
+};
+
+reactions.append(likeButton);
+item.append(reactions);
+const replyButton = document.createElement('button');
+replyButton.type = 'button';
+replyButton.textContent = '↩ Reply';
+
+replyButton.style.cssText =
+  'background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:4px;';
+
+reactions.append(replyButton);
+
+const replyList = document.createElement('div');
+
+replyList.style.cssText =
+  'margin-left:18px;padding-left:12px;border-left:2px solid #d5e0e5;margin-top:10px;';
+
+const replies = comment.comment_replies || [];
+
+replies.sort((a, b) =>
+  new Date(a.created_at) - new Date(b.created_at)
+);
+
+replies.forEach(reply => {
+  const replyItem = document.createElement('div');
+
+  replyItem.style.cssText =
+    'background:white;border-radius:10px;padding:12px;margin:8px 0;';
+
+  const replyName =
+    (reply.display_name || '').trim() || 'Guest visitor';
+
+  const replyProfile = document.createElement('div');
+
+  replyProfile.style.cssText =
+    'display:flex;align-items:center;gap:8px;';
+
+  const replyAvatar = document.createElement('div');
+
+  replyAvatar.textContent =
+    replyName.charAt(0).toUpperCase();
+
+  replyAvatar.style.cssText =
+    'width:30px;height:30px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;';
+
+  replyProfile.append(replyAvatar);
+  add(replyProfile, 'strong', replyName);
+  replyItem.append(replyProfile);
+
+  const replyMessage =
+    add(replyItem, 'p', reply.content || '');
+
+  replyMessage.style.cssText =
+    'margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere;';
+
+  const replyTime = add(replyItem, 'small',
+    new Date(reply.created_at).toLocaleString('en-GB'));
+
+  replyTime.style.cssText =
+    'color:#667986;font-size:11px;';
+
+  replyList.append(replyItem);
+});
+
+item.append(replyList);
+
+replyButton.onclick = async () => {
+  const replyContent = prompt('Write your reply:');
+
+  if (!replyContent || !replyContent.trim()) return;
+
+  const visitorName =
+    nameInput.value.trim() || 'Guest visitor';
+
+  replyButton.disabled = true;
+
+  try {
+    const session = await getVisitorSession();
+
+    const result = await fetch(
+      url + '/rest/v1/comment_replies',
+      {
+        method: 'POST',
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + session.accessToken,
+          'Content-Type': 'application/json',
+          Prefer: 'return=minimal'
+        },
+        body: JSON.stringify({
+          comment_id: comment.id,
+          user_id: session.userId,
+          display_name: visitorName,
+          content: replyContent.trim()
+        })
+      }
+    );
+
+    if (!result.ok) {
+      throw new Error(await result.text());
+    }
+
+    await loadComments();
+
+  } catch (error) {
+    console.error(error);
+    alert('Unable to publish reply. Please try again.');
+  } finally {
+    replyButton.disabled = false;
+  }
+};
+
+
 
 if (userId && comment.user_id === userId) {
   const controls = document.createElement('div');
