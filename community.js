@@ -552,7 +552,7 @@ const commentPanel = document.createElement('details');
 
 const commentToggle = document.createElement('summary');
 
-commentToggle.textContent = 'View / Hide Comments';
+commentToggle.textContent = 'View comments';
 
 commentToggle.style.cssText =
   'cursor:pointer;font-weight:700;padding:12px 0;color:#142b3b;';
@@ -1214,7 +1214,7 @@ shareButton.addEventListener('click', async () => {
     console.error(error);
   }
 });
-
+loadComments();
 card.append(actions, commentPanel);
       fragment.append(card);
     });
