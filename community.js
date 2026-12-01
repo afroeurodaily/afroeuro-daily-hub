@@ -583,7 +583,7 @@ commentStatus.style.cssText =
 
 commentStatus.setAttribute('role', 'status');
 commentStatus.textContent =
-  'Comments are subject to approval.';
+  'Comments are published instantly.';
 
 const nameInput = document.createElement('input');
 
@@ -716,7 +716,7 @@ submitComment.addEventListener('click', async () => {
           user_id: userId,
           content: content,
           display_name: nameInput.value.trim() || 'Guest visitor',
-approved: false
+approved: true
         })
       }
     );
@@ -728,7 +728,7 @@ approved: false
     commentInput.value = '';
     commentStatus.style.color = '#087b60';
     commentStatus.textContent =
-      'Comment submitted successfully. Awaiting approval.';
+      'Your comment has been published successfully!';
 
     await loadComments();
 
