@@ -638,7 +638,7 @@ async function loadComments() {
   const item = document.createElement('div');
 
   item.style.cssText =
-    'background:#f4f7f8;padding:12px;border-radius:10px;margin:8px 0;overflow-wrap:anywhere;';
+   'background:#f4f7f8;padding:8px;border-radius:8px;margin:5px 0;overflow-wrap:anywhere;font-size:13px;line-height:1.35;'; 
 
   const displayName =
   (comment.display_name || '').trim() || 'Guest visitor';
@@ -646,14 +646,14 @@ async function loadComments() {
 const profile = document.createElement('div');
 
 profile.style.cssText =
-  'display:flex;align-items:center;gap:10px;margin-bottom:8px;';
+  'display:flex;align-items:center;gap:6px;margin-bottom:4px;';
 
 const avatar = document.createElement('div');
 
 avatar.textContent = displayName.charAt(0).toUpperCase();
 
 avatar.style.cssText =
-  'width:38px;height:38px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;';
+  'width:28px;height:28px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;';
 const avatarColor = (initial) => {
   const index = initial.toUpperCase().charCodeAt(0) - 65;
   const hue = index >= 0 && index < 26
@@ -668,7 +668,7 @@ const name = document.createElement('strong');
 name.textContent = displayName;
 
 name.style.cssText =
-  'color:#142b3b;font-size:14px;';
+  'color:#142b3b;font-size:13px;';
 
 profile.append(avatar, name);
 item.append(profile);
@@ -677,7 +677,7 @@ item.append(profile);
     comment.content || '');
 
   message.style.cssText =
-    'margin:6px 0;white-space:pre-wrap;';
+    'margin:3px 0;font-size:13px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere;';
 
   if (comment.created_at) {
     const date = new Date(comment.created_at);
@@ -698,7 +698,7 @@ if (comment.edited_at) {
 const reactions = document.createElement('div');
 
 reactions.style.cssText =
-  'display:flex;gap:18px;margin-top:10px;align-items:center;';
+  'display:flex;gap:12px;margin-top:4px;align-items:center;flex-wrap:wrap;';
 
 const likes = comment.comment_likes || [];
 
@@ -709,7 +709,7 @@ const likeButton = document.createElement('button');
 likeButton.type = 'button';
 
 likeButton.style.cssText =
-  'background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:4px;';
+  'background:none;border:0;color:#087b60;font-size:12px;font-weight:600;cursor:pointer;padding:4px;min-height:24px;';
 
 function updateLikeButton() {
   likeButton.textContent =
@@ -781,14 +781,14 @@ replyButton.type = 'button';
 replyButton.textContent = '↩ Reply';
 
 replyButton.style.cssText =
-  'background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:4px;';
+  'background:none;border:0;color:#087b60;font-size:12px;font-weight:600;cursor:pointer;padding:4px;min-height:24px;';
 
 reactions.append(replyButton);
 
 const replyList = document.createElement('div');
 
 replyList.style.cssText =
-  'margin-left:18px;padding-left:12px;border-left:2px solid #d5e0e5;margin-top:10px;';
+  'margin-left:10px;padding-left:8px;border-left:2px solid #d5e0e5;margin-top:5px;';
 
 const replies = comment.comment_replies || [];
 let parentReplyId = null;
@@ -801,7 +801,7 @@ replies.forEach(reply => {
   const replyItem = document.createElement('div');
 
   replyItem.style.cssText =
-    'background:white;border-radius:10px;padding:12px;margin:8px 0;overflow-wrap:anywhere;';
+    'background:white;border-radius:8px;padding:8px;margin:4px 0;overflow-wrap:anywhere;font-size:13px;line-height:1.35;';
 
   const replyName =
     (reply.display_name || '').trim() || 'Guest visitor';
@@ -809,7 +809,7 @@ replies.forEach(reply => {
   const replyProfile = document.createElement('div');
 
   replyProfile.style.cssText =
-    'display:flex;align-items:center;gap:8px;';
+    'display:flex;align-items:center;gap:6px;font-size:13px;';
 
   const replyAvatar = document.createElement('div');
 
@@ -817,7 +817,7 @@ replies.forEach(reply => {
     replyName.charAt(0).toUpperCase();
 
   replyAvatar.style.cssText =
-    'width:30px;height:30px;flex-shrink:0;border-radius:50%;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;';
+    'width:24px;height:24px;flex-shrink:0;border-radius:50%;color:white;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;';
 
   replyAvatar.style.background =
     avatarColor(replyAvatar.textContent);
@@ -841,13 +841,13 @@ replies.forEach(reply => {
   );
 
   replyingTo.style.cssText =
-    'color:#087b60;font-size:12px;font-weight:600;margin:8px 0 4px;';
+    'color:#087b60;font-size:11px;font-weight:600;margin:3px 0 2px;';
 
   const replyMessage =
     add(replyItem, 'p', reply.content || '');
 
   replyMessage.style.cssText =
-    'margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere;';
+    'margin:3px 0;font-size:13px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere;';
 
   const replyTime = add(
     replyItem,
@@ -865,7 +865,7 @@ replies.forEach(reply => {
   nestedReplyButton.textContent = '↩ Reply';
 
   nestedReplyButton.style.cssText =
-    'display:block;background:none;border:0;color:#087b60;font-weight:600;cursor:pointer;padding:8px 0;';
+    'display:block;background:none;border:0;color:#087b60;font-size:12px;font-weight:600;cursor:pointer;padding:4px 0;min-height:24px;';
 
   nestedReplyButton.onclick = () => {
     if (sendReply.disabled) return;
