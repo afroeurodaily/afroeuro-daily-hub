@@ -1216,6 +1216,28 @@ shareButton.addEventListener('click', async () => {
         shareButton.textContent = '↗ Share';
       }, 2000);
     }
+    const { accessToken, userId } = await getVisitorSession();
+
+const shareResponse = await fetch(
+  url + '/rest/v1/post_shares',
+  {
+    method: 'POST',
+    headers: {
+      apikey: key,
+      Authorization: 'Bearer ' + accessToken,
+      'Content-Type': 'application/json',
+      Prefer: 'return=minimal'
+    },
+    body: JSON.stringify({
+      post_id: post.id,
+      user_id: userId
+    })
+  }
+);
+
+if (!shareResponse.ok) {
+  console.error(await shareResponse.text());
+}
   } catch (error) {
     console.error(error);
   }
