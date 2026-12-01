@@ -585,8 +585,19 @@ commentStatus.setAttribute('role', 'status');
 commentStatus.textContent =
   'Comments are subject to approval.';
 
+const nameInput = document.createElement('input');
+
+nameInput.type = 'text';
+nameInput.placeholder = 'Your name (optional)';
+nameInput.maxLength = 50;
+nameInput.setAttribute('aria-label', 'Your name (optional)');
+
+nameInput.style.cssText =
+  'width:100%;box-sizing:border-box;padding:12px;border:1px solid #d5e0e5;border-radius:12px;font-size:16px;margin:12px 0 0;';
+
 commentArea.append(
   commentList,
+  nameInput,
   commentInput,
   submitComment,
   commentStatus
@@ -597,7 +608,7 @@ async function loadComments() {
     const { accessToken } = await getVisitorSession();
 
     const response = await fetch(
-      url + '/rest/v1/post_comments?select=content&post_id=eq.' +
+      url + '/rest/v1/post_comments?select=content,display_name,created_at&post_id=eq.' +
       encodeURIComponent(post.id) +
       '&approved=eq.true',
       {
@@ -624,14 +635,37 @@ async function loadComments() {
     }
 
     comments.forEach(comment => {
-      const item = document.createElement('p');
-      item.textContent = comment.content;
+  const item = document.createElement('div');
 
-      item.style.cssText =
-        'background:#f4f7f8;padding:12px;border-radius:10px;margin:8px 0;overflow-wrap:anywhere;';
+  item.style.cssText =
+    'background:#f4f7f8;padding:12px;border-radius:10px;margin:8px 0;overflow-wrap:anywhere;';
 
-      commentList.append(item);
-    });
+  const name = add(item, 'strong',
+    comment.display_name || 'Guest visitor');
+
+  name.style.cssText =
+    'color:#142b3b;font-size:14px;';
+
+  const message = add(item, 'p',
+    comment.content || '');
+
+  message.style.cssText =
+    'margin:6px 0;white-space:pre-wrap;';
+
+  if (comment.created_at) {
+    const date = new Date(comment.created_at);
+
+    if (!isNaN(date.getTime())) {
+      const time = add(item, 'div',
+        date.toLocaleString('en-GB'));
+
+      time.style.cssText =
+        'font-size:11px;color:#667986;';
+    }
+  }
+
+  commentList.append(item);
+});
 
   } catch (error) {
     console.error(error);
@@ -681,7 +715,8 @@ submitComment.addEventListener('click', async () => {
           post_id: post.id,
           user_id: userId,
           content: content,
-          approved: false
+          display_name: nameInput.value.trim() || 'Guest visitor',
+approved: false
         })
       }
     );
