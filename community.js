@@ -635,7 +635,7 @@ async function loadComments() {
 
 commentToggle.textContent =
   'View comments (' + totalComments + ')';
-commentButton.textContent = '💬 Comment (' + totalComments + ')';
+commentButton.textContent = '💬 ' + totalComments;
     if (!comments.length) {
       add(commentList, 'p', 'No comments yet.');
     }
