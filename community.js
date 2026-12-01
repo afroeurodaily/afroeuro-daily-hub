@@ -1213,7 +1213,7 @@ shareButton.addEventListener('click', async () => {
       shareButton.textContent = '✓ Link copied';
 
       setTimeout(() => {
-        shareButton.textContent = '↗ Share';
+        loadShareCount();
       }, 2000);
     }
     const { accessToken, userId } = await getVisitorSession();
@@ -1237,11 +1237,37 @@ const shareResponse = await fetch(
 
 if (!shareResponse.ok) {
   console.error(await shareResponse.text());
+} else {
+  await loadShareCount();
 }
   } catch (error) {
     console.error(error);
   }
 });
+      async function loadShareCount() {
+  try {
+    const response = await fetch(
+      url + '/rest/v1/public_post_share_counts?select=share_count&post_id=eq.' +
+      encodeURIComponent(post.id),
+      {
+        headers: {
+          apikey: key
+        }
+      }
+    );
+
+    if (!response.ok) return;
+
+    const rows = await response.json();
+    const count = Number(rows[0]?.share_count || 0);
+
+    shareButton.textContent = '↗ Share (' + count + ')';
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+loadShareCount();
 loadComments();
 card.append(actions, commentPanel);
       fragment.append(card);
