@@ -654,7 +654,15 @@ avatar.textContent = displayName.charAt(0).toUpperCase();
 
 avatar.style.cssText =
   'width:38px;height:38px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;';
+const avatarColor = (initial) => {
+  const index = initial.toUpperCase().charCodeAt(0) - 65;
+  const hue = index >= 0 && index < 26
+    ? (index * 137.508) % 360
+    : 200;
+  return `hsl(${hue}, 65%, 35%)`;
+};
 
+avatar.style.background = avatarColor(avatar.textContent);
 const name = document.createElement('strong');
 
 name.textContent = displayName;
@@ -809,11 +817,21 @@ replies.forEach(reply => {
 
   replyAvatar.style.cssText =
     'width:30px;height:30px;flex-shrink:0;border-radius:50%;background:#087b60;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;';
+replyAvatar.style.background =
+  avatarColor(replyAvatar.textContent);
 
-  replyProfile.append(replyAvatar);
-  add(replyProfile, 'strong', replyName);
-  replyItem.append(replyProfile);
+replyProfile.append(replyAvatar);
+add(replyProfile, 'strong', replyName);
+replyItem.append(replyProfile);
 
+const replyingTo = add(
+  replyItem,
+  'div',
+  'Replying to @' + displayName
+);
+
+replyingTo.style.cssText =
+  'color:#087b60;font-size:12px;font-weight:600;margin:8px 0 4px;';
   const replyMessage =
     add(replyItem, 'p', reply.content || '');
 
@@ -831,15 +849,73 @@ replies.forEach(reply => {
 
 item.append(replyList);
 
-replyButton.onclick = async () => {
-  const replyContent = prompt('Write your reply:');
+const replyBox = document.createElement('div');
 
-  if (!replyContent || !replyContent.trim()) return;
+replyBox.style.cssText =
+  'display:none;margin:12px 0;padding:12px;background:white;border:1px solid #d5e0e5;border-radius:12px;';
+
+const replyLabel = add(
+  replyBox,
+  'div',
+  'Replying to @' + displayName
+);
+
+replyLabel.style.cssText =
+  'color:#087b60;font-size:13px;font-weight:700;margin-bottom:8px;';
+
+const replyInput = document.createElement('textarea');
+
+replyInput.placeholder = 'Write your reply...';
+replyInput.setAttribute('aria-label', 'Reply to ' + displayName);
+
+replyInput.style.cssText =
+  'width:100%;box-sizing:border-box;min-height:80px;padding:12px;border:1px solid #d5e0e5;border-radius:10px;font-size:16px;resize:vertical;';
+
+const replyControls = document.createElement('div');
+
+replyControls.style.cssText =
+  'display:flex;justify-content:flex-end;gap:10px;margin-top:8px;';
+
+const cancelReply = document.createElement('button');
+cancelReply.type = 'button';
+cancelReply.textContent = 'Cancel';
+
+cancelReply.style.cssText =
+  'background:#f4f7f8;color:#142b3b;border:0;padding:10px 16px;border-radius:8px;cursor:pointer;';
+
+const sendReply = document.createElement('button');
+sendReply.type = 'button';
+sendReply.textContent = 'Post reply';
+
+sendReply.style.cssText =
+  'background:#087b60;color:white;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;';
+
+replyControls.append(cancelReply, sendReply);
+replyBox.append(replyInput, replyControls);
+item.append(replyBox);
+
+replyButton.onclick = () => {
+  replyBox.style.display = 'block';
+  replyInput.focus();
+};
+
+cancelReply.onclick = () => {
+  replyBox.style.display = 'none';
+  replyInput.value = '';
+};
+
+sendReply.onclick = async () => {
+  const replyContent = replyInput.value.trim();
+
+  if (!replyContent || sendReply.disabled) return;
 
   const visitorName =
     nameInput.value.trim() || 'Guest visitor';
 
-  replyButton.disabled = true;
+  sendReply.disabled = true;
+  cancelReply.disabled = true;
+  replyInput.disabled = true;
+  sendReply.textContent = 'Posting...';
 
   try {
     const session = await getVisitorSession();
@@ -858,7 +934,7 @@ replyButton.onclick = async () => {
           comment_id: comment.id,
           user_id: session.userId,
           display_name: visitorName,
-          content: replyContent.trim()
+          content: replyContent
         })
       }
     );
@@ -867,13 +943,19 @@ replyButton.onclick = async () => {
       throw new Error(await result.text());
     }
 
+    replyInput.value = '';
+    replyBox.style.display = 'none';
+
     await loadComments();
 
   } catch (error) {
     console.error(error);
     alert('Unable to publish reply. Please try again.');
   } finally {
-    replyButton.disabled = false;
+    sendReply.disabled = false;
+    cancelReply.disabled = false;
+    replyInput.disabled = false;
+    sendReply.textContent = 'Post reply';
   }
 };
 
