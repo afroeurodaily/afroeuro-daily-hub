@@ -88,6 +88,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
         static_files = {
+            '/saved.html': ('saved.html', 'text/html; charset=utf-8'),
             '/data.json': ('data.json', 'application/json; charset=utf-8'),
             '/community.js': ('community.js', 'application/javascript; charset=utf-8'),
             '/sitemap.xml': ('sitemap.xml', 'application/xml; charset=utf-8'),
