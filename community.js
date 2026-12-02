@@ -282,13 +282,31 @@ box.append(card);
   }
 
   try {
-    const response = await fetch(
-      url + '/rest/v1/posts?select=id,category,title,description,image_url,video_url,link_url,created_at&published=eq.true&order=created_at.desc&limit=50',
-      {
-        headers: { apikey: key },
-        cache: 'no-store'
-      }
-    );
+    const searchInput = document.getElementById('post-search-input');
+const searchTerm = searchInput?.value.trim() || '';
+
+const query = new URLSearchParams({
+  select: 'id,category,title,description,image_url,video_url,link_url,created_at',
+  published: 'eq.true',
+  order: 'created_at.desc',
+  limit: '50'
+});
+
+if (searchTerm) {
+  const term = searchTerm.replace(/[\\%*_,()."]/g, ' ').trim();
+
+  if (term) {
+    query.set('or', `(title.ilike.*${term}*,description.ilike.*${term}*)`);
+  }
+}
+
+const response = await fetch(
+  url + '/rest/v1/posts?' + query.toString(),
+  {
+    headers: { apikey: key },
+    cache: 'no-store'
+  }
+);
 
     if (!response.ok) {
       throw new Error('Unable to load posts');
@@ -1561,8 +1579,34 @@ if (requestedPost && !container.dataset.postOpened) {
 }
 
 function startCommunityPosts() {
+  const form = document.getElementById('post-search-form');
+  const input = document.getElementById('post-search-input');
+
+  if (form && input) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const pageURL = new URL(window.location.href);
+      pageURL.searchParams.delete('post');
+      history.replaceState(null, '', pageURL.href);
+
+      loadCommunityPosts();
+    });
+
+    input.addEventListener('input', () => {
+      if (!input.value.trim()) {
+        loadCommunityPosts();
+      }
+    });
+  }
+
   loadCommunityPosts();
-  setInterval(loadCommunityPosts, 60000);
+
+  setInterval(() => {
+    if (!input || !input.value.trim()) {
+      loadCommunityPosts();
+    }
+  }, 60000);
 }
 
 if (document.readyState === 'loading') {
