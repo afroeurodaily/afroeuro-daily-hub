@@ -1,66 +1,6 @@
 {
-  "updated_at": "2026-12-01T23:55:42.521138+00:00",
+  "updated_at": "2026-12-02T00:01:07.274670+00:00",
   "football": [
-    {
-      "home": "Lecce",
-      "away": "Atalanta",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "status": "FT",
-      "state": "post",
-      "score": "1–2",
-      "date": "2026-11-30T17:30Z",
-      "league": "ita.1",
-      "league_name": "Serie A"
-    },
-    {
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-      "status": "FT",
-      "state": "post",
-      "score": "0–1",
-      "date": "2026-11-30T19:45Z",
-      "league": "ita.1",
-      "league_name": "Serie A"
-    },
-    {
-      "home": "Espanyol",
-      "away": "Getafe",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-      "status": "FT",
-      "state": "post",
-      "score": "0–0",
-      "date": "2026-11-30T20:00Z",
-      "league": "esp.1",
-      "league_name": "La Liga"
-    },
-    {
-      "home": "Benfica",
-      "away": "FC Famalicao",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "status": "FT",
-      "state": "post",
-      "score": "4–0",
-      "date": "2026-11-30T20:15Z",
-      "league": "por.1",
-      "league_name": "Primeira Liga"
-    },
-    {
-      "home": "Casa Pia",
-      "away": "Braga",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-      "status": "FT",
-      "state": "post",
-      "score": "1–1",
-      "date": "2026-11-30T20:15Z",
-      "league": "por.1",
-      "league_name": "Primeira Liga"
-    },
     {
       "home": "Coventry City",
       "away": "Ipswich Town",
@@ -492,6 +432,126 @@
       "date": "2026-12-03T20:00Z",
       "league": "eng.1",
       "league_name": "Premier League"
+    },
+    {
+      "home": "Telstar",
+      "away": "FC Groningen",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:00Z",
+      "league": "ned.1",
+      "league_name": "Eredivisie"
+    },
+    {
+      "home": "MC Alger",
+      "away": "Zamalek",
+      "home_logo": "",
+      "away_logo": "",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:00Z",
+      "league": "caf.champions",
+      "league_name": "CAF Champions League"
+    },
+    {
+      "home": "Bayern Munich",
+      "away": "SC Paderborn 07",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:30Z",
+      "league": "ger.1",
+      "league_name": "Bundesliga"
+    },
+    {
+      "home": "Wimborne Town",
+      "away": "Bradford City",
+      "home_logo": "",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:30Z",
+      "league": "eng.fa",
+      "league_name": "FA Cup"
+    },
+    {
+      "home": "Bologna",
+      "away": "AS Roma",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:45Z",
+      "league": "ita.1",
+      "league_name": "Serie A"
+    },
+    {
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:45Z",
+      "league": "fra.1",
+      "league_name": "Ligue 1"
+    },
+    {
+      "home": "Wycombe Wanderers",
+      "away": "Milton Keynes Dons",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T19:45Z",
+      "league": "eng.fa",
+      "league_name": "FA Cup"
+    },
+    {
+      "home": "Alavés",
+      "away": "Espanyol",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T20:00Z",
+      "league": "esp.1",
+      "league_name": "La Liga"
+    },
+    {
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T20:00Z",
+      "league": "eng.2",
+      "league_name": "Championship"
+    },
+    {
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+      "status": "Scheduled",
+      "state": "pre",
+      "score": "",
+      "date": "2026-12-04T20:15Z",
+      "league": "por.1",
+      "league_name": "Primeira Liga"
     }
   ],
   "news": [
@@ -544,14 +604,6 @@
       "category": "World"
     },
     {
-      "title": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM3R0QjJqMWx6RHVXZjZBMl9vUWFGeDFqc0poZS1kbzhFXzJuVGVpYTl2clNCTm1sTG5UVmhYV0taM1RIb2ZVdkYtMXNEVHVjS0Y0NUhQek5SdWNVNkRabkw1V044ZmhYV1p3c2tBUWEwVS1OMnR0WThyOUdleURzS01CRzRqOVhCZ3dsbEc5RmQ2cThsQi04UGRJTXF1RUdPbzl6eUpTY0ZaYVMzOEwxcHBTQQ?oc=5",
-      "source": "investingLive",
-      "date": "Tue, 01 Dec 2026 21:56",
-      "published_at": "2026-12-01T21:56:40+00:00",
-      "category": "America"
-    },
-    {
       "title": "Mines or missiles?: What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmVVZXhscEkzRG5yMnpEVUJfWF83RjBZYXlKc3ZuV3lfY25fZjQ3TlV5ejJ1aENEUWR6Z3RDeXZzTXFaUDRURjJOcFQtRjc0cllsOXh1d2liU3Q5b2xHa1h1TTBRNGVtT18tdGVGbi1TSDBjdTh5YmppTXMycG8yQnczLXZ6aVhhODNYYWh6ZTlrR1ZiRkpPQTdfYlBMTWhHOVNN?oc=5",
       "source": "Middle East Eye",
@@ -566,22 +618,6 @@
       "date": "Tue, 01 Dec 2026 21:48",
       "published_at": "2026-12-01T21:48:00+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Sephora Expands Artemis Patrick's Leadership to Latin America - WWD",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemc3TEpXVWFOMGZ0Nk5Mdnd6X2VER055RlNZWWc1QlJrejF6ZHdiRVBWanZTYzJlZ1ZlcTVvalBjWEl0Ykd2ZkFDNmw4UTExd2xHWGJyclQtOHlaUm5vZjFEcEZDYXhlLWFHcGhBQlpUMUNTbm1McFcxclEzRU4wc2w3REctbjZUa1hpSnVob18zTFpra2M0cHNlN3h6Yno0WmhtWA?oc=5",
-      "source": "WWD",
-      "date": "Tue, 01 Dec 2026 21:34",
-      "published_at": "2026-12-01T21:34:58+00:00",
-      "category": "America"
-    },
-    {
-      "title": "America’s Cup: Naples’ toxic controversy - Scuttlebutt Sailing News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakU1VXZ1MUZ1SmpkbEVtRkdiVGtuZm5UcFRZN2hTcS1RZ1h4eUJ6YUVUajd1TFpaOE9RSWoyNEdsbHE3WmJDYmZHVmkyM3FrR1BtTjJEck5kcVV3eVdyZEhVMHlteVhLcVp1NWp2RUZlUXZDd1RwaHZYdW91M1ZTNnhGV3NQZ1ZmS2lzag?oc=5",
-      "source": "Scuttlebutt Sailing News",
-      "date": "Tue, 01 Dec 2026 21:30",
-      "published_at": "2026-12-01T21:30:23+00:00",
-      "category": "America"
     },
     {
       "title": "AI correlation risks threaten insurability: Zurich report - Insurance Asia",
@@ -824,14 +860,6 @@
       "category": "Entertainment"
     },
     {
-      "title": "America’s new chip controls will hit China’s AI industry hard - The Economist",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285OGxQS182MzB6M3pfWk5PV09XaXpUb1dNcTR0TFNIQU1JcFN3bmhkUkdQMk1NMm5yTUs0eG1ULWUyQVRHZjhpdFlPZUl3ZFZydXNPU3MtWnRNbTZ6SlRXM2pDb0FSTmZLaGQ3ZHg4ZnVzcTBCdjRLa0tZUjFJWXd2QlZ2V2xyX1Ywd2RmaFhObVMwb2hEd1Y2SzdVTGs?oc=5",
-      "source": "The Economist",
-      "date": "Tue, 01 Dec 2026 17:56",
-      "published_at": "2026-12-01T17:56:52+00:00",
-      "category": "America"
-    },
-    {
       "title": "Global shifts fuel uncertainty, disrupt value chains and raise financing costs: Planning Minister - Dailynewsegypt",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON0h6b28zQWZyMk0yOHYxXzlXV09yM0EteXljS0hCRGtuck5SVWdRYnJ0M3QydGJ0TWVYaTZXZVcyNmZlaWhEenJoUWR0SUxNcHVXbGhaY19NUlJFUlpoeXNHTENaQUxuUWsxQVdwTWYtdVJnR0pkU29QWmdfdDByUnRXUzQ4RmJRVWNDRmlSVFZMd0RiX21kM2x2OEFMUzlmcHA0a3VXT01KblRxQUxuUmhVaGRNa09zUkxneEJ4aTAyMzVaZ1NrVDR6bWc3ZXM?oc=5",
       "source": "Dailynewsegypt",
@@ -864,12 +892,28 @@
       "category": "Politics"
     },
     {
+      "title": "Exclusive | Pope Leo XIV could headline next World Economic Forum to talk about AI, spirituality: sources - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3hmYzRYQW1ZMHpLcDZPNW14TTVLNHdkM2I4aEk0ZVFQZF9PMDdFTjg1MHQ5V1pyRDBBQlhsbnJOWndsSUQxeDJFQnVRVEJGMlg0cUxtRkp6Skk3X2dkU1lFcDRRUkVMNGNoenB5dmhsbEVFWFMtdWtUYlJpN3ItVVV2V1NtTHZNcTdyQjBQZkpvc3dzYVFVWTEyZlB4TTdzbXdXUmljRlBPeDUyZXdnSFVrVmVlUXhIN25MSWxNNlRkWDUtNWdPdlZfRQ?oc=5",
+      "source": "New York Post",
+      "date": "Tue, 01 Dec 2026 17:08",
+      "published_at": "2026-12-01T17:08:00+00:00",
+      "category": "Business"
+    },
+    {
       "title": "The future of global security: New threats, new rules - Harvard Kennedy School",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHF2cmIwZW96QjRBQU5RYnBpY09mVlZiVXlNalotMXhjYUhfNHl0OUlMemI2Q2JSVDVzY1NoNm1sVTEtYkhaRm50RU0tVzJVVl9Wc1ZOSGdDUWRzbkVDREY4MGlXOHZ3TnRTbG5VZ2RJNXpoN3hJeXBDQWQ4dElQanZhMEZSdmRNQ0pyU042SVVaVDNk?oc=5",
       "source": "Harvard Kennedy School",
       "date": "Tue, 01 Dec 2026 17:00",
       "published_at": "2026-12-01T17:00:09+00:00",
       "category": "Politics"
+    },
+    {
+      "title": "UnionPay partners with ChamsSwitch on online acceptance in Nigeria - The Paypers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXhvRDdJb2tuc2NnVGttb3Q3YU5CY3EtdU9SRjZORUNmakFDa3NsT3JPeTJCX3BjRG5vY0pocXY2Um5iY0kxZlMwa0pFRkt3WkZ2S3BKNm81MFM2R1hSR2RRRy1qUF85UnNyeGZDaXdHdHB4eTRidHVTc3UtRnIxTm90RGRzRGlDbWFqRGhLdkNtSUpaVF9jeF8yN2dkOGxGN21taHln?oc=5",
+      "source": "The Paypers",
+      "date": "Tue, 01 Dec 2026 16:56",
+      "published_at": "2026-12-01T16:56:48+00:00",
+      "category": "Nigeria"
     },
     {
       "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo - BBC",
@@ -894,14 +938,6 @@
       "date": "Tue, 01 Dec 2026 16:46",
       "published_at": "2026-12-01T16:46:37+00:00",
       "category": "Entertainment"
-    },
-    {
-      "title": "America's Cup: Équipe de France sailors and the trophy they dream of winning - Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXYyUVpVNlloQjZiQzh1WE5FNnZueGJqNExkTV9ZRlFUNUd6ZHhTalJMcnhIQjN4TGR4U0RDbE9xNkZRV0tnYjhJYzV2NnhKekdLYVliejJldkthdjZ1RXZ4UmQ0UUdFc2VmWEFRVENINTJMVXl4d1NkRzB3ekR5Vzg2NnFLZjRLZFQ1ZXRjWTM?oc=5",
-      "source": "Sail-World.com",
-      "date": "Tue, 01 Dec 2026 16:16",
-      "published_at": "2026-12-01T16:16:00+00:00",
-      "category": "America"
     },
     {
       "title": "Brydon Carse: England fast bowler impresses for Lions as he bids for Test recall in South Africa - Sky Sports",
@@ -976,28 +1012,12 @@
       "category": "Germany"
     },
     {
-      "title": "America’s Cup makes a rare appearance in Paris - Sailweb",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTEwQ3dLb2R5NkYxY1lqR3JYX1Rlb2VNLUdRQVE3TWRRR3VtM1hLaTNRbGtELUVzRHlvMFNndVVYZUNfbF9SNTQtTWtzRmR4amVKdERQR2JGWE1PclBCYmtQWnAwWUpneVZEZzZLUGl6ZEkxRUNSUDNfQmptcEw1VzBZeGtieVdzbkpR?oc=5",
-      "source": "Sailweb",
-      "date": "Tue, 01 Dec 2026 14:39",
-      "published_at": "2026-12-01T14:39:52+00:00",
-      "category": "America"
-    },
-    {
-      "title": "SocGen announces Americas hires targeting US expansion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDJkbS1uUG9tWmVZLWdqZ3hHLTlBTUdzR1RNSU0yaFZpNTM1LTBqN0VlY3V6RmZpQXQxcjFRNmJWUC04VFJfdjk5czctSEhxVjd5b1ZOUEc1Z1dadnhLVWxZaWlpRnI0b0dtck5TbEdVZEF2QldLZzVXVWJsak9vUjlkb2pfTWFFTVI4b2lrMlFDV3Azc3pYR2tETEJoZURMTDNMdTVES1AtTkk?oc=5",
-      "source": "Reuters",
-      "date": "Tue, 01 Dec 2026 14:38",
-      "published_at": "2026-12-01T14:38:31+00:00",
-      "category": "America"
-    },
-    {
-      "title": "SocGen announces Americas hires targeting US expansion - Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHkzakdQR1l3MFVydjB0TVFySG51Z2hYU1RjRHR6VkQ4M2FNNEpNQ1M1Wlp5U3kyS3FEeG5mbjYzVTBDbU1EeTRlSGhHa1ZuZVN5WUdIQm5HY2tCT3lpSGRwaGRjaHYtVzFSSFZkX2FHTUFiOGxOUU1XRVU0M2NYamRIZGExaVZVTmxjM1ZpbHhBYkppMXJMWnBFZ2hFeDg?oc=5",
-      "source": "Euronext Markets: Real-time Stock Market Data | live",
-      "date": "Tue, 01 Dec 2026 14:36",
-      "published_at": "2026-12-01T14:36:44+00:00",
-      "category": "America"
+      "title": "Sean Paul touches down in South Africa and takes over Table Mountain ahead of December tour - IOL",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNnNWR19CMmozU3RRcW5kYll5UDdDT0lXSlRJTnh0bkYzVVk0NGp3YTN0WjE1a2RQdXBuQUJHVHNYUW94TWNEbkZfOEtwamxTbVBXTFJFZ2J5MGVrLTBFbTJ0bEtCbEVrZC05VzVOSlBZSXctMHFHRXU1cVkybC10VHhWNW40dUFTODVoa1Z1QWpfRkc2elA3T1huYVNqYmt4OTBRLUt5eW0wREhia2tOOG42cGVpZHJFZkVvQnRYYVFpTENsY0c5R3Q5RUwwQkNXdVRvNHFia1diMWZqWk5xeXB1Qmg?oc=5",
+      "source": "IOL",
+      "date": "Tue, 01 Dec 2026 14:52",
+      "published_at": "2026-12-01T14:52:00+00:00",
+      "category": "Entertainment"
     },
     {
       "title": "Israel 'committed war crimes' in Lebanon, UN report suggests - Sky News",
@@ -1056,14 +1076,6 @@
       "category": "Entertainment"
     },
     {
-      "title": "Nigeria to Tax Foreign AI and Digital Service Providers From 2027 - TechAfrica News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkNnWU9jZkg3ejBwakRpbnBuVjE5c3l3TWdRV3JmNGc2WW9tWldYREZ3ZVlackVmUjY2ZFFPeXpjcnJwNk5yV041SGhsbVFTWTNDLTFZSE5ZUjJkS3VsUVhGZW1PYW5ZV1J6S3p1M1JmYjM0NkdKYzdNZFRtWWVtbm85a28td2Z3cWZuOWpJeXk0QjMxRDBWY0dScG1xQ2ZONnJQYzduQQ?oc=5",
-      "source": "TechAfrica News",
-      "date": "Tue, 01 Dec 2026 14:00",
-      "published_at": "2026-12-01T14:00:06+00:00",
-      "category": "Nigeria"
-    },
-    {
       "title": "Ford to end car production in Germany after more than 100 years - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jSDluNWJwSXpIUTVvRk1ZVF9MRXFoU3dCU0ZMdGk0SGR1WXFuelpYM29nMTVjVXFreG81eWM5MWo2M0dPM3FOWXJ3VzFiTU9XVTdkUUc1MFV1aDg?oc=5",
       "source": "BBC",
@@ -1118,14 +1130,6 @@
       "date": "Tue, 01 Dec 2026 13:24",
       "published_at": "2026-12-01T13:24:00+00:00",
       "category": "Sports"
-    },
-    {
-      "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNENaLVJGMXVUYkYwbi1RTVJ3dEhXN2poWGQwbkotdlkxVTh5VDFuSUNxa3I4WUVkbGwyb044WkZ1Zk9qZ2p3NWhNT1pkVkR1bWc3cTAwNmRrM1pVU21qRmg5Q2VCZnNHZDhYcE9mWnBMdW44MkluWGh6dEh0ZHFGellpTU1yWDNWeGpxeU45UXVITHdPNGhRZEtWaXUtcHhHVmdfeW4tZ0k5U0RsQ05NRlRDSDA?oc=5",
-      "source": "The Guardian",
-      "date": "Tue, 01 Dec 2026 13:02",
-      "published_at": "2026-12-01T13:02:00+00:00",
-      "category": "America"
     },
     {
       "title": "MSC World Asia officially named ahead of inaugural Mediterranean season - blooloop",
@@ -1352,14 +1356,6 @@
       "category": "Business"
     },
     {
-      "title": "THE TEAM BEHIND THE TEAM: THE UNSUNG HEROES OF THE AMERICA’S CUP - Louis Vuitton 38th America’s Cup",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTVZTkdpVnFDUTRYd1l0THFpVkxSNmlBTXpFVlhSZ2ZQUFdiMjdWd2tCQldyanJfc2t2ZGZONzZydnl5ZGg1dlIzdnUtanJpSXFaWmctbnJyUXluT3FpR3p3YUd3RFZOdmR5Y180enV6MmlLcHAwNTBBRkdQZ0lNWWpwNzg4ZHBfOVotQ2lnZ29wRHBMMHJRM1lGOUJ5N1pYSHc?oc=5",
-      "source": "Louis Vuitton 38th America’s Cup",
-      "date": "Tue, 01 Dec 2026 07:00",
-      "published_at": "2026-12-01T07:00:00+00:00",
-      "category": "America"
-    },
-    {
       "title": "English law helped build the global economy -now it must shape its future - City AM",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZFR5Q3BvZlprd1ZTNEtOU1lyQWJDcTlxa0MtOUZGSTRBcG9OSGRuYnp1U0xOYjVhMVlRQksyS1N2aEl5UFFXNmRmNGw3Y21iZ1M0U2g1djFKcmlSc1ZhbS10cVFnd2x1MlJtZFBCcHE?oc=5",
       "source": "City AM",
@@ -1374,14 +1370,6 @@
       "date": "Tue, 01 Dec 2026 05:05",
       "published_at": "2026-12-01T05:05:00+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Savannah Guthrie searches for new Today Show co-anchor as she becomes 'driving force' - Daily Express US",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWxVeWRxdWVfRk9TWGFtall0UnJ0N29qek9MdERlSVpSV29EdTN1eWtqMENPXzhUTFhlcTVCc2M4M0xIMTl0RldCYnl2TDZnU2lnd1Y0dUpjMEpSLWtlN3ExYzJuekdiOGNHbkctTl9TRzV3eEszc1RYWlIwcEE4MmVNNi13M1FFdGozZVFORE1zZWdmZTltR3NjN1BSRmU3MkFTdnQ2WdIBpwFBVV95cUxNWWxVeWRxdWVfRk9TWGFtall0UnJ0N29qek9MdERlSVpSV29EdTN1eWtqMENPXzhUTFhlcTVCc2M4M0xIMTl0RldCYnl2TDZnU2lnd1Y0dUpjMEpSLWtlN3ExYzJuekdiOGNHbkctTl9TRzV3eEszc1RYWlIwcEE4MmVNNi13M1FFdGozZVFORE1zZWdmZTltR3NjN1BSRmU3MkFTdnQ2WQ?oc=5",
-      "source": "Daily Express US",
-      "date": "Tue, 01 Dec 2026 01:55",
-      "published_at": "2026-12-01T01:55:00+00:00",
-      "category": "Entertainment"
     },
     {
       "title": "How remote surgery could transform access to healthcare in Nigeria - Al Jazeera",
@@ -1446,14 +1434,6 @@
       "date": "Mon, 30 Nov 2026 11:01",
       "published_at": "2026-11-30T11:01:59+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
-      "source": "McKinsey & Company",
-      "date": "Mon, 30 Nov 2026 00:00",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "category": "Business"
     }
   ],
   "jobs": [
