@@ -153,7 +153,7 @@ async function getVisitorSession() {
       add(card, 'h3', post.title || 'Saved story');
 
       const link = add(card, 'a', 'Read full story →');
-      const target = new URL(window.location.href);
+      const target = new URL('/', window.location.origin);
       target.searchParams.set('post', post.id);
       target.hash = 'published';
       link.href = target.href;
