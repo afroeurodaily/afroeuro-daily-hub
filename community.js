@@ -477,7 +477,37 @@ async function toggleInteraction(table, button, offLabel, onLabel) {
     }
 
     button.textContent = exists ? offLabel : onLabel;
+if (table === 'post_saves') {
+  document.getElementById('save-notification')?.remove();
 
+  const notice = document.createElement('div');
+  notice.id = 'save-notification';
+  notice.setAttribute('role', 'status');
+
+  notice.style.cssText = `
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    max-width:380px;
+    background:#071b2b;
+    color:white;
+    padding:18px;
+    border-radius:14px;
+    box-shadow:0 6px 25px #0003;
+    z-index:99999;
+    font-size:15px;
+  `;
+
+  notice.innerHTML = exists
+    ? '✓ Removed from your saved posts.'
+    : '✓ Successfully saved!<br><br><a href="/saved.html" style="color:#16c79a;font-weight:bold;">View Saved Posts →</a>';
+
+  document.body.appendChild(notice);
+
+  setTimeout(() => notice.remove(), 6000);
+}
   } catch (error) {
     console.error(error);
     alert(error.message);
