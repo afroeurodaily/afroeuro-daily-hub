@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Saved Posts | AFROEURO Daily Hub</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#f4f7f8;
+  color:#142b3b;
+  font-family:Arial,sans-serif;
+}
+header{
+  background:#071b2b;
+  color:white;
+  padding:20px;
+}
+.brand{
+  font-size:24px;
+  font-weight:bold;
+}
+.brand span{color:#16c79a}
+.wrap{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+.back{
+  display:inline-block;
+  color:#087b60;
+  font-weight:bold;
+  text-decoration:none;
+  margin-bottom:20px;
+}
+.card{
+  background:white;
+  border:1px solid #e5edf0;
+  border-radius:18px;
+  padding:16px;
+  margin-bottom:16px;
+}
+.card img{
+  width:100%;
+  border-radius:12px;
+}
+h1{font-size:28px}
+h3{line-height:1.4}
+.small{color:#667986}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">AFRO<span>EURO</span></div>
+  <div>DAILY HUB</div>
+</header>
+
+<main class="wrap">
+
+<a class="back" href="index.html">
+  ← Back to Home
+</a>
+
+<h1>🔖 Saved Posts</h1>
+<p class="small">
+  Your saved stories, all in one place.
+</p>
+
+<div id="saved-posts-items" aria-live="polite">
+  <p>Loading saved posts...</p>
+</div>
+
+<div id="published-items" hidden></div>
+
+</main>
+
+<script src="community.js"></script>
+
+</body>
+</html>
