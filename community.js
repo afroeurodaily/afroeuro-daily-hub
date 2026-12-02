@@ -159,7 +159,61 @@ async function getVisitorSession() {
       link.href = target.href;
       link.style.cssText = 'display:block;color:#087b60;font-weight:bold;margin-top:12px;';
 
-      box.append(card);
+      const removeButton = document.createElement('button');
+removeButton.type = 'button';
+removeButton.textContent = '🗑 Remove';
+removeButton.style.cssText =
+  'margin-top:12px;padding:9px 14px;border:1px solid #dc2626;border-radius:8px;background:white;color:#dc2626;font-weight:600;cursor:pointer;';
+
+removeButton.addEventListener('click', async () => {
+  removeButton.disabled = true;
+  removeButton.textContent = 'Removing...';
+
+  try {
+    const session = await getVisitorSession();
+
+    const response = await fetch(
+      url + '/rest/v1/post_saves?post_id=eq.' +
+      encodeURIComponent(post.id) +
+      '&user_id=eq.' +
+      encodeURIComponent(session.userId),
+      {
+        method: 'DELETE',
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + session.accessToken,
+          Prefer: 'return=representation'
+        }
+      }
+    );
+
+    if (!response.ok) {
+      throw new Error('Unable to remove saved post');
+    }
+
+    const removed = await response.json();
+
+    if (!removed.length) {
+      throw new Error('Saved post was not removed');
+    }
+
+    card.remove();
+
+    if (!box.children.length) {
+      box.textContent = 'No saved posts yet. Save stories to read them later.';
+    }
+
+  } catch (error) {
+    console.error(error);
+    removeButton.disabled = false;
+    removeButton.textContent = '🗑 Remove';
+    alert('Unable to remove saved post. Please try again.');
+  }
+});
+
+card.append(removeButton);
+box.append(card);
+
     }
 
     if (!box.children.length) {
