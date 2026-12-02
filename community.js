@@ -506,7 +506,23 @@ if (table === 'post_saves') {
 
   document.body.appendChild(notice);
 
-  setTimeout(() => notice.remove(), 6000);
+  notice.style.touchAction = 'none';
+
+let startY = 0;
+
+notice.addEventListener('touchstart', (e) => {
+  startY = e.touches[0].clientY;
+}, { passive: true });
+
+notice.addEventListener('touchend', (e) => {
+  const endY = e.changedTouches[0].clientY;
+
+  if (startY - endY > 30) {
+    notice.remove();
+  }
+}, { passive: true });
+
+setTimeout(() => notice.remove(), 6000);
 }
   } catch (error) {
     console.error(error);
