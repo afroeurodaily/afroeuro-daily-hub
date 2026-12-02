@@ -4,7 +4,174 @@ async function loadCommunityPosts() {
 
   const url = 'https://krabepxsqparvpndalhq.supabase.co';
   const key = 'sb_publishable_AlhuoRLK4PAZUxnkuBpVhg_f1uZTk17';
+// Get or create an anonymous Supabase session
+async function getVisitorSession() {
+  const renewSession = async () => {
+    const accessToken = localStorage.getItem('afroeuro_access_token');
+    const userId = localStorage.getItem('afroeuro_user_id');
+    const refreshToken = localStorage.getItem('afroeuro_refresh_token');
+    const expiresAt = Number(localStorage.getItem('afroeuro_expires_at') || 0);
 
+    if (accessToken && userId && expiresAt > Date.now() + 60000) {
+      return { accessToken, userId };
+    }
+
+    const headers = {
+      apikey: key,
+      'Content-Type': 'application/json'
+    };
+
+    let response;
+
+    if (refreshToken) {
+      response = await fetch(
+        url + '/auth/v1/token?grant_type=refresh_token',
+        {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            refresh_token: refreshToken
+          })
+        }
+      );
+
+      if (!response.ok) {
+        throw new Error(await response.text());
+      }
+    } else {
+      response = await fetch(url + '/auth/v1/signup', {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({})
+      });
+    }
+
+    if (!response.ok) {
+      throw new Error(await response.text());
+    }
+
+    const data = await response.json();
+
+    if (!data.access_token || !data.user?.id || !data.refresh_token) {
+      throw new Error('Visitor session failed');
+    }
+
+    localStorage.setItem('afroeuro_access_token', data.access_token);
+    localStorage.setItem('afroeuro_user_id', data.user.id);
+    localStorage.setItem('afroeuro_refresh_token', data.refresh_token);
+    localStorage.setItem(
+      'afroeuro_expires_at',
+      String(Date.now() + data.expires_in * 1000)
+    );
+
+    return {
+      accessToken: data.access_token,
+      userId: data.user.id
+    };
+  };
+
+  if (navigator.locks) {
+    return navigator.locks.request('afroeuro-visitor-session', renewSession);
+  }
+
+  return renewSession();
+}
+  async function loadSavedPosts() {
+  const box = document.getElementById('saved-posts-items');
+  if (!box) return;
+
+  try {
+    if (!localStorage.getItem('afroeuro_user_id')) {
+      box.textContent = 'No saved posts yet.';
+      return;
+    }
+
+    const { accessToken, userId } = await getVisitorSession();
+
+    const response = await fetch(
+      url + '/rest/v1/post_saves?select=post_id&user_id=eq.' +
+      encodeURIComponent(userId) +
+      '&order=created_at.desc',
+      {
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + accessToken
+        },
+        cache: 'no-store'
+      }
+    );
+
+    if (!response.ok) throw new Error('Saved posts unavailable');
+
+    const saves = await response.json();
+
+    if (!saves.length) {
+      box.textContent = 'No saved posts yet. Save stories to read them later.';
+      return;
+    }
+
+    const ids = [...new Set(saves.map(s => s.post_id))];
+
+    const posts = [];
+
+    for (let i = 0; i < ids.length; i += 50) {
+      const result = await fetch(
+        url + '/rest/v1/posts?select=id,title,description,image_url&published=eq.true&id=in.(' +
+        ids.slice(i, i + 50).map(encodeURIComponent).join(',') + ')',
+        {
+          headers: { apikey: key },
+          cache: 'no-store'
+        }
+      );
+
+      if (!result.ok) throw new Error('Posts unavailable');
+
+      posts.push(...await result.json());
+    }
+
+    box.replaceChildren();
+
+    for (const id of ids) {
+      const post = posts.find(p => p.id === id);
+      if (!post) continue;
+
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.style.marginBottom = '12px';
+
+      const image = safeURL(post.image_url);
+
+      if (image) {
+        const img = document.createElement('img');
+        img.src = image;
+        img.loading = 'lazy';
+        img.alt = '';
+        img.style.cssText = 'width:100%;max-height:220px;object-fit:cover;border-radius:12px;margin-bottom:12px;';
+        card.append(img);
+      }
+
+      add(card, 'h3', post.title || 'Saved story');
+
+      const link = add(card, 'a', 'Read full story →');
+      const target = new URL(window.location.href);
+      target.searchParams.set('post', post.id);
+      target.hash = 'published';
+      link.href = target.href;
+      link.style.cssText = 'display:block;color:#087b60;font-weight:bold;margin-top:12px;';
+
+      box.append(card);
+    }
+
+    if (!box.children.length) {
+      box.textContent = 'No saved stories are currently available.';
+    }
+
+  } catch (error) {
+    console.error(error);
+    box.textContent = 'Unable to load saved posts. Please try again.';
+  }
+}
+  await loadSavedPosts();
   function safeURL(value) {
     try {
       const u = new URL(value);
@@ -259,78 +426,7 @@ const likeButton = actionButton('♡ Like');
 const commentButton = actionButton('💬 Comment');
 const saveButton = actionButton('🔖 Save');
 const shareButton = actionButton('↗ Share');
-// Get or create an anonymous Supabase session
-async function getVisitorSession() {
-  const renewSession = async () => {
-    const accessToken = localStorage.getItem('afroeuro_access_token');
-    const userId = localStorage.getItem('afroeuro_user_id');
-    const refreshToken = localStorage.getItem('afroeuro_refresh_token');
-    const expiresAt = Number(localStorage.getItem('afroeuro_expires_at') || 0);
 
-    if (accessToken && userId && expiresAt > Date.now() + 60000) {
-      return { accessToken, userId };
-    }
-
-    const headers = {
-      apikey: key,
-      'Content-Type': 'application/json'
-    };
-
-    let response;
-
-    if (refreshToken) {
-      response = await fetch(
-        url + '/auth/v1/token?grant_type=refresh_token',
-        {
-          method: 'POST',
-          headers,
-          body: JSON.stringify({
-            refresh_token: refreshToken
-          })
-        }
-      );
-
-      if (!response.ok) {
-        throw new Error(await response.text());
-      }
-    } else {
-      response = await fetch(url + '/auth/v1/signup', {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({})
-      });
-    }
-
-    if (!response.ok) {
-      throw new Error(await response.text());
-    }
-
-    const data = await response.json();
-
-    if (!data.access_token || !data.user?.id || !data.refresh_token) {
-      throw new Error('Visitor session failed');
-    }
-
-    localStorage.setItem('afroeuro_access_token', data.access_token);
-    localStorage.setItem('afroeuro_user_id', data.user.id);
-    localStorage.setItem('afroeuro_refresh_token', data.refresh_token);
-    localStorage.setItem(
-      'afroeuro_expires_at',
-      String(Date.now() + data.expires_in * 1000)
-    );
-
-    return {
-      accessToken: data.access_token,
-      userId: data.user.id
-    };
-  };
-
-  if (navigator.locks) {
-    return navigator.locks.request('afroeuro-visitor-session', renewSession);
-  }
-
-  return renewSession();
-}
 
 
 // LIKE AND SAVE TOGGLE
@@ -455,6 +551,7 @@ saveButton.addEventListener('click', async () => {
   );
 
   await loadSaveCount();
+await loadSavedPosts();
 });
 
 // RESTORE LIKES AND SAVES
