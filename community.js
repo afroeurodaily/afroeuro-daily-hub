@@ -199,6 +199,32 @@ removeButton.addEventListener('click', async () => {
 
     card.remove();
 
+const notice = document.createElement('div');
+notice.setAttribute('role', 'status');
+notice.textContent = '✓ Removed from your saved posts.';
+
+notice.style.cssText =
+  'position:fixed;top:20px;left:50%;transform:translateX(-50%);width:90%;max-width:380px;background:#071b2b;color:white;padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.2);z-index:99999;font-size:15px;text-align:center;touch-action:none;';
+
+document.body.appendChild(notice);
+
+let startY = 0;
+
+notice.addEventListener('touchstart', (e) => {
+  startY = e.touches[0].clientY;
+}, { passive: true });
+
+notice.addEventListener('touchend', (e) => {
+  const endY = e.changedTouches[0].clientY;
+
+  if (startY - endY > 30) {
+    notice.remove();
+  }
+}, { passive: true });
+
+setTimeout(() => notice.remove(), 6000);
+
+
     if (!box.children.length) {
       box.textContent = 'No saved posts yet. Save stories to read them later.';
     }
