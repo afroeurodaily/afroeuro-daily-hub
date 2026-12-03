@@ -108,6 +108,99 @@ function startAfroEuroAnalytics() {
     <input id="post-search-input" type="search" aria-label="Search posts" placeholder="Search news and stories..." style="flex:1;min-width:0;width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font-size:16px;">
     <button type="submit" style="background:#087b60;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:bold;">Search</button>
   </form>
+  <div id="recent-searches" style="display:none;margin:0 0 16px;">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+    <span style="font-size:13px;font-weight:bold;color:#667986;">
+      🕒 Recent searches
+    </span>
+    <button type="button" id="clear-search-history" style="background:none;border:0;color:#087b60;font-weight:bold;cursor:pointer;">
+      Clear all
+    </button>
+  </div>
+  <div id="recent-search-list"></div>
+</div>
+<script>
+(function () {
+  const storageKey = 'afroeuro_recent_searches';
+  const form = document.getElementById('post-search-form');
+  const input = document.getElementById('post-search-input');
+  const section = document.getElementById('recent-searches');
+  const list = document.getElementById('recent-search-list');
+  const clear = document.getElementById('clear-search-history');
+
+  let history = [];
+
+  try {
+    const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+    if (Array.isArray(stored)) {
+      history = stored.filter(item => typeof item === 'string').slice(0, 5);
+    }
+  } catch (error) {}
+
+  function saveHistory() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(history));
+    } catch (error) {}
+    renderHistory();
+  }
+
+  function renderHistory() {
+    list.textContent = '';
+    section.style.display = history.length ? 'block' : 'none';
+
+    history.forEach(term => {
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;align-items:center;gap:8px;border-bottom:1px solid #e5edf0;padding:5px 0;';
+
+      const search = document.createElement('button');
+      search.type = 'button';
+      search.textContent = '🕒 ' + term;
+      search.style.cssText = 'flex:1;min-width:0;text-align:left;background:none;border:0;color:#142b3b;font-size:15px;padding:8px;cursor:pointer;overflow-wrap:anywhere;';
+
+      search.addEventListener('click', () => {
+        input.value = term;
+        form.requestSubmit();
+      });
+
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = '×';
+      remove.setAttribute('aria-label', 'Remove ' + term);
+      remove.style.cssText = 'background:none;border:0;color:#667986;font-size:22px;padding:8px;cursor:pointer;';
+
+      remove.addEventListener('click', () => {
+        history = history.filter(item => item !== term);
+        saveHistory();
+      });
+
+      row.append(search, remove);
+      list.appendChild(row);
+    });
+  }
+
+  form.addEventListener('submit', () => {
+    const term = input.value.trim();
+    if (!term) return;
+
+    history = [
+      term,
+      ...history.filter(item =>
+        item.toLowerCase() !== term.toLowerCase()
+      )
+    ].slice(0, 5);
+
+    saveHistory();
+  }, true);
+
+  clear.addEventListener('click', () => {
+    history = [];
+    saveHistory();
+  });
+
+  renderHistory();
+})();
+</script>
+
   <div id="trending-searches" style="margin:0 0 16px;">
   <p style="font-size:13px;font-weight:bold;color:#667986;margin:0 0 8px;">
     🔥 Popular searches
