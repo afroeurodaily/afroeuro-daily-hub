@@ -150,10 +150,71 @@ function startAfroEuroAnalytics() {
   </button>
 
   <h2>Search results</h2>
-
+<div id="search-filters" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px;">
+  <button type="button" class="btn" data-search-filter="all" aria-pressed="true">All</button>
+  <button type="button" class="btn secondary" data-search-filter="posts" aria-pressed="false">Posts</button>
+  <button type="button" class="btn secondary" data-search-filter="headlines" aria-pressed="false">Headlines</button>
+</div>
   <div id="search-results-content"></div>
 
   <div id="search-headlines-results"></div>
+   <script>
+(function () {
+  const filters = document.getElementById('search-filters');
+  const posts = document.getElementById('search-results-content');
+  const headlines = document.getElementById('search-headlines-results');
+
+  function applyFilter(filter) {
+    posts.style.display = filter === 'headlines' ? 'none' : '';
+    headlines.style.display = filter === 'posts' ? 'none' : '';
+
+    filters.querySelectorAll('button').forEach(button => {
+      const active = button.dataset.searchFilter === filter;
+      button.classList.toggle('secondary', !active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
+function updateFilterCounts() {
+  const postStatus = posts.querySelector('#post-search-status');
+  const postMatch = postStatus?.textContent.match(/Showing\s+(\d+)\s+result/i);
+  const postCount = postMatch ? Number(postMatch[1]) : 0;
+  const headlineCount = headlines.querySelectorAll('.card').length;
+
+  filters.querySelector('[data-search-filter="all"]').textContent =
+    'All (' + (postCount + headlineCount) + ')';
+
+  filters.querySelector('[data-search-filter="posts"]').textContent =
+    'Posts (' + postCount + ')';
+
+  filters.querySelector('[data-search-filter="headlines"]').textContent =
+    'Headlines (' + headlineCount + ')';
+}
+
+const filterObserver = new MutationObserver(updateFilterCounts);
+
+filterObserver.observe(posts, {
+  childList: true,
+  subtree: true,
+  characterData: true
+});
+
+filterObserver.observe(headlines, {
+  childList: true,
+  subtree: true,
+  characterData: true
+});
+  filters.addEventListener('click', function (event) {
+    const button = event.target.closest('[data-search-filter]');
+    if (button) applyFilter(button.dataset.searchFilter);
+  });
+
+  document.addEventListener('submit', function (event) {
+    if (event.target.id === 'post-search-form') {
+      applyFilter('all');
+    }
+  }, true);
+})();
+</script>
 </section>
 <main id="home"><section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Africa × Europe • One daily destination</div><h1>Your world.<br><em>Every day.</em></h1><p>Football, currency tools, opportunities and useful stories — bringing Africa and Europe closer in one simple daily hub.</p><div class="hero-actions"><a class="btn" href="#currency">Try currency converter →</a><a class="btn secondary" href="#football">Explore football</a></div></div><div class="hero-art" aria-label="Stylized globe connecting Africa and Europe"><div class="globe" aria-hidden="true">🌍</div><div class="mini"><span>⚽ Football</span><span>💱 Money</span><span>💼 Jobs</span></div></div></div></section><div class="strip"><div class="wrap"><span>🌍 Built for Africa and Europe</span><span>📱 Mobile-first experience</span><span>🔄 Designed for automated updates</span></div></div>
 <div class="wrap"><div class="notice" role="status"><strong>Live-data mode:</strong> Exchange rates are reference rates, not bank quotes. Football and news are refreshed periodically; check the original sources for the latest information.</div>
