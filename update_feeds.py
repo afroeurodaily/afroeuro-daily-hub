@@ -261,6 +261,11 @@ NEWS_FEEDS = [
     ('Business', 'global business economy when:2d'),
     ('Entertainment', 'entertainment celebrity news when:2d'),
     ('Sports', 'international sports news when:2d'),
+    ('Football', 'football soccer news when:2d'),
+    ('Football', 'football transfers when:2d'),
+    ('Football', 'Premier League football news when:2d'),
+    ('Football', 'Champions League news when:2d'),
+    ('Football', 'African football news when:2d'),
 ]
 
 
