@@ -1581,30 +1581,91 @@ if (requestedPost && !container.dataset.postOpened) {
 function startCommunityPosts() {
   const form = document.getElementById('post-search-form');
   const input = document.getElementById('post-search-input');
+  const home = document.getElementById('home');
+  const page = document.getElementById('search-results-page');
+  const content = document.getElementById('search-results-content');
+  const close = document.getElementById('close-search');
+  const published = document.getElementById('published');
 
-  if (form && input) {
-    form.addEventListener('submit', (event) => {
+  let searching = false;
+  let loading = Promise.resolve();
+
+  function reloadPosts() {
+    loading = loading.then(() => loadCommunityPosts())
+      .catch(error => console.error(error));
+  }
+
+  if (form && input && home && page && content && close && published) {
+    const marker = document.createComment('Original posts position');
+    published.before(marker);
+
+    const heading = published.querySelector('.sectionhead');
+    const originalDisplay = home.style.display;
+    const headingDisplay = heading ? heading.style.display : '';
+
+    function closeSearch(scroll = true) {
+      searching = false;
+      input.value = '';
+      marker.after(published);
+      page.hidden = true;
+      home.style.display = originalDisplay;
+
+      if (heading) heading.style.display = headingDisplay;
+
+      reloadPosts();
+
+      if (scroll) window.scrollTo(0, 0);
+    }
+
+    form.addEventListener('submit', event => {
       event.preventDefault();
+      event.stopImmediatePropagation();
+
+      if (!input.value.trim()) {
+        closeSearch();
+        return;
+      }
+
+      input.blur();
 
       const pageURL = new URL(window.location.href);
       pageURL.searchParams.delete('post');
+      pageURL.hash = '';
       history.replaceState(null, '', pageURL.href);
 
-      loadCommunityPosts();
-    });
+      searching = true;
+      content.append(published);
+      home.style.display = 'none';
+      page.hidden = false;
+
+      if (heading) heading.style.display = 'none';
+
+      published.querySelectorAll('video').forEach(video => video.pause());
+
+      reloadPosts();
+      window.scrollTo(0, 0);
+    }, true);
+
+    close.addEventListener('click', () => closeSearch());
 
     input.addEventListener('input', () => {
-      if (!input.value.trim()) {
-        loadCommunityPosts();
+      if (searching && !input.value.trim()) {
+        closeSearch();
       }
+    });
+
+    document.querySelectorAll('header a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        if (searching) closeSearch(false);
+      });
     });
   }
 
-  loadCommunityPosts();
+  reloadPosts();
 
   setInterval(() => {
-    if (!input || !input.value.trim()) {
-      loadCommunityPosts();
+    if (!searching && (!input || !input.value.trim())) {
+      reloadPosts();
     }
   }, 60000);
 }
