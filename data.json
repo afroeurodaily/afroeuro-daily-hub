@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:10:47.986849+00:00",
+  "updated_at": "2026-12-03T02:15:54.405379+00:00",
   "football": [
     {
       "home": "Real Sociedad",
@@ -210,7 +210,7 @@
       "away": "São Paulo",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
-      "status": "74'",
+      "status": "78'",
       "state": "in",
       "score": "1–1",
       "date": "2026-12-03T00:30Z",
@@ -222,9 +222,9 @@
       "away": "Atlético-MG",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-      "status": "73'",
+      "status": "78'",
       "state": "in",
-      "score": "1–1",
+      "score": "2–1",
       "date": "2026-12-03T00:30Z",
       "league": "bra.1",
       "league_name": "Brazil Serie A"
@@ -234,9 +234,9 @@
       "away": "Internacional",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2022.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
-      "status": "74'",
+      "status": "79'",
       "state": "in",
-      "score": "2–1",
+      "score": "2–2",
       "date": "2026-12-03T00:30Z",
       "league": "bra.1",
       "league_name": "Brazil Serie A"
@@ -246,7 +246,7 @@
       "away": "Chapecoense",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9318.png",
-      "status": "79'",
+      "status": "84'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-03T00:30Z",
@@ -258,7 +258,7 @@
       "away": "Mirassol",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
-      "status": "73'",
+      "status": "78'",
       "state": "in",
       "score": "1–0",
       "date": "2026-12-03T00:30Z",
@@ -270,7 +270,7 @@
       "away": "Coritiba",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-      "status": "73'",
+      "status": "78'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-03T00:30Z",
@@ -282,7 +282,7 @@
       "away": "Fluminense",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-      "status": "74'",
+      "status": "79'",
       "state": "in",
       "score": "2–0",
       "date": "2026-12-03T00:30Z",
@@ -294,7 +294,7 @@
       "away": "Corinthians",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4936.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
-      "status": "74'",
+      "status": "79'",
       "state": "in",
       "score": "0–2",
       "date": "2026-12-03T00:30Z",
@@ -306,7 +306,7 @@
       "away": "Botafogo",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-      "status": "74'",
+      "status": "78'",
       "state": "in",
       "score": "3–0",
       "date": "2026-12-03T00:30Z",
@@ -318,7 +318,7 @@
       "away": "Vitória",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
-      "status": "74'",
+      "status": "79'",
       "state": "in",
       "score": "3–0",
       "date": "2026-12-03T00:30Z",
@@ -330,7 +330,7 @@
       "away": "LAFC",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-      "status": "30'",
+      "status": "35'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-03T01:30Z",
@@ -1252,6 +1252,14 @@
   ],
   "news": [
     {
+      "title": "10-million yen payment idea softened in revision to Japan’s birthrate measure proposal - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmNVcmxuVXZPZm5XMl8tQllLN2RLV0wwaEE5T2FMTnNOY1pFSFlaT2JxVnBvTWo3Ui1tandJRHhxQWJyQlBEXzA1YnpDVTk2aVBVemYtYnNRVmdxSXA4OURVbWpUdEYteUtBOE8wS2xFcHFPOFpncHVaNE5mOTV4WFA3UEMtMEdxVkVCSzJ0V2hrMWVoeS1FSGFiVGlQZGljbmt0VUxJbEtTbnUyNHdZRw?oc=5",
+      "source": "Asia News Network",
+      "date": "Thu, 03 Dec 2026 02:04",
+      "published_at": "2026-12-03T02:04:22+00:00",
+      "category": "Asia"
+    },
+    {
       "title": "ExecuJet Reports MRO Demand Rebounding in Middle East After Spring Slump; Base Maintenance Share Rises to About 80% - Avi-Go",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XZVV1bGxEcHpEVzZyX011dmNOeEJhb3dReDFubGtiZXZZakE3amlwa2d5NTd0d0tJZ2RncVRUdnQ1NkFvZ2gyQUZGNzg5N1BnYTZMaDU0OEw4aG5kS1o2NVFIMW9KTGwzX19Bb0pPUVNVczA?oc=5",
       "source": "Avi-Go",
@@ -1265,14 +1273,6 @@
       "source": "Asia News Network",
       "date": "Thu, 03 Dec 2026 01:49",
       "published_at": "2026-12-03T01:49:32+00:00",
-      "category": "Asia"
-    },
-    {
-      "title": "¥10 million payment idea softened in revision to Japan’s birth rate measure proposal - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXF0VHNlRW11M3ZUTmZYQUZxVW4ybVR0NHBqd05iY2VodzYzY3JLMVdNVmdrMnFMZUI5c2tMeF90V3cxY2xfb0dWWHlheWgwUjdaZmhaSUl6TGRHWFRyUVdGdnJwSDNYLVhnYnhuQ0o0amdnYVQzMUJBdVduMTFURWY4U2I4RmpGT096THpfYWxMS1lKZ0NIM2VvU0pZSGlsemlZa0tkSTB4Wld2RVkwVlhIVGU?oc=5",
-      "source": "Asia News Network",
-      "date": "Thu, 03 Dec 2026 01:40",
-      "published_at": "2026-12-03T01:40:04+00:00",
       "category": "Asia"
     },
     {
@@ -1298,6 +1298,14 @@
       "date": "Thu, 03 Dec 2026 01:09",
       "published_at": "2026-12-03T01:09:13+00:00",
       "category": "Middle East"
+    },
+    {
+      "title": "For Nepali women, sexual coercion continues into motherhood - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzJibUh1MFB1NDlEMW4zdWxJclVfbjVFUlh0ZTBJcF9udnc0OWd5d1A5enEzREdMMDBOQXl1cVNQeTVEeFhaMkJkSWJzQ3NXX3RwaUdjLXZJSjd3cFRuaDZyc0NQQXpYWUtVVzlQRDIxUnNXeFM2ZUFJQlB6X0JoNjB4R3NwXzVBaGNnaQ?oc=5",
+      "source": "Asia News Network",
+      "date": "Thu, 03 Dec 2026 01:04",
+      "published_at": "2026-12-03T01:04:16+00:00",
+      "category": "Asia"
     },
     {
       "title": "Challenging the Blob, Down Under - Lowy Institute",
@@ -1396,12 +1404,28 @@
       "category": "Politics"
     },
     {
+      "title": "Andre Agassi's charity gives away $3.8M as $624K mental health grant and $500K donation grab attention - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORDlOaTd3MmJMa2VwSnlqT0Z5MFJSR3JfRXlDMXJkaW1UQjh5VXRhZjl6NTR1eXRKTncxbjBDOHBrMnF0S3BpcG5FU3ZPQmUwYzJQbkVmVGIwYWJwOU5KMGZUcmllZ2dlU1F2UnJmZUVJX1dOYjd3Szd1ME41dF9xTjhGNlNONEMyM1JtbG05bFh0Y09Cekh1ZlF3alRNN01XeFlhQnpEWnlBeVFkbndfOUh1aExKZFRIRXFDbmVRNVZjR2JndHgzczgyeDR5SWRwNVlxeERKTnh4d3ZObzlsRVdVbWdkNjVZeEFGSE8zTWJVX1phSFBZZHRmQUtDdTJEbDlTZm5wNVR1dWJmUWV4RnE3Q05qckXSAZwCQVVfeXFMUC0xVFREQWV0dXAtcVJja2tCRXM4c0NkaXBGWlFMR2lVVXNfYzN2aDBHM2pMbXRNVGVrdmpYX2NGNDZpTG9PSFpLVlI5MWRKZmZpTV9uUDcyWWtOOG1EMm96SjVIalE2empyeEZMM0prTWVpY0FWSFk3QWFrVTlJTktMQnNTQkVfS1JCVUduZU1ITTh1SmpMRnhhbE84cHhsSG5ZdTNtTEtoN2g2QzF0c2pRUGlVQUgxWkQwZGlUOFc3bjhPQXM1WkdhOWNJM1h4OE5CMGV2d25fS3dvTGRibWxqMEZrNXlhcm5yQ2I2dkxZWEpyMDNBQjBHLWgxTm5EbkRlQmtrcDZyX1VYSUppWUhfMTREMUNCV2JPMEc?oc=5",
+      "source": "The Times of India",
+      "date": "Wed, 02 Dec 2026 23:38",
+      "published_at": "2026-12-02T23:38:00+00:00",
+      "category": "Sports"
+    },
+    {
       "title": "World Athletics maintains ban on Russian and Belarusian athletes - UA.NEWS",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVZ6bGpYTU93ZkVVLVVsekhkSmpTQ2VPZUtTSW4zbUVBNE1FbS1mNmNKRnJDdEZHM2Q4SElNMU0wajNTaU56YldqZFZGUGg5aE4wcE5ibFlIY1d3S1dwUlB0b2FMX1JyV3oxOERqZ0pyYmNxREVGR09ST05EdkFJTDhCVjlraWhpUktQWGtXVzZnSk91SWg3OXBtNzdRVV9PUzFiX0lEYndVNVdDSmNscHEtWW8tQ2lVUWJXWlBJSQ?oc=5",
       "source": "UA.NEWS",
       "date": "Wed, 02 Dec 2026 23:34",
       "published_at": "2026-12-02T23:34:21+00:00",
       "category": "Sports"
+    },
+    {
+      "title": "Taylor Swift Dazzles at Gala, Skeet Ulrich and Matthew Lillard on ‘Scream’ Legacy, More Top Stories - Us Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQW14TDJDRm5EczFkTjIxajNGV0xUMG94eUpNVURJYmU4SVR1emlxWFhrTU82dldOM1czY0tnMzF1T054dHNqYjZBRUxVbVhlRFlKYm1SaTBRTVNvQ1JYMWhkRS1fWElPN1RNcWJtSUNmc28yU2Jwb2R5eGdsaUdUR09INmdmeDNjWm9YRmZZd3JlcTZobTBkdVQ2VEVzczhZa2c?oc=5",
+      "source": "Us Weekly",
+      "date": "Wed, 02 Dec 2026 23:27",
+      "published_at": "2026-12-02T23:27:52+00:00",
+      "category": "Entertainment"
     },
     {
       "title": "Americas’ largest monkey faces sharp decline in the Brazilian mountains - news - Mongabay",
@@ -1436,14 +1460,6 @@
       "category": "World"
     },
     {
-      "title": "In full: Wednesday's The World - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oalloVWVuQ29sUlhQcktxcVQyZkZwWkdFLThkcWFJOVZuWlhWa0pxSVk1V3pfcW5yMXJhS3RMTS1aczlETU5tRTluUTR3VER5Ymt1dW1vNUZlejd0aVJKVEVNaXptZUQ3NUJ5OFUtOTYxQQ?oc=5",
-      "source": "Sky News",
-      "date": "Wed, 02 Dec 2026 22:32",
-      "published_at": "2026-12-02T22:32:39+00:00",
-      "category": "World"
-    },
-    {
       "title": "Nigeria remands FIJ founder Fisayo Soyombo as reporter Daniel Ojukwu remains detained - Committee to Protect Journalists",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWHhlY2tEOWZVMEpkYmpyelhKS25tQkMxRFZ6WUlfSFItbHRlcEg4OUdvSEotbUF3ZTZSbHBGb2R5UHdPVGRhWkhGZFBnS2FNdkF4dUJyUVUtblBuRkJNYXRVU0xyS2QxcTV2RXh6cDV5YTBxS2NLbVRCRFlnTGx2NlE2bW1Tc0stSDdMb0V0bllyOWFIYkZ6RktWZmpicDNqb291LWRPeUdvVi1HeUdZ0gG0AUFVX3lxTFBZdVprTk1HTUNaWFNYVzhzam1iVjJUUU5xMDN3TjI0OFJKdmpkazVTYlJUc3ZnOG81b1B3RlNVLXNrTTMweXY0VVgyUy1wdV92VktZbmZ5WmNKVVAwNVJfWE9pOFgtRDZPV1U3eW1HTWtObVdVWUQxOTNfVzF6aHFWY2t4aERCaVlfX0ZJajNiME00OTUtRWFWN3hfb0pvRnNWMUhCdEo0dk9pY0FfdjcwVVNXYw?oc=5",
       "source": "Committee to Protect Journalists",
@@ -1474,14 +1490,6 @@
       "date": "Wed, 02 Dec 2026 21:36",
       "published_at": "2026-12-02T21:36:01+00:00",
       "category": "Africa"
-    },
-    {
-      "title": "“Everybody comes to the table with their agenda”: Andre Agassi on the challenges of giving underprivilege - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQbEoxTDFKRFJ3RVZsMkhORl9Qd21xY0tMR21QR08xc3dzYXhVR3BEejd3VHJUaUdJWkFvVUtpQ2NOMTNjZk9SZnRKS3doNmlFZzZsa3c1TDIzUjdyVnJzcUliSmxSQXdNdjhUTzk3bXVrV091M2Z3SE40T0ZXZ01BRVozaVlPQmlNaW94WGpBd1dJaXRsdkZJVm9lbE9wX0xhM2I0QVoxckU3R0dXX3lsWnQ1MXlhM19uN3BBZ0tCenR5WU9mVXFnQUMxQ1Y1VUhaMl9lYXpDX0ppeVhLY2N0cGVRcExFMW9OUkpwbTVVODlSc1JCVW1pY0NnZHI2Yl9PWXg4aEk3b1dVOTVrTmNYbnFMVlBic2JTaEU2TkVtWkJiTUd2bWdFMVRlY2RTMWNFbl8xbXBtdk03NWhNWEFBc1BPRHFJTElkeEYxTkxfcFZfb2lUSF91UmUzcll5bC1JcHhlTkZsTk9KSXVv0gHyAkFVX3lxTE9wMlJxQVhtSEhZY3BMN2dWME1xT1RBS0szaGRiYWh5Q29HVFk0SzFPYUpSU3NLMXAxRHEtYzI2RWFiZVBscGxHLVg1VzlSTW5JZkFCX0lXRWljbUlnakRzS3VFNjFPcE5zd1BYeDZuNkxNOGQwenFIRzBYVm5QNkI3ZEtEUGNYMFVOaVN2cmduQWZFV3JXUVd5T1Qzb2ZkRi11cURramEwZG9yX2dCdEZCZWx0eVlzMUNxMGhDUWplS2x0aldYWlVZUGlESDk2Y3pjRGVDNFJ0RTdFVk5uT2oxVFpwQUtzRy1Fd1dUc2ppV2JOZGJSb1ctVlpnR0R2S1Byc2h1ZHFMM2p3REFscGtKOHJsNTZyTDFDNHFCdGFUSFdyMzJjZWEtc1o2MkFORHNxRG5wN0VEaFdVSmN5aEVyODhMVUhPb0c4SGhlYVctVFhya2tJVnFOOVR2X2RrbEMyUHdGaFVRdDRNanp4U09ROHc?oc=5",
-      "source": "The Times of India",
-      "date": "Wed, 02 Dec 2026 21:31",
-      "published_at": "2026-12-02T21:31:00+00:00",
-      "category": "Sports"
     },
     {
       "title": "Today's top news: Yemen, West Africa and the Sahel, Cyprus, E-analytics training - DPPA",
@@ -1580,6 +1588,14 @@
       "category": "America"
     },
     {
+      "title": "Dramatic moment projectile hits central Kyiv in Ukraine war - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTndEYVRuSUdPZ2ctazNMbzBJQmRmVnZodXhIR0szSjBpcnNBMmt2UnR3bU1VWENYMGpvSS1tZ1RiQ2x5WXM0ejBueUJnTnJ1Sk5tX1IzcHF1WG1ONWxubGNZWFplOW1QMWh5X0h5YTV6TVd2RzdyVlRfM1o0cEdHX2w1cW1PQU9WVWl4ZGc5alZkWjVXclBwYlp2UQ?oc=5",
+      "source": "Sky News",
+      "date": "Wed, 02 Dec 2026 19:31",
+      "published_at": "2026-12-02T19:31:56+00:00",
+      "category": "World"
+    },
+    {
       "title": "Raising the High Performance Rugby Levels in South America - Americas Rugby News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVU9HS3hkVGFibmVvcnlNb0c4bEx4NUVINVAySnQxYmNndFlweExpWU8wUDhHdmhTV05DVjlud3FaUXFXSGFzUFlkR3pWOGtxUHNVOVc2VnY0blhtTk9tRXRvYkxvajcxT1RkVmkzcGZ6TEI2Ulh4RGJWRTk2NTFpdjZiVXM5N1V5bDNHMUJ5YWlhWnBBYnNWeFRnMUw0N3liekFJaEdLOA?oc=5",
       "source": "Americas Rugby News",
@@ -1652,6 +1668,14 @@
       "category": "America"
     },
     {
+      "title": "EU forces board suspected Russian 'shadow fleet' tanker - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVS1NcVJfSzQtMHlWYUY2b0QtUjZRN3haUFJUcFZfRDVERWpRLU0tb1BrQkkzZjlsTU5PMUtiMDZFMXlRT05ETkFzTjFKdGVDWmpXZHNZcXFCWms?oc=5",
+      "source": "BBC",
+      "date": "Wed, 02 Dec 2026 17:27",
+      "published_at": "2026-12-02T17:27:59+00:00",
+      "category": "Europe"
+    },
+    {
       "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
       "source": "Reuters",
@@ -1674,14 +1698,6 @@
       "date": "Wed, 02 Dec 2026 16:39",
       "published_at": "2026-12-02T16:39:38+00:00",
       "category": "Sports"
-    },
-    {
-      "title": "Lower German gas reserves before winter are “new normal” - montelnews",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTBMNnM4VzMxTXpMUU10Y0E0X3dETWFRanlUN1JKR0NMVG5acnhRTEFmSUN5SFFUSWx3ZENpc3pPV3gzWHZIOXUwY3VkVlZETlJvZFlTUzNhV3NmTVFEMHF3UHR6b3RCRHJzMGVVYmhLSFE1SDZiY1JWMTByUDNvQm5tMDlJcmt4QzhZWmQzNnZ4cnhtX1VxTWNR?oc=5",
-      "source": "montelnews",
-      "date": "Wed, 02 Dec 2026 16:32",
-      "published_at": "2026-12-02T16:32:11+00:00",
-      "category": "Germany"
     },
     {
       "title": "Orrön Energy awarded German grid connections for 4 GW of battery energy storage, data centers - ESS News",
@@ -1810,14 +1826,6 @@
       "date": "Wed, 02 Dec 2026 14:53",
       "published_at": "2026-12-02T14:53:53+00:00",
       "category": "Africa"
-    },
-    {
-      "title": "Clint Eastwood's daughter shares rare update on actor, 96, after he retired from acting - Daily Express US",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEkzZEFqeHJrUXAyUDNXdEdxYTZSemsxRk1HeU55aER5cXEwXzFONTVEUnZzbXNac0VLYk81R3NvWjNlRjFfeEpiSzI2MHBEem00ZUY1Rnp6NlBVTzV6Wi10cTBJeHZNTjFWMTV2WjVaZGdYSlZSTEhhLTlTc2RydkQtR09SdE1idjcwSFFKWGZfSTlqS1F3VVFjdktHbWc4Si1hV2FSY3fSAagBQVVfeXFMT0xJM2RBanhya1FwMlAzV3RHcWE2UnprMUZNR3lOeWhEeXFxMF8xTjU1RFJ2c21zWnNFS2JPNUdzb1ozZUYxX3hKYksyNjBwRHptNGVGNUZ6ejZQVU81elotdHEwSXh2TU4xVjE1dlo1WmRnWEpWUkxIYS05U3NkcnZELUdPUnRNYnY3MEhRSlhmX0k5aktRd1VRY3ZLR21nOEotYVdhUmN3?oc=5",
-      "source": "Daily Express US",
-      "date": "Wed, 02 Dec 2026 14:48",
-      "published_at": "2026-12-02T14:48:50+00:00",
-      "category": "Entertainment"
     },
     {
       "title": "ME by Meliá to make Asia Pacific debut in Bangkok - Hotel Designs",
@@ -2092,22 +2100,6 @@
       "category": "Sports"
     },
     {
-      "title": "Waverton Asia Pacific A USD (0P00008VOQ) latest stock news and headlines - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0taDI2RWllRnRlZXVEYzlEbGtnamRCM3FLR3p0UXVLWnpFMUNtSjEwWjA2WU9uek1kbEZSQk1kVXYtVTVhMFlZYmtyNHBCWldqQXBfMVZuWEtqNEVJZjFkQg?oc=5",
-      "source": "Yahoo Finance UK",
-      "date": "Wed, 02 Dec 2026 08:04",
-      "published_at": "2026-12-02T08:04:16+00:00",
-      "category": "Asia"
-    },
-    {
-      "title": "Tickets on sale for Cheetahs clash in Europe - Dragons RFC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRG1YbmtCYkVFeHJMRlV6c2NSOUxTVGRKdzhDNE8yLTE4MS1tdENVYXFDV3dJTVJZOUcyd1JiYlBnSFdwbWxVOHZuVDdHbXF4YnJWSll2c2pfMWEwM25UVVNNWFptVElCSGMxNURNdEtrZEEyOFBIMG1pdldrSmQxOE1OYkMwdzFDaVdELW1STjhHN1FCX1JOX2RVYzdaZw?oc=5",
-      "source": "Dragons RFC",
-      "date": "Wed, 02 Dec 2026 08:02",
-      "published_at": "2026-12-02T08:02:34+00:00",
-      "category": "Europe"
-    },
-    {
       "title": "Warren Buffett, Billionaire Who Transformed the World of Investing, Dies at 96 - GreekReporter.com",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yaTFTank1Y2xCUkJKbnhuQUZESGw3NFNwMlcyUHBBd2pLVDcwdHdKT0wwTWFxVTZlU1lFT1Z4eG5SWnBXY0lEbnFjaFg2TlI3bzRnamtuQkE0OUhtSVQwZ2pjc2pBb0E?oc=5",
       "source": "GreekReporter.com",
@@ -2194,6 +2186,14 @@
       "date": "Tue, 01 Dec 2026 17:12",
       "published_at": "2026-12-01T17:12:25+00:00",
       "category": "Politics"
+    },
+    {
+      "title": "Ford to end car production in Germany after more than 100 years - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jSDluNWJwSXpIUTVvRk1ZVF9MRXFoU3dCU0ZMdGk0SGR1WXFuelpYM29nMTVjVXFreG81eWM5MWo2M0dPM3FOWXJ3VzFiTU9XVTdkUUc1MFV1aDg?oc=5",
+      "source": "BBC",
+      "date": "Tue, 01 Dec 2026 13:54",
+      "published_at": "2026-12-01T13:54:09+00:00",
+      "category": "Germany"
     },
     {
       "title": "Vietnam Rising: The Next Global Business and Investment Powerhouse - CEO Insights Asia",
