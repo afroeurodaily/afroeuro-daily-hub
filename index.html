@@ -108,8 +108,33 @@ function startAfroEuroAnalytics() {
     <input id="post-search-input" type="search" aria-label="Search posts" placeholder="Search news and stories..." style="flex:1;min-width:0;width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font-size:16px;">
     <button type="submit" style="background:#087b60;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:bold;">Search</button>
   </form>
+  <div id="trending-searches" style="margin:0 0 16px;">
+  <p style="font-size:13px;font-weight:bold;color:#667986;margin:0 0 8px;">
+    🔥 Popular searches
+  </p>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;">
+    <button type="button" class="btn secondary" data-trending="Nigeria">Nigeria</button>
+    <button type="button" class="btn secondary" data-trending="Germany">Germany</button>
+    <button type="button" class="btn secondary" data-trending="Football">Football</button>
+    <button type="button" class="btn secondary" data-trending="Jobs">Jobs</button>
+    <button type="button" class="btn secondary" data-trending="Entertainment">Entertainment</button>
+    <button type="button" class="btn secondary" data-trending="Europe">Europe</button>
+  </div>
 </div>
+</div>
+<script>
+document.querySelectorAll('[data-trending]').forEach(button => {
+  button.addEventListener('click', () => {
+    const input = document.getElementById('post-search-input');
+    const form = document.getElementById('post-search-form');
 
+    if (!input || !form) return;
+
+    input.value = button.dataset.trending;
+    form.requestSubmit();
+  });
+});
+</script>
 <script>
 (function () {
   const toggle = document.getElementById('search-toggle');
