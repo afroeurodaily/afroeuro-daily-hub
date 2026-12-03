@@ -170,8 +170,14 @@ def jobs():
             'Remotive',
             'https://remotive.com/api/remote-jobs',
             'jobs'
+        ),
+        (
+            'Jobicy',
+            'https://jobicy.com/api/jobs?count=100',
+            'jobs'
         )
     ]:
+
         cached = [
             j for j in previous.get('jobs', [])
             if j.get('source') == source
@@ -208,7 +214,21 @@ def jobs():
                     types = [job_type.replace('_', ' ')]
                     tags.append('Source: Remotive')
 
+                elif source == 'Jobicy':
+                    title = item.get('jobTitle') or ''
+                    company = item.get('companyName') or ''
+                    location = item.get('jobGeo') or 'Location not specified'
+                    remote = True
+                    tags = item.get('jobIndustry') or []
+                    if isinstance(tags, str):
+                        tags = [tags]
+                    tags.append('Source: Jobicy')
+                    types = item.get('jobType') or []
+                    if isinstance(types, str):
+                        types = [types]
+
                 else:
+
                     location = item.get('location') or ''
                     tags = item.get('tags') or []
                     types = item.get('job_types') or []
