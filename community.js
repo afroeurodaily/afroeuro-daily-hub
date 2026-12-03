@@ -343,7 +343,24 @@ if (
     console.error(error);
   }
 }
-    const snapshot = JSON.stringify(posts);
+    const searchStatus = document.getElementById('post-search-status');
+
+if (searchStatus) {
+  if (searchTerm) {
+    const count = posts.length;
+
+    searchStatus.textContent = count === 0
+      ? 'No matching posts found for "' + searchTerm + '".'
+      : 'Showing ' + count + (count === 1 ? ' result' : ' results') + ' for "' + searchTerm + '".';
+
+    searchStatus.style.cssText =
+      'font-size:14px;color:#667986;margin:0 0 16px;font-weight:500;';
+  } else {
+    searchStatus.textContent = '';
+  }
+}
+
+const snapshot = JSON.stringify(posts);
 
     if (container.dataset.snapshot === snapshot) {
       return;
