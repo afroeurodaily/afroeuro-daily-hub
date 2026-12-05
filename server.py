@@ -98,7 +98,7 @@ class Handler(BaseHTTPRequestHandler):
 
             cached = getattr(type(self), '_youtube_cache', None)
 
-            if cached and time.time() - cached[0] < 1800:
+            if cached and time.time() - cached[0] < 900:
                 self.json(cached[1])
                 return
 
