@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:50:46.014876+00:00",
+  "updated_at": "2026-12-05T21:55:46.888863+00:00",
   "football": [
     {
       "home": "Telstar",
@@ -822,8 +822,8 @@
       "away": "Manchester City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "status": "90'+3'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "1–1",
       "date": "2026-12-05T20:00Z",
       "league": "eng.1",
@@ -834,7 +834,7 @@
       "away": "Celta Vigo",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-      "status": "84'",
+      "status": "89'",
       "state": "in",
       "score": "4–0",
       "date": "2026-12-05T20:00Z",
@@ -846,7 +846,7 @@
       "away": "Kidderminster Harriers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png",
       "away_logo": "",
-      "status": "90'+2'",
+      "status": "90'+7'",
       "state": "in",
       "score": "2–2",
       "date": "2026-12-05T20:00Z",
@@ -858,8 +858,8 @@
       "away": "PEC Zwolle",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-      "status": "90'+2'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "0–0",
       "date": "2026-12-05T20:00Z",
       "league": "ned.1",
@@ -870,7 +870,7 @@
       "away": "Arouca",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-      "status": "59'",
+      "status": "64'",
       "state": "in",
       "score": "2–1",
       "date": "2026-12-05T20:30Z",
@@ -1420,6 +1420,14 @@
   ],
   "news": [
     {
+      "title": "Leeds 2-1 Ipswich: Dominic Calvert-Lewin snatches late Premier League win for hosts against battling Town - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTUxjY0hWNGo3X2ZrbWdJcVJiVUlYOGt5dm1va184T1ZyaGdEd18yRjQtSmZIODBOUHdYREtPNkY1NE91SEIyNEt3aDFPQ1pjYVhDYnNCWGlWbjMzd1RGbGpYS3NwdmtibnZfV2M5TUVjZ0NkVVJMUnlNODdDTC1POGpreUNYTXJCUXdEdERlc3VtWFFJdlFTeDNjZlNSVWdEVVJRU2FFVU1yMmJOUGZuQVZObThYQmlBWDlfcUtnRk9fSlozMTJyc25kOHE4SWdONzJsbGlSZ0JBLUxSWUl2ZjV0UXJuQl9V?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 05 Dec 2026 21:53",
+      "published_at": "2026-12-05T21:53:27+00:00",
+      "category": "Football"
+    },
+    {
       "title": "“We can’t avoid any form of PTSD”: Andre Agassi on the mental health challenges young athletes face as hi - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOaUJuLWlrY3hCVmt0R3RFUW8wMkZDd1FVSkpPb05DbHI0aW5KaS1kN1JJTVhRTy15RTV1cXg4OTVnZFJ1Zlc0YWNacGFLc3haRS0zOVl1di00V1RPQW15NU5pU1g1cV8wWC1hdGpILVBqWlJ0U3ZhNEF2amZrdHF1LVQ1V2JzS0NMdGdFRmxnWTNyWEc4eWJTYWR3anhrQ2wyblV3eDgxQ1FlYUdzN01kS094TFhYMWZUMGk2aHdoTGZseF9rV1JXNTg4bDF2SFpqLU1yMnUxWTc3QkV4SFZ4eHRWeVVPNjFXNlpGT3oxWndEbkZSWjV0Vk92aGhyM2Q1bTF4U0gyUTFVTmtDVUFjTGJFS2hRWk82dGhMN1BLUkcxVS05blIzanZheFJLakxFTHBnWXJ3cnZPblpuajNTS3FWMXNlS2stenBIcjBhZHMtWEc1OG80RTVn0gHfAkFVX3lxTE1kQ0MzZUdPLUNaY0FZaHhvbGpaeFRmZHIyb1FSZ1lBQWlnSWt2QjIxTjZLZ25YaURDYm95OXl2QTFRNVBEWVRHVVRhdnBHSGhDUjJUOFA2ZFUwR1pNNzBZa1RNQXB2UEVsOFctNFU5YW5NV3hsVFJpcEUxNjBfemlvNjNVRlIwLVBybkYzd3paQlFTSlJTZGxiVktTYmE3ZlRfRmhQSnZpTkd5eUdSbWlLUzBlcWtOaVA0OGNMWFZzVUpwRU8xZG9FSHVBMExYSUZOMVY3Yk9HZzhxcTZqWE5SOGNPbkl6N3p1czdNbHhaRjlEcjZxZldkX0lfZUY4MVd5QjgxU1o5bDQyaDFHcnpkak5SQ0ZUcjZ6bGE3bU11MlNwSG9YVHV0bmNqb1hpSzZQSGRaaUE1YnBHSWp0MkdqUHg1ekhERUgtZHllVEpYRUZxaW9zNmF1Q09pOEVFNA?oc=5",
       "source": "The Times of India",
@@ -1466,14 +1474,6 @@
       "date": "Sat, 05 Dec 2026 21:00",
       "published_at": "2026-12-05T21:00:00+00:00",
       "category": "World"
-    },
-    {
-      "title": "Leeds 2-1 Ipswich: Dominic Calvert-Lewin snatches late Premier League win for hosts against battling Town - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTUxjY0hWNGo3X2ZrbWdJcVJiVUlYOGt5dm1va184T1ZyaGdEd18yRjQtSmZIODBOUHdYREtPNkY1NE91SEIyNEt3aDFPQ1pjYVhDYnNCWGlWbjMzd1RGbGpYS3NwdmtibnZfV2M5TUVjZ0NkVVJMUnlNODdDTC1POGpreUNYTXJCUXdEdERlc3VtWFFJdlFTeDNjZlNSVWdEVVJRU2FFVU1yMmJOUGZuQVZObThYQmlBWDlfcUtnRk9fSlozMTJyc25kOHE4SWdONzJsbGlSZ0JBLUxSWUl2ZjV0UXJuQl9V?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 05 Dec 2026 20:57",
-      "published_at": "2026-12-05T20:57:26+00:00",
-      "category": "Football"
     },
     {
       "title": "News: Bruno Mars Adds Second Europe and Uk Leg To The Romantic Tour - Renowned For Sound",
@@ -1543,8 +1543,8 @@
       "title": "World Cup play-off: Rep of Ireland 2-0 Poland recap - RTE.ie",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbjVJWVluZGpwNlpGdHZmN2VmN2dSa19ORzFmZW5YdnNDZHREUWNxX202N2xiMXBrLWtOX1JRLUl1TXNtbktBVHZvdzd3aDJTbC1BZGp4RkFuREVnVTNoNldwY3dVNXY5al9Oc3hjT0pTQ3VHbTJ5Rkp1VWQwQ2lTUUhTaFRfUVVsaDZpaGViRkR1TS1aTEduLTFINU9td1R6UjZB?oc=5",
       "source": "RTE.ie",
-      "date": "Sat, 05 Dec 2026 19:43",
-      "published_at": "2026-12-05T19:43:22+00:00",
+      "date": "Sat, 05 Dec 2026 19:51",
+      "published_at": "2026-12-05T19:51:22+00:00",
       "category": "Football"
     },
     {
@@ -1676,6 +1676,14 @@
       "category": "Football"
     },
     {
+      "title": "Manchester United fan training ground protest delays start of match vs. Coventry City - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkU0bU9SSEZjVEZYSXczeHFfVmtxcFh4N0g2a1AybW5qOWVZNWdJcXRtcVd1VmdMTHhleVd4Yml3ZlhlVGdMMXkzYm9oQ18xMjMxSUpjUjU0clNJbmtvak1QOG5qZ3pWZU5makZmZjBmX3FfU2QxLXR2b0ZjZ3gtMVNJdVpGaHNhX0JEY19ic25kVmhxcGhVV0c5MmxWY2pGSzN5Vnc4cWM3M2IwM3gwOHNTdnFRZ1lseGNKTG9rTlJGa3VKVVZDZVpXY0xaNmFhUE5OSS1B?oc=5",
+      "source": "Yahoo Sports",
+      "date": "Sat, 05 Dec 2026 18:32",
+      "published_at": "2026-12-05T18:32:45+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Germany Orders 30mm Training Ammunition for Puma, Schakal Crews - The Defense Post",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2MyV1V4RHl2cTdvZXktTWgwOFFnQ2k0eFBZakk3QlZKWk5aTTlabG9yakxFYzJDQlVzZGJDNlN5N3BPaHYyblVJOTN5UDR5ckJBdTJEcGZBMkJxRWEyTGFIWjBtTlA4Qi1ycEFieGJPTzhwSFFCMUtaMjU3azdDSzlYd3pkWC1oTmFieldYXzgzMm1mWm9PbWhQaVpHWnVNb2pr0gGoAUFVX3lxTE1VNVRrc3F2RjJrS3pPek1aVDB6eUNIMU0zcVY2U09HLTJHVHlGZ3Z0ZWlQRUFlallsNUhaX04yZXhpNTc1d0dRNFJ2MEJnXzRWcDFZZjRBYW0xbGFpUXhnMjg0UGNVWXdySHhDa1p0aS1rVmMxQVd2dXlpMHFGZEswdmpaaEJTZUZ1WjV4Um02TldDTlVaazR4MlM1Q0dPVFVILXB0dy14TA?oc=5",
       "source": "The Defense Post",
@@ -1730,6 +1738,14 @@
       "date": "Sat, 05 Dec 2026 17:22",
       "published_at": "2026-12-05T17:22:05+00:00",
       "category": "Politics"
+    },
+    {
+      "title": "Champions League News - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSGlFV3F2VnBlbURVUG16SnMyek9LTFhWODFHbnpHeFItYzAyX0JzaGZDMHZWdDNKbVZ4QndoaVRCTzE2Uk1UaTRxOThuSHE5aXJ6OGhCTHBzSGM4UDJmT1N0RVhKTEw5ay1BWFFtMGtwakNycXVKMTJoeGI2N0xaUXQwbGkzLUxZNnBXTU41enJpLVpRVXVrbHI0QWZNX3pqbUdKLTNZRkJKb1NzZ1lUc2xLLTl5WGdZemVUNTYtc2ozTHh4SzJ6MEFrZkdVTkRNOUNHV0N2QTFJenRPeGRfT3FNaGxscWRER2g4aHJ4NG04cXRYSmVuR3pzMjdiSm9CSUxhMGdFSk9wVzZUQU9mTDBKRXdUZw?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 05 Dec 2026 17:19",
+      "published_at": "2026-12-05T17:19:12+00:00",
+      "category": "Football"
     },
     {
       "title": "Oil Prices Extend Gains on Escalating Middle East Hostilities - EnergyNow.com",
@@ -1810,14 +1826,6 @@
       "date": "Sat, 05 Dec 2026 16:39",
       "published_at": "2026-12-05T16:39:35+00:00",
       "category": "Sports"
-    },
-    {
-      "title": "Nottingham Forest vs Brighton - Premier League match updates, news and score - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVpXWW5rTVdDQkUwN0VEdzNXeWFYUkszOGQ0YVk2bFU3M1dLOGVWZ21yZXRiaS1ZNVZiWXkyNm5neGUta0ZGRG9uWFlTV2VsMklUR0tlMGN0dUo4S2gzOEJIUWlsUVN4WHB2NWpZN2hReWFSc3M5SHdhenFtd1dBaXB6aUZ4QTFoSV9jcTlwWl9zOHk4V0dZalNuQVpSVmRyR2I5VWZ6TE5IeXFxalNWY19xWDZoVWlhN1ZJc3RWMkMtWm1FSHc?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 05 Dec 2026 16:39",
-      "published_at": "2026-12-05T16:39:29+00:00",
-      "category": "Football"
     },
     {
       "title": "FIM SPEEDWAY WORLD CHAMPIONS SET FOR FIM AWARDS IN MALAGA - FIM Speedway GP",
@@ -1930,14 +1938,6 @@
       "date": "Sat, 05 Dec 2026 15:12",
       "published_at": "2026-12-05T15:12:00+00:00",
       "category": "America"
-    },
-    {
-      "title": "Alonso: Our best performance of the season - TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeUxDLV9JZlkyYVYtM3pHYjFIVE1aUWRtVGRnYmxCcFVLc08zajNnOEhhREpQV0Q0X0c1T3ZmajFWRTFtalA5QXFscnhRSWl5VGxnVi1uYWI1UTl5c2M0aWpsNm1kdHV2cVZfbjFpWWlBY2VKbGZCTVp6SGhfdFJXUk11R2lHUmhNeU1lQzJPdWFyYURfTnVqVUFNdGlzUHpSeVBfU1lJeThUQms0eFIzNXNxSUU5U3pPemxCT1NNU0t5OHpyOG9sNU5wanE5YXlIZFFEaEtSQ3FqUUhjZGc4RQ?oc=5",
-      "source": "TNT Sports",
-      "date": "Sat, 05 Dec 2026 15:11",
-      "published_at": "2026-12-05T15:11:00+00:00",
-      "category": "Football"
     },
     {
       "title": "Joan Cusack, 64, has barely aged after fans hit back at Botox claims - Daily Express US",
@@ -2092,6 +2092,14 @@
       "category": "Entertainment"
     },
     {
+      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
+      "source": "DW.com",
+      "date": "Sat, 05 Dec 2026 11:21",
+      "published_at": "2026-12-05T11:21:09+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "Outgoing ECB chief Lagarde named World Economic Forum chief - Africanews",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkViajVEZUFzSENpakhIRTYyVDAtaFlMendfaUFqNlJnbVdqX3RGYW1lR0xnbXBlR0hLYUtzbS1xMW9ycVJnSTJ0OWJpYmsyaHFhemhlQmxraU5sV3o1bkI4Rk9fWS0ybElrSmFXNmVJWHpGeFNxeXBHeDVqdTFCWHpPUWNpcVhkdVVBcHdUSUlzdUlIQm5VaUZ6a0FqbHdWUEQ3NdIBpAFBVV95cUxOUkViajVEZUFzSENpakhIRTYyVDAtaFlMendfaUFqNlJnbVdqX3RGYW1lR0xnbXBlR0hLYUtzbS1xMW9ycVJnSTJ0OWJpYmsyaHFhemhlQmxraU5sV3o1bkI4Rk9fWS0ybElrSmFXNmVJWHpGeFNxeXBHeDVqdTFCWHpPUWNpcVhkdVVBcHdUSUlzdUlIQm5VaUZ6a0FqbHdWUEQ3NQ?oc=5",
       "source": "Africanews",
@@ -2156,6 +2164,14 @@
       "category": "Politics"
     },
     {
+      "title": "Premier League Table: Football Scores, Results & Fixtures - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVl3VFd4dWE2T0dnanNXZkh4TF9jd3RNVDl3Sy0yWW1CUUZfZzRoMTJiUEwwSF82bmF5QVAxRldBUllIU2FZbEhLb3J2V0RYd1NoZ1dwSlNVM2x5NV9YUWo1R2JHS2gwcmxZc3EtRDJRbHFyZkFHSURNYUxoWmx4Y3EtaWlIeWtPSmlhaDBkZVpUSkUwYlBWVkJTczVIS3hBaVppZEx0cjF1WlNS?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 05 Dec 2026 10:36",
+      "published_at": "2026-12-05T10:36:55+00:00",
+      "category": "Football"
+    },
+    {
       "title": "British spies tracking 'catastrophic risks' involving AI and chemical weapons, MI6 chief warns - Sky News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekNuUVl3cFlpZkVCbWpxUk95SW8zSnJ6N29rRk91VU9RQ094YTZ3T0ZKZkJldUdJR3JBR0hLNnZneHJ4ZjNwd2RDdDFVdmNZUk1XNlZzWVY2WGw1SW9vUjlGS0NDRFhTU3JldGNzVEdRZmJuVHE1ekNPT0NNZWh5Mnh1b0QyT1ZuX1daY2Nfb2M5LU9STGJVSWtNeTBuUDg4VVJFeTFieGVFbHlWSkFtSGFXYWxpdlBLc2JWZVV1T0FGVTNBVUE?oc=5",
       "source": "Sky News",
@@ -2170,14 +2186,6 @@
       "date": "Sat, 05 Dec 2026 10:32",
       "published_at": "2026-12-05T10:32:57+00:00",
       "category": "Africa"
-    },
-    {
-      "title": "Saturday Football Open Thread - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajJ1Mnp2N3poNm1KQTV1UkpxYS1BVmt3UUpkMm5YU2FWY1E1RE8zbm5BbEN6U1Q0X2Y1N1Z6NWtNU1BPdG5VSFRGaUZRTmIxd1dsb3U0VEpjRDJWUFpMTGs0R2NVZnFwZFlXakJMSzltdk9mRVJaSk1nTDdzMTJrLW5GR3lsaTVpcmxyb3hB?oc=5",
-      "source": "Yahoo Sports",
-      "date": "Sat, 05 Dec 2026 10:30",
-      "published_at": "2026-12-05T10:30:00+00:00",
-      "category": "Football"
     },
     {
       "title": "Follow the IKF Asia-Oceania Korfball Championship 2026 live! — IKF - International Korfball Federation",
@@ -2218,14 +2226,6 @@
       "date": "Sat, 05 Dec 2026 09:27",
       "published_at": "2026-12-05T09:27:03+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
-      "source": "DW.com",
-      "date": "Sat, 05 Dec 2026 09:04",
-      "published_at": "2026-12-05T09:04:43+00:00",
-      "category": "Germany"
     },
     {
       "title": "Germany’s AfD Eyes First State Premiership in Saxony-Anhalt - Modern Diplomacy",
