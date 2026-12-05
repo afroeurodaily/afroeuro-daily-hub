@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:50:48.595908+00:00",
+  "updated_at": "2026-12-05T17:55:37.052660+00:00",
   "football": [
     {
       "home": "Telstar",
@@ -606,8 +606,8 @@
       "away": "Young Africans",
       "home_logo": "",
       "away_logo": "",
-      "status": "90'+3'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "1–0",
       "date": "2026-12-05T16:00Z",
       "league": "caf.champions",
@@ -618,7 +618,7 @@
       "away": "AJ Auxerre",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "status": "73'",
+      "status": "78'",
       "state": "in",
       "score": "1–1",
       "date": "2026-12-05T16:15Z",
@@ -630,9 +630,9 @@
       "away": "Coventry City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "status": "53'",
+      "status": "58'",
       "state": "in",
-      "score": "3–0",
+      "score": "3–1",
       "date": "2026-12-05T16:35Z",
       "league": "eng.1",
       "league_name": "Premier League"
@@ -654,9 +654,9 @@
       "away": "Leicester City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/293.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
-      "status": "35'",
+      "status": "40'",
       "state": "in",
-      "score": "0–1",
+      "score": "0–2",
       "date": "2026-12-05T17:15Z",
       "league": "eng.fa",
       "league_name": "FA Cup"
@@ -666,7 +666,7 @@
       "away": "Brighton & Hove Albion",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "status": "20'",
+      "status": "25'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-05T17:30Z",
@@ -678,7 +678,7 @@
       "away": "Real Sociedad",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "status": "20'",
+      "status": "25'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-05T17:30Z",
@@ -690,7 +690,7 @@
       "away": "Werder Bremen",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-      "status": "21'",
+      "status": "25'",
       "state": "in",
       "score": "0–1",
       "date": "2026-12-05T17:30Z",
@@ -702,7 +702,7 @@
       "away": "Heart of Midlothian",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-      "status": "20'",
+      "status": "25'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-05T17:30Z",
@@ -714,7 +714,7 @@
       "away": "NEC Nijmegen",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-      "status": "4'",
+      "status": "9'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-05T17:45Z",
@@ -1484,14 +1484,6 @@
       "category": "Europe"
     },
     {
-      "title": "Soccer World Reacts to Extraordinary Fan Protests Before Man Utd vs. Coventry - LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejFsVjlzdW03Y1I5V1N0ZnA1SDZ2ZUUta2xRc2JfNVRSQmZLaU8yTVc2OFJ5TUJvWEpWdG9FaTVQVVpGR0xhOXMzeUgtSHk3dUZLRGF6cmxQcmw5T0dyRnJvczkzdjJxZnVUQ0laWDBiQ2Q0ZUF3R2pvdnhyMWhDQXBTQklhOXJWSk9ZaDAzamFyUTNLaDBRU182Uk42S09tV0ZYNU9oRlBtQ3VPbTRGTGxlSzFtbEs0cE1LWTIzMHFxTmlVaURyUnhKYVNESTBJSmIyNQ?oc=5",
-      "source": "LiveScore",
-      "date": "Sat, 05 Dec 2026 17:03",
-      "published_at": "2026-12-05T17:03:26+00:00",
-      "category": "Football"
-    },
-    {
       "title": "Middle East latest: Houthi rebels strike Saudi Red Sea island port - The National",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
       "source": "The National",
@@ -1516,12 +1508,20 @@
       "category": "Nigeria"
     },
     {
-      "title": "Nottingham Forest vs Brighton LIVE! Premier League match updates, news and score - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWQmJyS2M1M1N5enJRanRDd3U0TGtBNk9uYVdJbHdyUE5NMmhRVWhwcjI2WHd6SkwzbE9zUzNwcVVIemF4cUlJcDlJVVRwTExrRWNZcUFuQmlRUHg3ZWM3aGVjbjdmQkctVE9KMFp6LVFZd3JZOGN5YkdRLWl6enR2dnI3Ukk3OEpuekgxRWJkZzhKR2VReG1Ja01wRmxCdW1MOEVXSnBZQVJDZktHelh3RG8ycWdiT25NRDFVbkw3T1Npc1VNLVNSV3g?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 05 Dec 2026 16:39",
-      "published_at": "2026-12-05T16:39:29+00:00",
-      "category": "Football"
+      "title": "The future of global security: New threats, new rules - Harvard Kennedy School",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHF2cmIwZW96QjRBQU5RYnBpY09mVlZiVXlNalotMXhjYUhfNHl0OUlMemI2Q2JSVDVzY1NoNm1sVTEtYkhaRm50RU0tVzJVVl9Wc1ZOSGdDUWRzbkVDREY4MGlXOHZ3TnRTbG5VZ2RJNXpoN3hJeXBDQWQ4dElQanZhMEZSdmRNQ0pyU042SVVaVDNk?oc=5",
+      "source": "Harvard Kennedy School",
+      "date": "Sat, 05 Dec 2026 16:47",
+      "published_at": "2026-12-05T16:47:26+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Nigeria Signs Three New Tax Measures Ahead of January 2027 Implementation - TechAfrica News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkJ0VUFfU0UyaFJUY1l1b0Y2cDBSVU9UZ0ZTVVlsZEU5N3QzNGNxS1Y1TGlFcmVkcEl5bmlNUS1qQmsxNWtBMV95LUJ1X2pDOEJnSWViWTBYWlB6Q0MtREZwVjQ3dHE2OGhfeFpIS1kxM0VFcFBfTGhlcGZrLU1ybmJuR3pELUhzcUZvMlh2ZnR0VVdxSGJmTW5RY2lnSEx2dnV2WldvOE9YSm5zQTNmT2Jn?oc=5",
+      "source": "TechAfrica News",
+      "date": "Sat, 05 Dec 2026 16:37",
+      "published_at": "2026-12-05T16:37:54+00:00",
+      "category": "Africa"
     },
     {
       "title": "Live: World Cup play-off: Rep of Ireland v Poland updates - RTE.ie",
@@ -1554,6 +1554,14 @@
       "date": "Sat, 05 Dec 2026 16:09",
       "published_at": "2026-12-05T16:09:57+00:00",
       "category": "Middle East"
+    },
+    {
+      "title": "Emegha hits four Premier League goals in five Chelsea games, second only to Diego Costa - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OSUd0dXg3N2QxQVgyS3NSdkgtbk9MTFdtMUc3bHAyU3NKbDRaRWtGLUxUUTBBX1BOZFJiemlBR21aYzM1Vm9jTUpCVlp0aE0?oc=5",
+      "source": "懂球帝",
+      "date": "Sat, 05 Dec 2026 16:05",
+      "published_at": "2026-12-05T16:05:00+00:00",
+      "category": "Football"
     },
     {
       "title": "“I think if you asked most of the players, Milan deserved to win the first one and we deserved the second” John Arne Riise on the two Champions League finals he played in for Liverpool vs AC Milan - FourFourTwo",
@@ -1604,6 +1612,14 @@
       "category": "Asia"
     },
     {
+      "title": "Alex Scott drops major hint on Chelsea transfer stance - LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0M2Yms1bEdwQnEzWWV4aHB6dzAtdFNvaGNzV3puT3FMTDNpTzA3T2MtWllFaEhscUlIMzFpVWI4eV9zWF9oWEd1VlNoSGhwRm9DWG8tdW1EWGRWLUJvbUkwWVQtSjJURkY5SUhkRXlCSzdQcUxKNjVlODUwMmc4NnFkTkp1M2V2dENvWl9kMWJhdmV3U1RPVVN4SlFhVkJ0M3ZJX3VlUXhzWExTRkFTaTVVVWEzWEN4SjZhVjVCSGFZLW9GbVVMdVF5OA?oc=5",
+      "source": "LiveScore",
+      "date": "Sat, 05 Dec 2026 15:34",
+      "published_at": "2026-12-05T15:34:40+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHpfMmczcEtUdHMzMEdQWXUybGJWZXBHUy1NN091V0lwVl9hbU9nVlpwQi1KU01vM2JncUotcEFZdnc1ZEx4TGFGS2VteWxjSnhnY1VWUWw3VVpHbDYzY2JBYnhtVHJ4UGlha2EzZXVhXy1mVmRrcXgwWlJRNHF5T1dLTnNyOF84RWhyNEYtaHJnNF9OV0lEYjZHX1dibFVuRlNPWklSdjEyQXVELVJ4Vl9PaThwdjhTcjg1VS13?oc=5",
       "source": "The Guardian",
@@ -1634,6 +1650,14 @@
       "date": "Sat, 05 Dec 2026 15:12",
       "published_at": "2026-12-05T15:12:57+00:00",
       "category": "America"
+    },
+    {
+      "title": "Alonso: Our best performance of the season - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeUxDLV9JZlkyYVYtM3pHYjFIVE1aUWRtVGRnYmxCcFVLc08zajNnOEhhREpQV0Q0X0c1T3ZmajFWRTFtalA5QXFscnhRSWl5VGxnVi1uYWI1UTl5c2M0aWpsNm1kdHV2cVZfbjFpWWlBY2VKbGZCTVp6SGhfdFJXUk11R2lHUmhNeU1lQzJPdWFyYURfTnVqVUFNdGlzUHpSeVBfU1lJeThUQms0eFIzNXNxSUU5U3pPemxCT1NNU0t5OHpyOG9sNU5wanE5YXlIZFFEaEtSQ3FqUUhjZGc4RQ?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 05 Dec 2026 15:11",
+      "published_at": "2026-12-05T15:11:00+00:00",
+      "category": "Football"
     },
     {
       "title": "As America prepares for a world without the EU, Britain is running back to Brussels - The Telegraph",
@@ -1668,6 +1692,14 @@
       "category": "Germany"
     },
     {
+      "title": "Chelsea vs Liverpool LIVE! Premier League match updates, news and score - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGdGZ3ludlQ4V1FLSGJFaGJiNGJETkYzZjA4ZV9RMllyN0RaMTdWSjZ5U1BrSXNJclZrRlFLdWx6ZmowaEl5VnU0OXJSWjIwdjVhRk5nY1dJWkk4WF84ZkNreXg0TDNWQnE0X3NadFUxNEdIVk9pMnM2bW92eGxQY0JsUzNZMUI2dlFjSlRiRHFTWXBQZ1JXUTZfWGpMTFdBTThLQW9mVHkzQzgxOEw4MVBfdkpfRHVzQVJfQlVXeEE?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 05 Dec 2026 14:40",
+      "published_at": "2026-12-05T14:40:01+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Voting underway in Gambia's tightly contested presidential election - Africanews",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeF9Ta3BZd2x3Ykw1MzlwN3NlbVFVekpETGZtRlFINFgyLTdoX0g4VUM3ZTZVM2pEYkstZTB6WU5ycHRRY19kZXdBaTJlWVBGMVViVUZIOEU0WGJ1cTdiS2tLWFVhTDVPY2JPNjBYb2FuTHdwMFdUeFY5bGpNMjNXYXRmdTMtZVlqNWlPZWNmaDJJWkJWVVpoTVZSN1p4Y2JLOHZmNi0wYmZGdVhiYlHSAa4BQVVfeXFMT3hfU2twWXdsd2JMNTM5cDdzZW1RVXpKRExmbUZRSDRYMi03aF9IOFVDN2U2VTNqRGJLLWUwellOcnB0UWNfZGV3QWkyZVlQRjFVYlVGSDhFNFhidXE3YktrS1hVYUw1T2NiTzYwWG9hbkx3cDBXVHhWOWxqTTIzV2F0ZnUzLWVZajVpT2VjZmgySVpCVlVaaE1WUjdaeGNiSzh2ZjYtMGJmRnVYYmJR?oc=5",
       "source": "Africanews",
@@ -1676,19 +1708,19 @@
       "category": "Africa"
     },
     {
-      "title": "Bradley Barcola and Alexis Mac Allister suspended for Liverpool v Leeds - Liverpool FC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0VxUE92dlJUcTdrVDNjbjBpNlhIOTRnWDJQdDR6ek8zMFR4ZlI4bGdIb1Z6ZHV0YTNJYldKVl9uREViX1JySE5GRHJkbjRpT3VaWXlURkhYTXBMOHRnRWljUWZUR1B0MkdKZ05WX3Y5MkdnT2dpcDdIZ3dOd2NiY2pwaEZ4V2UwWU1RUnV6Z0VuTElNOEwwOFc0Z1BMejNIZnk3WXdpTQ?oc=5",
-      "source": "Liverpool FC",
-      "date": "Sat, 05 Dec 2026 14:34",
-      "published_at": "2026-12-05T14:34:50+00:00",
-      "category": "Football"
-    },
-    {
       "title": "Match report: Liverpool beaten at Chelsea in Premier League - Liverpool FC",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb214VjZuUGxfTlV0cTczdzR0SGRZZHRUUTNLUTBFZGJqSXlhNmNCOWVGbTBXTXdZblpLQ253TDU3NnF6Z1JZUVlybVhrU0o4VjZFazh1b19PRHJTVmlHaUNtVzJwZExJckxiZklSNDd0TjVEclZWdThMSEt1b2E1TjRMRzZEclBVSGF5Y09OcVE?oc=5",
       "source": "Liverpool FC",
       "date": "Sat, 05 Dec 2026 14:33",
       "published_at": "2026-12-05T14:33:10+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "⚽ Fans are waiting outside Old Trafford as it has been confirmed that the Man Utd match has been delayed.\n\nThe match was due to start at 3pm, the club say they will provide updates as soon as possible.\n\nInside the stadiu",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT3k0aVRWbkFCRHVrYlRTNS1fUzRnWWZHdU9pSjR4VUNqd2FodGdaMTRjRFFMRU9qNUhlSkJkMDFsS3VVTVJTcFY3MUlVYjdjcTlwenFPZlFFMWJ6N2JrbS1QZmlnYkZmRXcyWVVINXQyN21BU1R0S2VnczBqRVViS1EyLUZ5UnZQaTg0anJhNDlLMFlxcDBjdUM4dU5pak5pUzk2aTM0RHVXRkFsNm9NZGhsSV9VZGhUdkk5dDFYUjRDX0R6MlZPOUZGLWxkSEc0NUpIN25UUE9GcGdEcloyMlQwbXI?oc=5",
+      "source": "Facebook",
+      "date": "Sat, 05 Dec 2026 14:33",
+      "published_at": "2026-12-05T14:33:03+00:00",
       "category": "Football"
     },
     {
@@ -1828,6 +1860,14 @@
       "category": "Football"
     },
     {
+      "title": "Italy's right now targets Islam itself, analysis says - bdglobaltimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFFkN3FCb3JlWVNXYnhta3pkRWNRclpQWVBtR2Vaa29OSGpOZExZZC1nUzdXdjJFMW9FV2MybVBDQ091NDZyY2NYUE5yOE8weC1LdU16a0dEa2M2Ungyd1ctVDduOTJxbU5RY0tkdWN1RkpUUjZWQzlpd2xpZG04dmhXZlVKN2c1?oc=5",
+      "source": "bdglobaltimes.com",
+      "date": "Sat, 05 Dec 2026 12:49",
+      "published_at": "2026-12-05T12:49:24+00:00",
+      "category": "Politics"
+    },
+    {
       "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Premier Christian News",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzVnakQtbHFwRXNwM2dtOVRaY2Z1dC0wbWJocVAzU2JXaXVHNzRLOXYxYm40SDYwWGc3OEh3RFhSUHVHODgwSmZTaTk2MmExYmwyMW1mcWFyWWJaa2lLR2duU01zN2p3WkE3SFNudUViSEdkM0hEVk0yemZEQjM4NVdwN1Y5MGEtMjlaakdWTk5hSVlBc3RPNE1YTm1JMDNoQklHX0Q4dDJpRVN0RmpBQ2VsN2VraWRSZkdJ?oc=5",
       "source": "Premier Christian News",
@@ -1866,14 +1906,6 @@
       "date": "Sat, 05 Dec 2026 12:21",
       "published_at": "2026-12-05T12:21:15+00:00",
       "category": "Germany"
-    },
-    {
-      "title": "Hakimi tops Morocco ballots as CAF reveals 2026 award votes; Bounou wins record third keeper prize - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YaEpteDg4bXpuX0VZcHNiQWFRMmwyME9QZHNIVnFmdnVjUExSdGNBZi0tTUNMZ0dBbzYycTk2NXlZZkE5VEt6S2NCQnFkam8?oc=5",
-      "source": "懂球帝",
-      "date": "Sat, 05 Dec 2026 12:21",
-      "published_at": "2026-12-05T12:21:00+00:00",
-      "category": "Football"
     },
     {
       "title": "I Don’t Know What to Do with Myself: ‘I’ as a Tool, a Voice, and an Object in Writing - E-International Relations",
@@ -1916,14 +1948,6 @@
       "category": "Sports"
     },
     {
-      "title": "ASD Caldiero Terme transfers: signings and departures by window | All Football - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weUY1dG1fOHdGSlJmVWRDeFZlUDVEZWNMQVlUZU9YZmg5aUFZdUpBd1lQV0h2SnhzTnJkc21JSEZpeFFnWjVweDVUNngzNS1ob2xJS0F4T0pQc1dBbWd3?oc=5",
-      "source": "懂球帝",
-      "date": "Sat, 05 Dec 2026 11:33",
-      "published_at": "2026-12-05T11:33:41+00:00",
-      "category": "Football"
-    },
-    {
       "title": "Chelsea - Liverpool Line-up: Premier League Football - TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU00ZEowd3diQVhXSjNmTHk5T1UxNklvay0tdElPdEJTazNOMUhMVVN5NUFVNUNBMFJiLVYwVE15VWl1NTNVRm12cDJwN0ZXWTA5TW94cDN3RXh2N3lBdVQzazFDcU95U2pHbExwNDRPdmpfUXdWS0FmS3VyMFJlLUR2QWZld3NPcXAwcm5NNkt5TVpCQVN4a2Z5RUpjWF92ME1OZ1pOdGt4YjVQWmc?oc=5",
       "source": "TNT Sports",
@@ -1964,14 +1988,6 @@
       "category": "Entertainment"
     },
     {
-      "title": "The future of global security: New threats, new rules - Harvard Kennedy School",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHF2cmIwZW96QjRBQU5RYnBpY09mVlZiVXlNalotMXhjYUhfNHl0OUlMemI2Q2JSVDVzY1NoNm1sVTEtYkhaRm50RU0tVzJVVl9Wc1ZOSGdDUWRzbkVDREY4MGlXOHZ3TnRTbG5VZ2RJNXpoN3hJeXBDQWQ4dElQanZhMEZSdmRNQ0pyU042SVVaVDNk?oc=5",
-      "source": "Harvard Kennedy School",
-      "date": "Sat, 05 Dec 2026 10:53",
-      "published_at": "2026-12-05T10:53:46+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "Nico Paz transfer: Real Madrid left amused by Man Utd boss Mauricio Pochettino's interest in Como star - Paper Talk - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBobHhRdWhYSTVUMmdLRUdNTEpZdXlWMTU2REstbFYzRjB6RVFReWNDYU1mT3BjQmVab1pnZUtINzZDYkZBYXlvdXFOY3lKSEgyd3BqNURCWFFOVUVGN3ZtTmF4RExRQQ?oc=5",
       "source": "Sky Sports",
@@ -2002,14 +2018,6 @@
       "date": "Sat, 05 Dec 2026 10:44",
       "published_at": "2026-12-05T10:44:00+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "Premier League Table: Football Scores, Results & Fixtures - TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVl3VFd4dWE2T0dnanNXZkh4TF9jd3RNVDl3Sy0yWW1CUUZfZzRoMTJiUEwwSF82bmF5QVAxRldBUllIU2FZbEhLb3J2V0RYd1NoZ1dwSlNVM2x5NV9YUWo1R2JHS2gwcmxZc3EtRDJRbHFyZkFHSURNYUxoWmx4Y3EtaWlIeWtPSmlhaDBkZVpUSkUwYlBWVkJTczVIS3hBaVppZEx0cjF1WlNS?oc=5",
-      "source": "TNT Sports",
-      "date": "Sat, 05 Dec 2026 10:36",
-      "published_at": "2026-12-05T10:36:55+00:00",
-      "category": "Football"
     },
     {
       "title": "British spies tracking 'catastrophic risks' involving AI and chemical weapons, MI6 chief warns - Sky News",
@@ -2052,6 +2060,14 @@
       "category": "World"
     },
     {
+      "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Sat, 05 Dec 2026 10:25",
+      "published_at": "2026-12-05T10:25:06+00:00",
+      "category": "Asia"
+    },
+    {
       "title": "The World of Motorcycling- News detail - fim-moto.com",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1Ria09IVTZLSnVLUWFuN2dtdlNDYXN6dThPNFlMUDBMR3FpQkVCYmpxVUFhMTg0Q09DanRaekpxVEUzR1hjS0RMZU5fUThsMl9FaU9yZ25tYzZWeEJZYlFWaUJjdF9YOXJQNDQ0VXIyeE1IYzRLS3dEQ2g1cDJCdVc0aFNUS1JQWUdUUk5YODdhMkhDMGotdUZB?oc=5",
       "source": "fim-moto.com",
@@ -2068,28 +2084,12 @@
       "category": "Asia"
     },
     {
-      "title": "Lloyds Banking Group investors await pay out news - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWi1IRUUtUGhLYkxmSk9RSjJ5WFVBUmJMMGM0clVZMHZ1d0xjY2pHZUxTTmRhWXJWbE1fLTh0cU5jelZaUHNTTUZTckJUVWl3ZC1NZGdVekluUWo5eDdjNGZORE9Pa3d1dmp1TlNtRzRhUThkVVhzNlJXTWxtYWExZTNVc0pRc3ViQ0pCN19EdWRJZEx0YUlhNQ?oc=5",
-      "source": "FOREX.com",
-      "date": "Sat, 05 Dec 2026 09:49",
-      "published_at": "2026-12-05T09:49:05+00:00",
-      "category": "Europe"
-    },
-    {
       "title": "Demetrashvili Goes Furthest for Europe on Day One in Tokyo - European Judo Union",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOE1EamRlRlIwbEtuc2FnVTN4VkdtaTUzSjgtVVBNQlluc2lGalhDV2lQVWpPVGxzTkdJV3NQSHA1SnFoR1Q1cm81OWdKWlpYNjZwaDIzek9Pd2UxZzYxcDhqLXRxY1FfT0dGa25LeVB3Y3VESFhOTmp1RjFYaWRXTmdfZVZoeGk0NF9yMWxn?oc=5",
       "source": "European Judo Union",
       "date": "Sat, 05 Dec 2026 09:43",
       "published_at": "2026-12-05T09:43:16+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZmEwZ1E5c3lmQzRSbmpzOGt6dUh1dEQ3bEtsbFpNa2lDd2RYRWRudGRNaE1nd203MXVKN1NzMlpyS1F4YXVIaHg2TXVhaVZzTmh6NWQ1R3AwZlI4T0QyV296dWhsSnRJSDlCUElESTNWSm1DWmRUM1pRU2lUNi1GMUxmM0hYZ1ZHNnZVb1oyS1VOV1JQeVlWWE9EbFo3ZGlINktzYXg1SEZGLVFq?oc=5",
-      "source": "ESPN",
-      "date": "Sat, 05 Dec 2026 09:36",
-      "published_at": "2026-12-05T09:36:00+00:00",
-      "category": "Football"
     },
     {
       "title": "Discover the Horizon projects strengthening Europe’s advanced therapies ecosystem - CORDIS",
@@ -2148,12 +2148,12 @@
       "category": "Asia"
     },
     {
-      "title": "Benoît Assou-Ekotto calls Kylian Mbappé's Africa comments 'very colonial' - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tdW9wUEtvWG9jaVJBdmQ2U1VjRm1wOG5FbVNqMm0tall5RHBkWEtjMlhJQ2pxOFVudGZXdzI2MVVIVVpZLWhzOUJUUGJRajQ?oc=5",
-      "source": "懂球帝",
-      "date": "Sat, 05 Dec 2026 07:49",
-      "published_at": "2026-12-05T07:49:00+00:00",
-      "category": "Football"
+      "title": "Istanbul hosts second edition of No-Gi Jiu-Jitsu World Championship - سانا",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xdVRMUWNBZlJENGdnRzNtS196V2UtcVdIdGVGSW5tZm5FTEVOMEVVWENSVzZSdFloTEZhOXB1VzRheDdsMENmNA?oc=5",
+      "source": "سانا",
+      "date": "Sat, 05 Dec 2026 08:04",
+      "published_at": "2026-12-05T08:04:08+00:00",
+      "category": "Sports"
     },
     {
       "title": "Czech Republic: Devils and Grim Reapers join St Nicholas in ancient tradition - Africanews English",
@@ -2188,14 +2188,6 @@
       "category": "Africa"
     },
     {
-      "title": "Nepal pleads with wary China to reopen a Himalayan passageway - Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVdxNFBfVkF2R3Z6bDMtQllETlVCTVRGTnFzcVl4WDB4NndJNnZCa01VYl83amtUdzRPZzRPSkNQaC1DVzRTN0lhU0VQeUVJcTR4R1o0OE9hYS1qYldnOUVNbHRHbEFteXFxb0J2ZFVkTy1jRnNRR1R6VUxhNTdSVW1tRTF1bjN3QURRLUFwTjBIQ2xsQ2U0?oc=5",
-      "source": "Asia Times",
-      "date": "Sat, 05 Dec 2026 06:32",
-      "published_at": "2026-12-05T06:32:14+00:00",
-      "category": "Asia"
-    },
-    {
       "title": "Hakimi wins 2026 African Ballon d'Or with 535 points, ahead of Mané's 228 - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRd2YtR0o0aWo5QVltNHhMNk11VDFlRzVmWTRMc2Q2cXJrQU15VVZTTndRNDYyNTR6X25lVHlETFE2MThuRkd2SnVKSXRSeTQ?oc=5",
       "source": "懂球帝",
@@ -2218,6 +2210,14 @@
       "date": "Sat, 05 Dec 2026 06:00",
       "published_at": "2026-12-05T06:00:00+00:00",
       "category": "Nigeria"
+    },
+    {
+      "title": "Which European countries have the largest share of social rental homes? - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSUM1WGc0NWZtd0VqZGd4RnFUdzhMUzhRNU41Mkd4NlNyUzdMUGg0TG9RME40eXRscE1DZWk5ZkZJaXRHdnlTN1lXQjhzekJuUGhUWTVuSVJ1d0VPY29sSU5aRTNRM29sV3ZOeTdLTW5TSWpFVndZZHBkeWFXS2Y2Y0tZTW5iYjlNZkowUFV6RE03dw?oc=5",
+      "source": "Yahoo Finance UK",
+      "date": "Sat, 05 Dec 2026 05:57",
+      "published_at": "2026-12-05T05:57:00+00:00",
+      "category": "Europe"
     },
     {
       "title": "Pía León’s Kjolle named Latin America’s Best Restauran - Hürriyet Daily News",
@@ -2316,27 +2316,11 @@
       "category": "Football"
     },
     {
-      "title": "OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk - SupplyChainBrain",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbi0ycHhqeXIzbmRUX2hFc2FXM0JGcWNfQUZ2MFYyOFhIbm1IS3VDYlVKNXNNQk5WTHpYRDluYTFoNl93SlNhaWhZVzhWbTRhTUlPN1hNSGZxazFiVVJXMDlUck5MLVR6SWZVR1JWWmRwd3BJMF84dnlERlNwM0ZoNFRMQVpoUHBSd01ad2pnOENYOUFyWURwR2VMVGQtZzg3ejRCaHRjN1VWLURaRjZiY1ZyTzBlWXlVN1VjR3pIbXRsNGNlSlUxWHo4MUxFMUQ0U1VjY0lRVlNNSmIyY1VN?oc=5",
-      "source": "SupplyChainBrain",
-      "date": "Fri, 04 Dec 2026 23:07",
-      "published_at": "2026-12-04T23:07:28+00:00",
-      "category": "Business"
-    },
-    {
       "title": "Real Madrid 'amused' by Man Utd interest in Paz - Paper Round - TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLS1TSVhaTG9BTHprQjNPYUQ4NV8tWFRpTWNGM2VOR3AwU2UwUWFyLUIteE1wODJCcjl4bGVFQ2N6WS1YNl9PZjE5alR5THpyODdxNzMtYUxpM2ZMNUM0X3BJck0xeHliWDhsd1BkM181SXVYTk5lQVVvaUFPRW5KaTV1ZWNxSmlHY2tfa1VJcE4tbmdRNkF1UEVBT0hfb2Jram1hLTZydXdPUnQwT2htZFBQTHdKUWRpdnhxQkp3YnBGT2phQnNlblk5MWVZb09VNHI0RVFwcEpjamU5eGFIMmRDWUU0QkFKTTNaRTRvd0RzRGR3?oc=5",
       "source": "TNT Sports",
       "date": "Fri, 04 Dec 2026 22:52",
       "published_at": "2026-12-04T22:52:00+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Two Moroccans ahead of him: Hamza Abdelkarim's ranking among Africa's rising talents revealed - LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc25XSnNQMVp3enB5Qi1jdWpTNlFpT3E4U2o0dksxWFAxeXdmM0ItZll6NlMyNFktUk9Fb25NaTJfMEVsbncwbFhPdUplaVJnTzYtUHVYZTVfV2RjU1dKSkQ1MDY5aEJLMlJld3NKbk1YQ2ZmdWlJWU1MWVo3S09OVFgwLWlSb1IySEkwWDY0U3ZRbTZpVmdGeGEzX2NlcE1KM3BsVHUwUEhSRU83dDJ3N0dGeU1UdkdXOW5QTVpWaEp1c1F5akMwZEppNVd1ZTNCSjNXX0FEbDIzLUM4?oc=5",
-      "source": "LiveScore",
-      "date": "Fri, 04 Dec 2026 22:38",
-      "published_at": "2026-12-04T22:38:49+00:00",
       "category": "Football"
     },
     {
@@ -2378,6 +2362,22 @@
       "date": "Fri, 04 Dec 2026 21:56",
       "published_at": "2026-12-04T21:56:44+00:00",
       "category": "Europe"
+    },
+    {
+      "title": "German police dismantle illegal IPTV network generating up to €28m - Broadband TV News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOancxTklXQmJOLWI1UEc2cG1USlpaNU1IZC1QWlhKeGVyel9vQjE4MTZza2VNd1I5RFVzX3NrVE5mREdZVTlZRm4zSXdLWjJqNTY3X0tfUDVmazlYYWFmSDJ0QXNXdUZuVmNGaXRhcDE1VHU1RUtTTTRBcm5BQWpwTXRCQXJXcVdzN1kzUFpEcHFKVXc3TG11TE9GR0wwVTdkNF9QMnhJTTVTaUltZERJ?oc=5",
+      "source": "Broadband TV News",
+      "date": "Fri, 04 Dec 2026 21:35",
+      "published_at": "2026-12-04T21:35:34+00:00",
+      "category": "Germany"
+    },
+    {
+      "title": "Hakimi wins African Player of the Year with 535 points, 307 clear of Mane - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14bEloejlsSVpQemxmMU1MYWJPaDZHNFVWRmhsU1ZHM1RJTS1ueEFRZGpKSldjaWVVYkRSSEFmSVZSTm9EbmJ3c09DekJHTHc?oc=5",
+      "source": "懂球帝",
+      "date": "Fri, 04 Dec 2026 21:32",
+      "published_at": "2026-12-04T21:32:00+00:00",
+      "category": "Football"
     }
   ],
   "jobs": [
