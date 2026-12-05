@@ -3,12 +3,28 @@ import base64, hashlib, hmac, html, json, os, secrets, sqlite3, sys, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from http.cookies import SimpleCookie
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs, urlencode
+from urllib.request import urlopen, Request
+from xml.sax.saxutils import escape
+import re
 
 ROOT=Path(__file__).resolve().parent
 DB=Path(os.environ.get('AFROEURO_DB',str(ROOT/'afroeuro.sqlite3')))
 HOST=os.environ.get('HOST','127.0.0.1'); PORT=int(os.environ.get('PORT','8080'))
 CATEGORIES={'football','jobs','headlines','sponsors'}
+SITE_URL = 'https://afroeurodailyhub.com'
+SUPABASE_URL = 'https://krabepxsqparvpndalhq.supabase.co'
+SUPABASE_KEY = 'sb_publishable_AlhuoRLK4PAZUxnkuBpVhg_f1uZTk17'
+
+def fetch_published_posts(params):
+    query = {'published': 'eq.true', **params}
+    request = Request(
+        SUPABASE_URL + '/rest/v1/posts?' + urlencode(query),
+        headers={'apikey': SUPABASE_KEY}
+    )
+    with urlopen(request, timeout=10) as response:
+        return json.loads(response.read())
+
 
 def connect():
     db=sqlite3.connect(DB,timeout=10)
@@ -71,6 +87,42 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path=urlparse(self.path).path
+        if path == '/sitemap.xml':
+            try:
+                urls = [SITE_URL + '/']
+                offset = 0
+
+                while True:
+                    posts = fetch_published_posts({
+                        'select': 'id',
+                        'order': 'id.asc',
+                        'limit': '100',
+                        'offset': str(offset)
+                    })
+
+                    if not posts:
+                        break
+
+                    for post in posts:
+                        urls.append(
+                            SITE_URL + '/?post=' + str(post['id'])
+                        )
+
+                    offset += len(posts)
+
+                xml = '<?xml version="1.0" encoding="UTF-8"?>'
+                xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+
+                for link in urls:
+                    xml += '<url><loc>' + escape(link) + '</loc></url>'
+
+                xml += '</urlset>'
+
+                self.send(xml, 200, 'application/xml; charset=utf-8')
+                return
+
+            except Exception:
+                pass
         if path == '/data.json':
             from urllib.request import urlopen
             try:
