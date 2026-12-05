@@ -85,6 +85,55 @@ class Handler(BaseHTTPRequestHandler):
             else:
                 self.send(fresh_data, 200, 'application/json; charset=utf-8')
                 return
+        if path == '/api/youtube-live':
+            from urllib.request import urlopen
+            from urllib.parse import urlencode
+
+            api_key = os.environ.get('YOUTUBE_API_KEY')
+            channel_id = 'UCM2-iv8bveEX_87ypT9CZgQ'
+
+            if not api_key:
+                self.json({'error': 'API key not configured'}, 503)
+                return
+
+            cached = getattr(type(self), '_youtube_cache', None)
+
+            if cached and time.time() - cached[0] < 1800:
+                self.json(cached[1])
+                return
+
+            params = urlencode({
+                'part': 'snippet',
+                'channelId': channel_id,
+                'eventType': 'live',
+                'type': 'video',
+                'maxResults': 1,
+                'key': api_key
+            })
+
+            try:
+                with urlopen(
+                    'https://www.googleapis.com/youtube/v3/search?' + params,
+                    timeout=10
+                ) as response:
+                    data = json.loads(response.read())
+
+                items = data.get('items', [])
+
+                result = {
+                    'live': bool(items),
+                    'videoId': items[0]['id']['videoId'] if items else None,
+                    'title': items[0]['snippet']['title'] if items else None
+                }
+
+                type(self)._youtube_cache = (time.time(), result)
+                self.json(result)
+
+            except Exception:
+                self.json({'error': 'YouTube temporarily unavailable'}, 503)
+
+            return
+
 
 
         static_files = {
