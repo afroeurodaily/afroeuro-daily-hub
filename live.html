@@ -102,18 +102,91 @@ footer{
 
 <p>Your World. Every Day.</p>
 
-<div class="live-label">LIVE TV</div>
-
-<p>Watch our live broadcasts here.</p>
-
-<div class="player">
-<iframe
-  src="https://www.youtube-nocookie.com/embed/live_stream?channel=UCM2-iv8bveEX_87ypT9CZgQ"
-  title="AFROEURO Live TV"
-  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowfullscreen>
-</iframe>
+<div id="liveStatus" class="live-label" style="background:#526575" role="status">
+  CHECKING STATUS...
 </div>
+
+<p id="liveTitle">Checking for live broadcasts...</p>
+
+<div id="livePlayer" class="player" style="display:none">
+  <iframe
+    id="youtubePlayer"
+    title="AFROEURO Live TV"
+    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div id="offlineMessage" class="info" style="display:none;text-align:center;padding:40px 20px">
+  <h2>📺 AFROEURO Live TV</h2>
+  <p id="offlineText">We are currently offline.</p>
+  <p>Stay connected for our next live broadcast.</p>
+  <a class="btn"
+     href="https://www.youtube.com/@AfroEuroDailyHub"
+     target="_blank"
+     rel="noopener noreferrer">
+     Visit YouTube Channel
+  </a>
+</div>
+
+<script>
+async function checkLiveStatus() {
+  const status = document.getElementById('liveStatus');
+  const title = document.getElementById('liveTitle');
+  const player = document.getElementById('livePlayer');
+  const iframe = document.getElementById('youtubePlayer');
+  const offline = document.getElementById('offlineMessage');
+  const offlineText = document.getElementById('offlineText');
+
+  try {
+    const response = await fetch('/api/youtube-live', {
+      cache: 'no-store'
+    });
+
+    if (!response.ok) throw new Error('API unavailable');
+
+    const data = await response.json();
+
+    if (data.live && /^[A-Za-z0-9_-]{11}$/.test(data.videoId)) {
+      status.textContent = '● LIVE NOW';
+      status.style.background = '#d71920';
+      title.textContent = data.title || 'AFROEURO Live TV';
+
+      const videoURL =
+        'https://www.youtube-nocookie.com/embed/' +
+        data.videoId;
+
+      if (iframe.getAttribute('src') !== videoURL) {
+        iframe.src = videoURL;
+      }
+
+      player.style.display = 'block';
+      offline.style.display = 'none';
+    } else {
+      status.textContent = 'OFFLINE';
+      status.style.background = '#526575';
+      title.textContent = 'No active live broadcast';
+      player.style.display = 'none';
+      iframe.removeAttribute('src');
+      offlineText.textContent = 'We are currently offline.';
+      offline.style.display = 'block';
+    }
+  } catch (error) {
+    status.textContent = 'STATUS UNAVAILABLE';
+    status.style.background = '#526575';
+    title.textContent = 'Unable to check live status';
+
+    if (player.style.display === 'none') {
+      offlineText.textContent = 'Live TV is temporarily unavailable.';
+      offline.style.display = 'block';
+    }
+  }
+}
+
+checkLiveStatus();
+setInterval(checkLiveStatus, 900000);
+</script>
+
 
 <div class="info">
 <h2>Welcome to AFROEURO Live TV</h2>
