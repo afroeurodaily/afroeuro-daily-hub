@@ -1,0 +1,692 @@
+(function () {
+  'use strict';
+
+  const hero = document.querySelector('.hero');
+  const art = document.querySelector('.hero-art');
+
+  if (!hero || !art) return;
+
+  const style = document.createElement('style');
+
+  style.textContent = `
+    .hero .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .hero h1 br {
+      display: none;
+    }
+
+    .hero h1 em::before {
+      content: ' ';
+    }
+
+    .afro-news-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(90deg,#bd071b,#e31b36);
+      color: white;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 25px;
+      overflow: hidden;
+    }
+
+    .afro-news-label {
+      font-size: 12px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .afro-news-link {
+      flex: 1;
+      min-width: 0;
+      font-size: 14px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .hero .hero-art {
+      padding: 22px;
+      min-height: 340px;
+      border: 1px solid #477c91;
+      background: linear-gradient(145deg,#164e70,#071b2b);
+      transition: background 1s ease;
+      gap: 20px;
+    }
+
+    .afro-weather-title {
+      font-size: 24px;
+      font-weight: 900;
+      color: white;
+    }
+
+    .afro-weather-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr 1fr;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .afro-weather-place {
+      font-size: 15px;
+      font-weight: 700;
+      color: white;
+      overflow-wrap: anywhere;
+    }
+
+    .afro-temperature {
+      font-size: 54px;
+      font-weight: 900;
+      color: white;
+      margin: 8px 0;
+    }
+
+    .afro-weather-condition {
+      font-size: 17px;
+      color: white;
+    }
+
+    .afro-weather-details {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #d7edf7;
+      margin-top: 12px;
+    }
+
+    .afro-earth {
+      width: 190px;
+      height: 190px;
+      max-width: 100%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      margin: auto;
+      background-color: #0756b5;
+      background-image: url('https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg');
+      background-size: auto 100%;
+      background-repeat: repeat-x;
+      box-shadow:
+        inset -22px -12px 35px #00132e,
+        inset 10px 5px 20px #ffffff44,
+        0 0 30px #39aaff55;
+      animation: afroEarthRotate 28s linear infinite;
+    }
+
+    @keyframes afroEarthRotate {
+      from { background-position: 0 center; }
+      to { background-position: -380px center; }
+    }
+
+    .afro-weather-search {
+      display: grid;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .afro-weather-search input,
+    .afro-weather-search select,
+    .afro-weather-search button {
+      width: 100%;
+      min-width: 0;
+      padding: 11px;
+      border: 1px solid #ffffff44;
+      border-radius: 10px;
+      background: #102c40;
+      color: white;
+      font-size: 14px;
+    }
+
+    .afro-weather-search input::placeholder {
+      color: #b7cbd7;
+    }
+
+    .afro-weather-search button {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .afro-weather-search button:hover {
+      background: #087b60;
+    }
+
+    .afro-weather-search .afro-country {
+      text-align: left;
+      background: #ffffff12;
+    }
+
+    .afro-quick-links {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 10px;
+    }
+
+    .afro-quick-links a {
+      background: #102c40bb;
+      border: 1px solid #ffffff44;
+      border-radius: 12px;
+      padding: 14px 5px;
+      text-align: center;
+      font-weight: 800;
+      color: white;
+      font-size: 14px;
+    }
+
+    .afro-quick-links a:hover {
+      border-color: #16c79a;
+      background: #087b60;
+    }
+
+    .afro-weather-source {
+      font-size: 10px;
+      color: #c0d5dd;
+      text-align: right;
+    }
+
+    #afro-weather-status {
+      font-size: 12px;
+      color: #d7edf7;
+      overflow-wrap: anywhere;
+    }
+
+    @media(max-width:750px) {
+      .afro-weather-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+
+      .afro-weather-search {
+        grid-column: 1 / -1;
+      }
+
+      .afro-earth {
+        width: 135px;
+        height: 135px;
+      }
+
+      @keyframes afroEarthRotate {
+        from { background-position: 0 center; }
+        to { background-position: -270px center; }
+      }
+
+      .afro-temperature {
+        font-size: 42px;
+      }
+
+      .afro-weather-title {
+        font-size: 21px;
+      }
+
+      .afro-news-bar {
+        gap: 8px;
+        padding: 12px;
+      }
+
+      .afro-news-label {
+        font-size: 10px;
+      }
+
+      .afro-news-link {
+        font-size: 12px;
+      }
+
+      .hero .hero-art {
+        padding: 16px;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .afro-earth {
+        animation: none;
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
+
+  const banner = document.createElement('div');
+  banner.className = 'afro-news-bar';
+
+  banner.innerHTML = `
+    <span class="afro-news-label">
+      ⚡ LATEST NEWS
+    </span>
+    <a class="afro-news-link"
+       id="afro-top-headline"
+       href="#headlines">
+      Loading latest headlines...
+    </a>
+    <span aria-hidden="true">❯</span>
+  `;
+
+  hero.querySelector('.hero-grid')
+    .firstElementChild.prepend(banner);
+
+  art.setAttribute('aria-label', 'World weather');
+
+  art.innerHTML = `
+    <div class="afro-weather-title">
+      🌤️ World Weather
+    </div>
+
+    <div class="afro-weather-grid">
+
+      <div>
+        <div class="afro-weather-place"
+             id="afro-weather-place">
+          📍 Munich, Germany
+        </div>
+
+        <div class="afro-temperature"
+             id="afro-temperature">—</div>
+
+        <div class="afro-weather-condition"
+             id="afro-weather-condition">
+          Loading weather...
+        </div>
+
+        <div class="afro-weather-details">
+          💧 Humidity:
+          <strong id="afro-humidity">—</strong>
+          <br>
+          💨 Wind:
+          <strong id="afro-wind">—</strong>
+        </div>
+      </div>
+
+      <div class="afro-earth"
+           role="img"
+           aria-label="Rotating planet Earth">
+      </div>
+
+      <div class="afro-weather-search">
+
+        <form id="afro-weather-form">
+          <input id="afro-city"
+                 type="search"
+                 aria-label="Search weather location"
+                 placeholder="Search city or country..."
+                 required>
+
+          <button type="submit"
+                  style="margin-top:7px">
+            🔍 Check weather
+          </button>
+        </form>
+
+        <select id="afro-weather-results"
+                aria-label="Select matching location"
+                hidden>
+        </select>
+
+        <button class="afro-country"
+                data-city="Munich"
+                data-country="DE">
+          🇩🇪 Germany
+        </button>
+
+        <button class="afro-country"
+                data-city="London"
+                data-country="GB">
+          🇬🇧 United Kingdom
+        </button>
+
+        <button class="afro-country"
+                data-city="Abuja"
+                data-country="NG">
+          🇳🇬 Nigeria
+        </button>
+
+        <button class="afro-country"
+                data-city="Accra"
+                data-country="GH">
+          🇬🇭 Ghana
+        </button>
+
+        <button class="afro-country"
+                data-city="Paris"
+                data-country="FR">
+          🇫🇷 France
+        </button>
+
+        <div id="afro-weather-status"
+             role="status"></div>
+
+      </div>
+    </div>
+
+    <div class="afro-quick-links">
+      <a href="#football">⚽ Football</a>
+      <a href="#currency">💱 Money</a>
+      <a href="#jobs">💼 Jobs</a>
+    </div>
+
+    <div class="afro-weather-source">
+      Weather data:
+      <a href="https://open-meteo.com/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Open-Meteo
+      </a>
+    </div>
+  `;
+
+  const get = id => document.getElementById(id);
+
+  let selectedPlace = {
+    name: 'Munich',
+    country: 'Germany',
+    latitude: 48.137,
+    longitude: 11.575
+  };
+
+  let weatherRequest = 0;
+  let searchRequest = 0;
+  let locations = [];
+
+  function weatherDescription(code) {
+    if (code === 0) return '☀️ Clear sky';
+    if (code === 1) return '🌤️ Mostly clear';
+    if (code === 2) return '⛅ Partly cloudy';
+    if (code === 3) return '☁️ Overcast';
+    if ([45,48].includes(code)) return '🌫️ Fog';
+    if (code >= 51 && code <= 57) return '🌦️ Drizzle';
+    if (code >= 61 && code <= 67) return '🌧️ Rain';
+    if (code >= 71 && code <= 77) return '❄️ Snow';
+    if (code >= 80 && code <= 82) return '🌧️ Rain showers';
+    if ([85,86].includes(code)) return '❄️ Snow showers';
+    if (code >= 95) return '⛈️ Thunderstorm';
+    return 'Weather conditions unavailable';
+  }
+
+  function updateBackground(code, isDay) {
+    if (!isDay) {
+      art.style.background =
+        'radial-gradient(circle at 50% 20%,#284b78,#050e20)';
+    } else if (code <= 1) {
+      art.style.background =
+        'linear-gradient(150deg,#187ab5,#12415c,#f0ad55)';
+    } else if (code <= 3) {
+      art.style.background =
+        'linear-gradient(150deg,#397a9e,#173e58,#8b8274)';
+    } else if (code >= 71 && code <= 77) {
+      art.style.background =
+        'linear-gradient(150deg,#708fa6,#19364d)';
+    } else {
+      art.style.background =
+        'linear-gradient(150deg,#455a70,#0b2037)';
+    }
+  }
+
+  async function loadWeather(place) {
+    selectedPlace = place;
+    const request = ++weatherRequest;
+
+    get('afro-weather-place').textContent =
+      '📍 ' + [place.name,place.country]
+        .filter(Boolean).join(', ');
+
+    get('afro-temperature').textContent = '—';
+    get('afro-humidity').textContent = '—';
+    get('afro-wind').textContent = '—';
+    get('afro-weather-condition').textContent =
+      'Loading weather...';
+
+    get('afro-weather-status').textContent = '';
+
+    try {
+      const endpoint = new URL(
+        'https://api.open-meteo.com/v1/forecast'
+      );
+
+      endpoint.search = new URLSearchParams({
+        latitude: place.latitude,
+        longitude: place.longitude,
+        current: [
+          'temperature_2m',
+          'relative_humidity_2m',
+          'weather_code',
+          'wind_speed_10m',
+          'is_day'
+        ].join(','),
+        timezone: 'auto'
+      });
+
+      const response = await fetch(endpoint);
+
+      if (!response.ok) {
+        throw new Error('Weather unavailable');
+      }
+
+      const data = await response.json();
+
+      if (request !== weatherRequest) return;
+
+      const current = data.current;
+
+      if (!current) throw new Error('No weather data');
+
+      get('afro-temperature').textContent =
+        Math.round(current.temperature_2m) + '°C';
+
+      get('afro-weather-condition').textContent =
+        weatherDescription(current.weather_code);
+
+      get('afro-humidity').textContent =
+        current.relative_humidity_2m + '%';
+
+      get('afro-wind').textContent =
+        Math.round(current.wind_speed_10m) + ' km/h';
+
+      updateBackground(
+        current.weather_code,
+        current.is_day
+      );
+
+      get('afro-weather-status').textContent =
+        'Weather updated';
+
+    } catch (error) {
+      if (request !== weatherRequest) return;
+
+      get('afro-weather-condition').textContent =
+        'Weather unavailable';
+
+      get('afro-weather-status').textContent =
+        'Please try again later.';
+    }
+  }
+
+  async function searchWeather(name, country) {
+    const request = ++searchRequest;
+    const results = get('afro-weather-results');
+
+    results.hidden = true;
+
+    get('afro-weather-status').textContent =
+      'Searching location...';
+
+    try {
+      const countries = {
+        germany: ['Berlin','DE'],
+        nigeria: ['Abuja','NG'],
+        ghana: ['Accra','GH'],
+        france: ['Paris','FR'],
+        'united kingdom': ['London','GB'],
+        uk: ['London','GB'],
+        usa: ['Washington','US'],
+        'united states': ['Washington','US'],
+        italy: ['Rome','IT'],
+        spain: ['Madrid','ES'],
+        kenya: ['Nairobi','KE'],
+        'south africa': ['Pretoria','ZA']
+      };
+
+      const match = countries[name.toLowerCase()];
+
+      if (match) {
+        name = match[0];
+        country = match[1];
+      }
+
+      const endpoint = new URL(
+        'https://geocoding-api.open-meteo.com/v1/search'
+      );
+
+      endpoint.search = new URLSearchParams({
+        name: name,
+        count: 8,
+        language: 'en',
+        format: 'json'
+      });
+
+      if (country) {
+        endpoint.searchParams.set(
+          'countryCode',country
+        );
+      }
+
+      const response = await fetch(endpoint);
+
+      if (!response.ok) {
+        throw new Error('Search unavailable');
+      }
+
+      const data = await response.json();
+
+      if (request !== searchRequest) return;
+
+      locations = data.results || [];
+
+      if (!locations.length) {
+        get('afro-weather-status').textContent =
+          'Location not found. Try a city name.';
+        return;
+      }
+
+      results.replaceChildren();
+
+      locations.forEach((place,index) => {
+        const option = document.createElement('option');
+
+        option.value = String(index);
+
+        option.textContent = [
+          place.name,
+          place.admin1,
+          place.country
+        ].filter(Boolean).join(', ');
+
+        results.appendChild(option);
+      });
+
+      results.hidden = locations.length < 2;
+
+      await loadWeather(locations[0]);
+
+    } catch (error) {
+      if (request !== searchRequest) return;
+
+      get('afro-weather-status').textContent =
+        'Location search unavailable.';
+    }
+  }
+
+  get('afro-weather-form')
+    .addEventListener('submit',event => {
+      event.preventDefault();
+
+      const name = get('afro-city').value.trim();
+
+      if (name) searchWeather(name);
+    });
+
+  get('afro-weather-results')
+    .addEventListener('change',event => {
+      const place = locations[Number(event.target.value)];
+
+      if (place) loadWeather(place);
+    });
+
+  art.querySelectorAll('[data-city]')
+    .forEach(button => {
+      button.addEventListener('click',() => {
+        get('afro-city').value = '';
+
+        searchWeather(
+          button.dataset.city,
+          button.dataset.country
+        );
+      });
+    });
+
+  let headlines = [];
+  let headlineIndex = 0;
+
+  function showHeadline() {
+    const link = get('afro-top-headline');
+
+    if (!headlines.length) return;
+
+    const story =
+      headlines[headlineIndex % headlines.length];
+
+    link.textContent = story.title;
+    link.href = story.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer nofollow';
+
+    headlineIndex++;
+  }
+
+  async function loadHeadlines() {
+    try {
+      const response = await fetch(
+        './data.json?ts=' + Date.now(),
+        {cache:'no-store'}
+      );
+
+      if (!response.ok) throw new Error();
+
+      const data = await response.json();
+
+      headlines = (Array.isArray(data.news)
+        ? data.news : [])
+        .filter(story =>
+          story.title &&
+          /^https:\/\//i.test(story.url || '')
+        )
+        .slice(0,10);
+
+      if (headlines.length) {
+        headlineIndex = 0;
+        showHeadline();
+      } else {
+        const link = get('afro-top-headline');
+
+        link.textContent = 'Explore daily headlines';
+        link.href = '#headlines';
+        link.removeAttribute('target');
+      }
+
+    } catch (error) {
+      if (!headlines.length) {
+        get('afro-top-headline').textContent =
+          'Explore daily headlines';
+      }
+    }
+  }
+
+  loadWeather(selectedPlace);
+  loadHeadlines();
+
+  setInterval(showHeadline,8000);
+  setInterval(loadHeadlines,60000);
+
+  setInterval(() => {
+    loadWeather(selectedPlace);
+  },600000);
+
+})();
