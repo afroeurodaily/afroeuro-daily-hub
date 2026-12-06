@@ -204,7 +204,27 @@ filter: brightness(1.35) saturate(1.65) contrast(1.08);
       text-align: left;
       background: #ffffff12;
     }
+@media (max-width: 750px) {
+  .afro-weather-search {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
 
+  .afro-weather-search > :not(.afro-country) {
+    grid-column: 1 / -1;
+  }
+
+  .afro-weather-search .afro-country {
+    padding: 10px 6px;
+    font-size: 13px;
+    text-align: center;
+    min-height: 44px;
+  }
+
+  .afro-weather-search .afro-country[data-country="FR"] {
+    grid-column: 1 / -1;
+  }
+}
     .afro-quick-links {
       display: grid;
       grid-template-columns: repeat(3,minmax(0,1fr));
