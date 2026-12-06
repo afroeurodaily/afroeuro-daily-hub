@@ -418,23 +418,129 @@
   }
 
   function updateBackground(code, isDay) {
-    if (!isDay) {
-      art.style.background =
-        'radial-gradient(circle at 50% 20%,#284b78,#050e20)';
-    } else if (code <= 1) {
-      art.style.background =
-        'linear-gradient(150deg,#187ab5,#12415c,#f0ad55)';
-    } else if (code <= 3) {
-      art.style.background =
-        'linear-gradient(150deg,#397a9e,#173e58,#8b8274)';
-    } else if (code >= 71 && code <= 77) {
-      art.style.background =
-        'linear-gradient(150deg,#708fa6,#19364d)';
+  code = Number(code);
+  isDay = Number(isDay) === 1;
+
+  const snow = [71,73,75,77,85,86].includes(code);
+  const rain = [51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code);
+  const cloudy = [2,3,45,48].includes(code);
+
+  art.style.background = !isDay
+    ? 'radial-gradient(circle at 50% 20%,#284b78,#050e20)'
+    : snow
+    ? 'linear-gradient(150deg,#708fa6,#19364d)'
+    : rain
+    ? 'linear-gradient(150deg,#455a70,#0b2037)'
+    : cloudy
+    ? 'linear-gradient(150deg,#397a9e,#173e58)'
+    : 'linear-gradient(150deg,#187ab5,#12415c,#f0ad55)';
+
+  art.style.position = 'relative';
+  art.style.overflow = 'hidden';
+
+  art.querySelector('.afro-weather-effects')?.remove();
+
+  const layer = document.createElement('div');
+  layer.className = 'afro-weather-effects';
+  layer.setAttribute('aria-hidden','true');
+
+  Object.assign(layer.style, {
+    position: 'absolute',
+    inset: '0',
+    overflow: 'hidden',
+    pointerEvents: 'none',
+    zIndex: '1'
+  });
+
+  art.appendChild(layer);
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const count = snow ? 45 : rain ? 65 : cloudy ? 5 : !isDay ? 35 : 1;
+
+  for (let i = 0; i < count; i++) {
+    const particle = document.createElement('span');
+
+    Object.assign(particle.style, {
+      position: 'absolute',
+      left: Math.random() * 100 + '%',
+      top: '0',
+      pointerEvents: 'none'
+    });
+
+    layer.appendChild(particle);
+
+    if (snow || rain) {
+      particle.style.width = snow ? '5px' : '2px';
+      particle.style.height = snow ? '5px' : '22px';
+      particle.style.background = snow ? '#ffffff' : '#b9e5ff';
+      particle.style.borderRadius = '50%';
+      particle.style.opacity = '0.65';
+
+      particle.animate([
+        {transform:'translate(0,-30px)'},
+        {transform:'translate(-35px,' + (art.clientHeight + 40) + 'px)'}
+      ], {
+        duration: snow ? 4000 + Math.random()*5000 : 700 + Math.random()*900,
+        delay: -Math.random()*5000,
+        iterations: Infinity
+      });
+
+    } else if (cloudy) {
+      particle.style.top = Math.random()*70 + '%';
+      particle.style.width = '130px';
+      particle.style.height = '45px';
+      particle.style.background = '#ffffff';
+      particle.style.borderRadius = '50%';
+      particle.style.filter = 'blur(18px)';
+      particle.style.opacity = '0.18';
+
+      particle.animate([
+        {transform:'translateX(-200px)'},
+        {transform:'translateX(' + art.clientWidth + 'px)'}
+      ], {
+        duration: 18000 + Math.random()*12000,
+        delay: -Math.random()*20000,
+        iterations: Infinity
+      });
+
+    } else if (!isDay) {
+      particle.style.top = Math.random()*100 + '%';
+      particle.style.width = '3px';
+      particle.style.height = '3px';
+      particle.style.background = 'white';
+      particle.style.borderRadius = '50%';
+
+      particle.animate([
+        {opacity:0.15},
+        {opacity:0.9},
+        {opacity:0.15}
+      ], {
+        duration: 2000 + Math.random()*3000,
+        iterations: Infinity
+      });
+
     } else {
-      art.style.background =
-        'linear-gradient(150deg,#455a70,#0b2037)';
+      particle.style.left = '75%';
+      particle.style.top = '5%';
+      particle.style.width = '90px';
+      particle.style.height = '90px';
+      particle.style.borderRadius = '50%';
+      particle.style.background = '#ffdb70';
+      particle.style.filter = 'blur(25px)';
+      particle.style.opacity = '0.45';
+
+      particle.animate([
+        {opacity:0.25},
+        {opacity:0.55},
+        {opacity:0.25}
+      ], {
+        duration:5000,
+        iterations:Infinity
+      });
     }
   }
+}
 
   async function loadWeather(place) {
     selectedPlace = place;
