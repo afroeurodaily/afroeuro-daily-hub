@@ -155,9 +155,11 @@
       background-size: auto 100%;
       background-repeat: repeat-x;
       box-shadow:
-        inset -22px -12px 35px #00132e,
-        inset 10px 5px 20px #ffffff44,
-        0 0 30px #39aaff55;
+  inset -12px -8px 24px #001b4655,
+  inset 8px 5px 18px #ffffff55,
+  0 0 25px #39aaff88,
+  0 0 45px #16c79a33;
+filter: brightness(1.35) saturate(1.65) contrast(1.08);
       animation: afroEarthRotate 28s linear infinite;
     }
 
