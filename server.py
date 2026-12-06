@@ -187,6 +187,43 @@ class Handler(BaseHTTPRequestHandler):
             return
 
 
+        if path.startswith('/api/music-charts/'):
+            from urllib.request import urlopen
+
+            country = path.rsplit('/', 1)[-1].lower()
+
+            if country not in ('ng', 'us', 'gb', 'de', 'za', 'gh'):
+                self.json({'error': 'Unsupported country'}, 400)
+                return
+
+            cache = getattr(type(self), '_music_cache', {})
+            cached = cache.get(country)
+
+            if cached and time.time() - cached[0] < 3600:
+                self.json(cached[1])
+                return
+
+            try:
+                url = (
+                    'https://rss.marketingtools.apple.com/api/v2/'
+                    + country + '/music/most-played/10/songs.json'
+                )
+
+                with urlopen(url, timeout=10) as response:
+                    result = json.loads(response.read())
+
+                cache[country] = (time.time(), result)
+                type(self)._music_cache = cache
+                self.json(result)
+
+            except Exception:
+                if cached:
+                    self.json(cached[1])
+                else:
+                    self.json({'error': 'Music charts temporarily unavailable'}, 503)
+
+            return
+
 
         static_files = {
             '/saved.html': ('saved.html', 'text/html; charset=utf-8'),
