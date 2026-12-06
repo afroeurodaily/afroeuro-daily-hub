@@ -193,6 +193,79 @@ Music charts are provided through external chart platforms. AFROEURO's integrate
 <p>Your world. Every day.</p>
 <a href="./index.html">Back to Homepage</a>
 </footer>
+<script>
+const musicCountries = {
+  "Nigeria Top 10": "ng",
+  "USA Top 10": "us",
+  "UK Top 10": "gb"
+};
 
+document.querySelectorAll(".card").forEach(card => {
+  const heading = card.querySelector("h2");
+  if (!heading) return;
+
+  const country = musicCountries[heading.textContent.trim()];
+  if (!country) return;
+
+  const chart = document.createElement("div");
+  chart.style.margin = "16px 0";
+  chart.textContent = "Loading music charts...";
+
+  const button = card.querySelector(".btn");
+  card.insertBefore(chart, button || null);
+
+  fetch("/api/music-charts/" + country)
+    .then(response => {
+      if (!response.ok) throw new Error("Unavailable");
+      return response.json();
+    })
+    .then(data => {
+      const songs = data.feed.results;
+      chart.replaceChildren();
+
+      const source = document.createElement("p");
+      source.textContent = "Source: Apple Music";
+      source.style.fontSize = "12px";
+      chart.appendChild(source);
+
+      songs.slice(0, 10).forEach((song, index) => {
+        const row = document.createElement("a");
+        row.href = song.url;
+        row.target = "_blank";
+        row.rel = "noopener noreferrer";
+        row.style.cssText = "display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e5edf0;text-decoration:none;color:#142b3b;";
+
+        const rank = document.createElement("strong");
+        rank.textContent = index + 1;
+        rank.style.minWidth = "24px";
+
+        const image = document.createElement("img");
+        image.src = song.artworkUrl100;
+        image.alt = "";
+        image.loading = "lazy";
+        image.style.cssText = "width:48px;height:48px;border-radius:8px;";
+
+        const details = document.createElement("div");
+        const title = document.createElement("strong");
+        title.textContent = song.name;
+
+        const artist = document.createElement("div");
+        artist.textContent = song.artistName;
+        artist.style.cssText = "font-size:13px;color:#667986;margin-top:4px;";
+
+        details.append(title, artist);
+        row.append(rank, image, details);
+        chart.appendChild(row);
+      });
+
+      if (button) {
+        button.textContent = "Explore More Charts →";
+      }
+    })
+    .catch(() => {
+      chart.textContent = "Charts temporarily unavailable. Please try again later.";
+    });
+});
+</script>
 </body>
 </html>
