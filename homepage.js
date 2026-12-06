@@ -457,15 +457,17 @@ filter: brightness(1.35) saturate(1.65) contrast(1.08);
   const rain = [51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code);
   const cloudy = [2,3,45,48].includes(code);
 
-  art.style.background = !isDay
-    ? 'radial-gradient(circle at 50% 20%,#284b78,#050e20)'
-    : snow
-    ? 'linear-gradient(150deg,#708fa6,#19364d)'
-    : rain
-    ? 'linear-gradient(150deg,#455a70,#0b2037)'
-    : cloudy
-    ? 'linear-gradient(150deg,#397a9e,#173e58)'
-    : 'linear-gradient(150deg,#187ab5,#12415c,#f0ad55)';
+      art.style.background = !isDay
+      ? 'radial-gradient(circle at 75% 12%, #dceaff55, transparent 20%), linear-gradient(160deg, #162e55, #050e20 85%)'
+      : snow
+      ? 'linear-gradient(160deg, #819eb5, #45647e, #19364d)'
+      : rain
+      ? 'linear-gradient(160deg, #536779, #243b53, #081b30)'
+      : [45,48].includes(code)
+      ? 'linear-gradient(160deg, #849ba9, #526e80, #19394f)'
+      : cloudy
+      ? 'radial-gradient(ellipse at 80% 15%, #c4d9e855, transparent 45%), linear-gradient(160deg, #397a9e, #173e58 70%, #b8875555)'
+      : 'radial-gradient(circle at 85% 12%, #ffe6a088, transparent 25%), linear-gradient(160deg, #167bc1, #125480 65%, #d59a5e)';
 
   art.style.position = 'relative';
   art.style.overflow = 'hidden';
