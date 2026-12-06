@@ -67,7 +67,11 @@
     .hero h1 em::before {
       content: ' ';
     }
-
+@media (max-width: 750px) {
+  .hero {
+    padding-top: 12px;
+  }
+}
     .afro-news-bar {
       display: flex;
       align-items: center;
