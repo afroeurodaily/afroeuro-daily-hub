@@ -29,7 +29,37 @@
   max-width: 100%;
   box-sizing: border-box;
 }
+@media (max-width: 750px) {
+  .hero .hero-grid {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr);
+  }
 
+  .hero .hero-art {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .afro-weather-grid,
+  .afro-weather-search,
+  .afro-quick-links {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .afro-weather-grid > *,
+  .afro-weather-search > *,
+  .afro-quick-links > * {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
     .hero h1 br {
       display: none;
     }
