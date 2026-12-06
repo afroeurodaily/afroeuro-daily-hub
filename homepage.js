@@ -602,10 +602,18 @@
       get('afro-wind').textContent =
         Math.round(current.wind_speed_10m) + ' km/h';
 
-      updateBackground(
-        current.weather_code,
-        current.is_day
-      );
+      try {
+        updateBackground(
+          current.weather_code,
+          current.is_day
+        );
+      } catch (animationError) {
+        console.warn(
+          'Weather animation error:',
+          animationError
+        );
+      }
+
 
       get('afro-weather-status').textContent =
         'Weather updated';
