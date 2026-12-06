@@ -10,9 +10,25 @@
 
   style.textContent = `
     .hero .hero-grid {
-      grid-template-columns: 1fr;
-      gap: 25px;
-    }
+  grid-template-columns: minmax(0, 1fr);
+  gap: 25px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero .hero-grid > * {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.hero .hero-art {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
 
     .hero h1 br {
       display: none;
@@ -193,7 +209,7 @@
 
     @media(max-width:750px) {
       .afro-weather-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         gap: 15px;
       }
 
