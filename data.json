@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:05:54.871237+00:00",
+  "updated_at": "2026-12-06T14:10:53.510138+00:00",
   "football": [
     {
       "home": "Chelsea",
@@ -810,7 +810,7 @@
       "away": "Blackpool",
       "home_logo": "",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
-      "status": "90'",
+      "status": "90'+5'",
       "state": "in",
       "score": "0–3",
       "date": "2026-12-06T12:15Z",
@@ -822,9 +822,9 @@
       "away": "Elche",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-      "status": "47'",
+      "status": "53'",
       "state": "in",
-      "score": "1–0",
+      "score": "2–0",
       "date": "2026-12-06T13:00Z",
       "league": "esp.1",
       "league_name": "La Liga"
@@ -834,7 +834,7 @@
       "away": "FC Utrecht",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-      "status": "34'",
+      "status": "39'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-06T13:30Z",
@@ -846,9 +846,9 @@
       "away": "FC Twente",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-      "status": "34'",
+      "status": "39'",
       "state": "in",
-      "score": "0–0",
+      "score": "1–0",
       "date": "2026-12-06T13:30Z",
       "league": "ned.1",
       "league_name": "Eredivisie"
@@ -858,7 +858,7 @@
       "away": "Fulham",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "status": "5'",
+      "status": "10'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-06T14:00Z",
@@ -870,7 +870,7 @@
       "away": "Sunderland",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "status": "6'",
+      "status": "10'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-06T14:00Z",
@@ -882,7 +882,7 @@
       "away": "Atalanta",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "status": "4'",
+      "status": "9'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-06T14:00Z",
@@ -894,7 +894,7 @@
       "away": "Lyon",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "status": "6'",
+      "status": "11'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-06T14:00Z",
@@ -1504,6 +1504,14 @@
   ],
   "news": [
     {
+      "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5",
+      "source": "Sky Sports",
+      "date": "Sun, 06 Dec 2026 13:59",
+      "published_at": "2026-12-06T13:59:22+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Manchester City financial breach report released⚽ - Facebook",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTEtDNEVtaGZ2OE8yTURJUGRFVm14UVZLcmg4Z3JRSUlaVjQwNHNaZHp0M2lPVXJHMDBnZkZuM1ZTd0M1M3ZGMTVpc2lqVnpMRFZlVmN3OF9BZDlBNElsemg5M1NISW14cVZ4Z3l5bnRjZDlVTGFTOGdVaUY3bGRpVXVOaEdPdWhTMzVpdHF5WWdTN2FTVnE3V0FTZm5GNHBKVDBZN1pqaUxjX1p3QW0yVHlDRlc?oc=5",
       "source": "Facebook",
@@ -1533,14 +1541,6 @@
       "source": "The Star",
       "date": "Sun, 06 Dec 2026 13:53",
       "published_at": "2026-12-06T13:53:00+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Chelsea make final transfer decision on Estevao ahead of January window - Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2xkZldReFU3azR5SHBQNzJVcWItYjVOaUtBMzdrcUVkY3gzbld4MXlBYUp1NHVBUFdFcHZjeXVpRDJ0ZHdDUmpMZEJVLXlORHlBV2hQMkVTVXMtMTVVOUYzQXFPZzB1MFhnNUxER1puczdJQmFkMlhkdk1xNE9kNkRsUnFfbWNqd1AxcEJaWU5xcEZlVDduR3VEZ1Y1bHJpM0RJZ3JKZVZMUdIBrwFBVV95cUxPRDFuVG1HdUJFbGwwSy0xaXlyTzcySW14WFVOalRCNVlMdDlTcmZzTmhXdmR1bEJCWUtMTkFuSTllbHFiM0RqXzE5anFSQ0VqUFpXTG44NHBITjNtZVFFOUFDVTUybnVDWjZKU1o0c29XVVByUEx4N0Q4cHdhdzM5eWp2b1ZpM2xIbmhTVEwwSE00T0I5YmdzcTBwSHJSRGtiZVZnbTJmUlpCUkZuNFdJ?oc=5",
-      "source": "Metro.co.uk",
-      "date": "Sun, 06 Dec 2026 13:49",
-      "published_at": "2026-12-06T13:49:00+00:00",
       "category": "Football"
     },
     {
@@ -1686,6 +1686,14 @@
       "date": "Sun, 06 Dec 2026 11:38",
       "published_at": "2026-12-06T11:38:27+00:00",
       "category": "Germany"
+    },
+    {
+      "title": "New England vs Columbus Crew: Major League Soccer stats & head-to-head - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tbEtwTmY3VG5wNVlyWFpOOGdfWDQwUE9rYWplNGlJRDU2LUFFSzhkVU5PSDhzVHQxRFphUm9fallrYUI0TnhoLUNvb2FNbzBIS0tBY2xZSDAxQlJ6b0FLc3V0VzVmZw?oc=5",
+      "source": "BBC",
+      "date": "Sun, 06 Dec 2026 11:36",
+      "published_at": "2026-12-06T11:36:57+00:00",
+      "category": "Football"
     },
     {
       "title": "Burnley vs Preston North End LIVE! Championship match updates, score, stream and free highlights - Sky Sports",
@@ -1888,8 +1896,8 @@
       "category": "World"
     },
     {
-      "title": "Uganda Silverbacks reach FIBA 3x3 Africa Cup quarterfinals, face Madagascar - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rNHhQSlo4NUhLM0FDZjdzSzhrMTZoWXVfZ3h0aG56ZG82OVB3NlVMZy1YWklOVlZMUWM5RnhfeUpvRnkwOHA1VHJEY3ZERmpFTWc?oc=5",
+      "title": "Da Cruz unhappy with Kaizer Chiefs defending despite 2-1 win over Milford - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EeXlnWFVucEdtUW5VM3lUYzQ4NDB2RU5fSk5nRTV0ajlGMzV0RGYzZkxHZFdrLUE5NjI0NGJqMEttZTNJWVpVd2FDdXM4WUFqb2c?oc=5",
       "source": "懂球帝",
       "date": "Sun, 06 Dec 2026 09:12",
       "published_at": "2026-12-06T09:12:00+00:00",
@@ -2032,28 +2040,12 @@
       "category": "World"
     },
     {
-      "title": "Masilela: Mokoena's CAF Awards double proves he is Africa's best player - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PTFlaMm5YUFRfTGltSWd1NGlmME1IZ3JNNVJmMGtxRjNjdEQ5aEgzNFZNejV1TEdHeTcwQ1MxU3RhR1VvZHBfWDR1eFR6ZFE?oc=5",
-      "source": "懂球帝",
-      "date": "Sun, 06 Dec 2026 07:19",
-      "published_at": "2026-12-06T07:19:00+00:00",
-      "category": "Football"
-    },
-    {
       "title": "The Surprising Link Between Summer Heat and America’s Waistline - StudyFinds",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlVZdDUteEVIZW5RTnBENzNmN0Vtd0Y3VmhjZXFCa1VrWnBIRTBTS205aVRqTzBkRHFySmp6Rk1Rd0xYa0h0NnAxTWpJU1U1YXpDNEgxZk9rSV90dkNXYk52ZzU5aFhyal9uQkxzRlU1LS1rdTZ4WXBtNWFXXzEzYWpST2tzeGd4WTViYXpZMA?oc=5",
       "source": "StudyFinds",
       "date": "Sun, 06 Dec 2026 07:17",
       "published_at": "2026-12-06T07:17:27+00:00",
       "category": "America"
-    },
-    {
-      "title": "Cardoso Hails Mothobi Mvala as Sundowns Beat Polokwane City 3-0 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZm0ybHdXVWpVNm5BQUZ3SHVsRWRMZ3R0VHlWd1B1WXNReVgxbmlaV2pvekRFamc0YnpBdUc2NGJ0VElCMVVuMVFFOExPR0QxMVE?oc=5",
-      "source": "懂球帝",
-      "date": "Sun, 06 Dec 2026 07:12",
-      "published_at": "2026-12-06T07:12:00+00:00",
-      "category": "Football"
     },
     {
       "title": "The World of Motorcycling- News detail - fim-moto.com",
@@ -2096,6 +2088,14 @@
       "category": "World"
     },
     {
+      "title": "Ime Okon Sparks Hannover 96 Comeback in 3-3 Draw at Hertha Berlin - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tdlNEdk9leFFQNnJoVTNRTnNEQ2ZuVkhkeDZpcHJ0bjhndkdnbEJpMjlTek5qSC1mQVp6MlBIS3dNNlllRzZ2dTh1MlNuV1FQWXc?oc=5",
+      "source": "懂球帝",
+      "date": "Sun, 06 Dec 2026 06:27",
+      "published_at": "2026-12-06T06:27:00+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Middle East live: Israel says it killed Hamas military chief in Gaza strike - AOL.co.uk",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wZFJ1WS1lLTF5cnNVNTRHZ0Q3am01YkU4RE5xMG0tMjNMN1B0U2NOeF9USk1HYzVvZW95WGdtMFpLcWV5U3RzSktMZjlJbUd5S1NDXzlfcEVSOE0ySFpDRFk0aUtrc1p0UTFEX1NCdmRIWEotNnJObFpXc2xPMlE?oc=5",
       "source": "AOL.co.uk",
@@ -2118,14 +2118,6 @@
       "date": "Sun, 06 Dec 2026 05:51",
       "published_at": "2026-12-06T05:51:00+00:00",
       "category": "Entertainment"
-    },
-    {
-      "title": "Milburn hopes Premier League charities can help Neets score with jobs and skills goals - The Observer",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnNMa2lpU2oxeFpDZWhNRkpETlY2NXpmWU9FdlJoVmh2cEdsRmJLZ213NnpJSHQ3M1M0RElGeDZCMTRNX0xpV1Zya2pOMHRoWHk5UXREbzJiVS1tMEV5azEwVnhVTlBhWHNURkF0TjVnMm41cFhvaS1qeVM1Y0duaWFsTXhJcFcxRXdFb0EzLWowR3pUNkluVkpaVUFtdXVOUGhweUlkMWlRWXhYOUlqYVdidFNIeGpqSjNqZ09DNWRzZ2hZc3AxSkkxcw?oc=5",
-      "source": "The Observer",
-      "date": "Sun, 06 Dec 2026 05:25",
-      "published_at": "2026-12-06T05:25:59+00:00",
-      "category": "Football"
     },
     {
       "title": "Death toll rises to 62 in Nigeria’s Plateau attacks - Anadolu Ajansı",
@@ -2462,6 +2454,14 @@
       "date": "Sat, 05 Dec 2026 19:31",
       "published_at": "2026-12-05T19:31:47+00:00",
       "category": "America"
+    },
+    {
+      "title": "Prince William's look at Catherine 'shows his true feelings,' expert says - Daily Express US",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHFCb1hyU0lMTU5ZZ3FUSE5pSWZISDVVNHBTMFZIWFhjajRLN3hNUTg5MzUzU0FXUHd1R2V6UHhqX1R0WE12OHhxZVJOMVVDMUsxNngtZUNaM1NuWElQU2tDYXFtOXJmS2NadzZEbWNNSWRac19qUERiNkZqeVpLRWVScVR0bzRVcHcycjdFb3Ywc0tYai1JUVNPbm4tU0VaNTdHZWktQ2Z6UdIBqgFBVV95cUxOcHFCb1hyU0lMTU5ZZ3FUSE5pSWZISDVVNHBTMFZIWFhjajRLN3hNUTg5MzUzU0FXUHd1R2V6UHhqX1R0WE12OHhxZVJOMVVDMUsxNngtZUNaM1NuWElQU2tDYXFtOXJmS2NadzZEbWNNSWRac19qUERiNkZqeVpLRWVScVR0bzRVcHcycjdFb3Ywc0tYai1JUVNPbm4tU0VaNTdHZWktQ2Z6UQ?oc=5",
+      "source": "Daily Express US",
+      "date": "Sat, 05 Dec 2026 18:49",
+      "published_at": "2026-12-05T18:49:51+00:00",
+      "category": "Entertainment"
     }
   ],
   "jobs": [
