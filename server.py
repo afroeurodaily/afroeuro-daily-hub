@@ -209,8 +209,18 @@ class Handler(BaseHTTPRequestHandler):
                     + country + '/music/most-played/10/songs.json'
                 )
 
-                with urlopen(url, timeout=10) as response:
-                    result = json.loads(response.read())
+                for attempt in range(3):
+                    try:
+                        with urlopen(url, timeout=5) as response:
+                            result = json.loads(response.read())
+                        if not result.get('feed', {}).get('results'):
+                            raise ValueError('Empty music chart')
+                        break
+                    except Exception:
+                        if attempt == 2:
+                            raise
+                        time.sleep(1)
+
 
                 cache[country] = (time.time(), result)
                 type(self)._music_cache = cache
