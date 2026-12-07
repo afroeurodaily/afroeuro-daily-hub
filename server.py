@@ -110,7 +110,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.json(data)
 
             except Exception as e:
-                print("Billboard error:", type(e).__name__, getattr(e, "code", ""), flush=True)
+                print("Billboard error:", str(e), flush=True)
                 return self.json({'error': 'Chart temporarily unavailable'}, 503)
                 
 
