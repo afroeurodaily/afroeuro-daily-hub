@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:10:49.310050+00:00",
+  "updated_at": "2026-12-07T19:33:55.686315+00:00",
   "football": [
     {
       "home": "Heerenveen",
@@ -462,8 +462,8 @@
       "away": "Sassuolo",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-      "status": "78'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "2–1",
       "date": "2026-12-07T17:30Z",
       "league": "ita.1",
@@ -474,9 +474,9 @@
       "away": "Notts County",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2588.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "3'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-12-07T19:30Z",
       "league": "eng.fa",
       "league_name": "FA Cup"
@@ -904,6 +904,54 @@
   ],
   "news": [
     {
+      "title": "One of America's biggest billboard buyers has plans to spend $700 million on ads next year - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc3FOTGpPb2JnNk1ha2tFR1gtWkVrZmFrT3cyV2haWVdGX091SktPQXV0QktXd3pjWXNGajBMVHlrbVdTNXdVNVhMMVF2QklQNjJJVDljbERHTGVmM3JieV9BVjNRN1pONWpPVHl0NXllUnVGYWctTXZlc1Y4aGhKMUNKLUJPejl4d3pqaVRyZWlEa2ZDMFZZdW0yNmRka0ZTbUNGcGJxWWF1QjBMSkZENTlzNEpjMHRHUnlJQjBzNEF2T0FqRUFjNUFtZDAyNGI0QXEw?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "date": "Mon, 07 Dec 2026 19:27",
+      "published_at": "2026-12-07T19:27:57+00:00",
+      "category": "America"
+    },
+    {
+      "title": "FA Cup third-round draw in full - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONEZSbGc3MHFDby02QzJrTFozVDFEaV8tUkdsMU1PcUM2eENwamh3YzdQemMyekRyU3ZuT1hFTzIwNVhuc0lVa25lc05vWmZDRTNfWEZ4MDZhcThIbDBfRXJ1THJfU2t3dmJFSERRemg2UWExUFVYY29XcUp5dnB6WmRza1djLXR2dVoxbTV2Vm9ETzh2WnVlNUFxeWozRG5xckhTRENTeFo2QWUySzNxSGZBZml4STMtT1dHcUVzRE4zVTB1R2V0Vlp2ZlczWkhuaFpPR0syUHZCUWFNNW9jOGNkSy1mOHdDVW1tZEwzUm5SMW9aWEU0RXkyQzhPSGIyMHJfaS1kczA5UQ?oc=5",
+      "source": "Sky Sports",
+      "date": "Mon, 07 Dec 2026 19:20",
+      "published_at": "2026-12-07T19:20:46+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "Chinese Professor Stirs up a Storm With South China Sea Proposal - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzc0eXlDNU9WSEFucjdLT3NNYjhiTE5vUHQ3a08ydWZtcXcwdHpnNE1FR3NXcHpMVTFoQjhnVFVra1pTRVhqR0d1QzdBTzNaRFZ2R3JVaVo0NFhKbWJTVHdFZ2l3aUlKVVdVNWU5X3g4ZmJRZlQtT3Bia2RMUnYwRUlEUVdnaElqY09sQk56RWE5MUJpeEw0WmpSVEV6QQ?oc=5",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "date": "Mon, 07 Dec 2026 19:18",
+      "published_at": "2026-12-07T19:18:45+00:00",
+      "category": "Politics"
+    },
+    {
+      "title": "Andy Burnham faces backlash over Brexit claims made to GB News readers - The National Scot",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkdEMVFqR3p0bWxBVFN4UGFJd2dUSXRNUnRDTFp4YWFzSzFIVmgzVHo2TXZZRVk4dkF0MUlvRGh2aXRHTVAxUkMtTWctZHdwTjhjcXkzcHZaMkRCUkxuNnc5QnJHZ1d6bk8yR3dBZGMtSm5qT0NCQW04X2w1MkcyMUM1QThqLTNFaFpab1pRS1M?oc=5",
+      "source": "The National Scot",
+      "date": "Mon, 07 Dec 2026 19:13",
+      "published_at": "2026-12-07T19:13:46+00:00",
+      "category": "Europe"
+    },
+    {
+      "title": "Nigeria jet fuel export earnings more than double in Q3, stats office says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEExdUN2a1lmR3EwWHhkdkxIUDFxWTF4LU1LRFBZeGxMNjVjNUFMbmZGN3B4c2RqQWc1N3g4Vjdrc0NBSDRfMlhwVnVFc0JrUGkydEcwVWRablE4MW1IQ29vMzJ3Y1NXNVptdDFZZHhNb3hFNW03Z1UyRklJVm83YnZCUGptSVByc2VYUS1WdDNHcnhKNXJUVEFBaVBRbWVTLS00NHJSUnJ6a0xmd3NhZGJsbDBOZmt5UlpB?oc=5",
+      "source": "Reuters",
+      "date": "Mon, 07 Dec 2026 19:10",
+      "published_at": "2026-12-07T19:10:50+00:00",
+      "category": "Nigeria"
+    },
+    {
+      "title": "Invesco Names Mike Reed Head of Americas Digital Assets Client Strategy - Chief Investment Officer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzJ3TG16aDZfQ0ZZanNEN0lpblV2TG8wNGg5OVlhUWFsMVAxQlRnZFdrV3lJakNFNU9JOGhlb0M1czhBQkpsTFFSX2JkeFVCaDdadGwwdXB6Y2dkY3BKTERQaHNYMnVWVFZhOUFic2NTckZad2VwMGNSOTZoVkV4cFVsZml1azlseElad1dRUlhTVmxfZC00RGRHT3NQM2pyb3c?oc=5",
+      "source": "Chief Investment Officer",
+      "date": "Mon, 07 Dec 2026 19:02",
+      "published_at": "2026-12-07T19:02:29+00:00",
+      "category": "America"
+    },
+    {
       "title": "Bayern vs. Slavia Prague: Keep the top 8 within sight with a win - FC Bayern",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWm5sdEZseTd6UGI4bmdxWlg3bjRPUDRCQV9WSUMwb3NXcE5tWmpCMXhPajRENDE1RnoxVWJoM2dFY2l1Z3RzUW1FRXl3aTZJRnV3eWsyc1RCcEZHQURTWE10Y0JWLUMyUXJxZjEybFZxeEJUYnBtY0h3Tk5RQjNwUl9JMFJMRHNPZW01RjQyLWphMWdPOEI4Wkln?oc=5",
       "source": "FC Bayern",
@@ -968,6 +1016,14 @@
       "category": "Asia"
     },
     {
+      "title": "Africanews Today: Bolloré faces corruption allegations, Barrow secures third term in The Gambia - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUzZEd3RFenF1b2NGeHBJeDhQd3oxcUhsc3FFQk4xN2dnb200aHNpVTJROEtGRFlmSDNGdnVPcEgyZzlYdEI5VVZXRjJnaC1GSXpNVlBldmpuUmF1TjI1eGlxcXVGQ1l2ZmgyOWR5VDdXNWlhTFhJbl95U1BrdHd4RFhwVG80amR3cURjQXl3X2JiNzl3MEFfRE92cE04VkNMTU16SlJqMHFEbmR3cUl4eFZReEEzbUp1MGprUlRNa1NLbG9tZ1F1YzlpdjkyZ9IBzgFBVV95cUxQUzZEd3RFenF1b2NGeHBJeDhQd3oxcUhsc3FFQk4xN2dnb200aHNpVTJROEtGRFlmSDNGdnVPcEgyZzlYdEI5VVZXRjJnaC1GSXpNVlBldmpuUmF1TjI1eGlxcXVGQ1l2ZmgyOWR5VDdXNWlhTFhJbl95U1BrdHd4RFhwVG80amR3cURjQXl3X2JiNzl3MEFfRE92cE04VkNMTU16SlJqMHFEbmR3cUl4eFZReEEzbUp1MGprUlRNa1NLbG9tZ1F1YzlpdjkyZw?oc=5",
+      "source": "Africanews",
+      "date": "Mon, 07 Dec 2026 18:34",
+      "published_at": "2026-12-07T18:34:46+00:00",
+      "category": "Africa"
+    },
+    {
       "title": "Accenture fires Americas CEO over undisclosed employee relationship - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHFIRWhhS3NDTmhpWU9mZGRnNEx1MWZ6eDdpM19iWXVBSXpIdFg2eE1SRm9LZE91YkpzeW0tM3BXN042TjJkeWd1YnRXVEtGcl9JcUtrU2RqX0RJb3QzSHFFaTN5QS0yLWtoT1hXeWNsYUd5ajU1LUpSTnE4a2hNWmpuUGViTThzWldrb1NSYzJYMUx0ZGhGUEZHQkNZNllfSEluY3lwNlFmbDRKUFNCRNIBtgFBVV95cUxOdllKSC1IWG9PV0pMYWVsT3M3ZVQ2RWFIN0g5T2pvcDh3NDRNaEhQUjVfZFBJaEJKeVh6YkxhaS0wU2swa2I3NzJKcDBTdGZHa21mV1pNOEhDQlZyTUQxXy1WNEFOcmQ3ckM2VUtyaUp4X1UtY3BXQXlvQkpJdVcwaHJnXzdrejZFRUd6dUVpaVNqbmkxVEtRcUY2SUw1RWhwNGdvMFVaY0J5NGFuS1FURW04OGtJQQ?oc=5",
       "source": "Al Jazeera",
@@ -976,12 +1032,12 @@
       "category": "America"
     },
     {
-      "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM3c1WVV0V0Y2SDhVdlhsWTJPSVpTall4Y3dVUkRZazRfeW1KQ1lEZXNSRkU4dzJxMGNjZzZOUlk4RW55NFRSMTFhaTVLdDJEbWhzTTlmdkd1dS1ObFJFbWdUTFUxdFV6TDBUQVdqd1JuaEVPMGU3MW80SnJNMVBqLU40Y2J1dkE2alFNZ3hQREZnREtGdDRsQ0ZDRXU2Z2dzRmRTZVB2NUxFMm1ma1IwT2lRTXdZbWJvNHotY3RPdFRYNWNvYU1ORnF4emRjR1FDdllaaGc4Y003WmRlZFgtZjJIZlVWYXZ2TUEweS0yRmZYQdIB9wFBVV95cUxPMVVIMzRHWlV5eFJFUkU2TUtyWTliWDEzb0tPcVRoSWVQMkd1X0o0a1dtLTFXTktDVlprS2FuaFVsd3BvRG5UZDFXQ0RXWVUzMkRwamxBZ2Q3UzR5aE5qUmdNa2pIVU5OR1M5UW42MVdFUmtrc2Z5RzBJSlR6VkN0d1F2S1NBU2xnaFF1RFdnQUN5QnBrQ2t5MWlxLUxjVWYwVlVPVUpaRGlZY1FLOE55UlY1VENMMGRNcW9rYS1RMTVQcng1amd3NUhyVDBFSE9RRU83TVYxaUM4cGdKb1hsN1RtaG5uVGN3RGJOZlFwbC1XeDhidlE0?oc=5",
-      "source": "The Economic Times",
-      "date": "Mon, 07 Dec 2026 18:31",
-      "published_at": "2026-12-07T18:31:57+00:00",
-      "category": "Business"
+      "title": "ETS survives key vote but still faces centre-right rebellion - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQlp4LTlIdmxNSmlkQzJDclJ3RFVHdlJpTlY0YXNSNXpHTGhZVTZiZW5Ud0N1bHprbUJfQkpBaVA5cVk0VGZ5ZnlhYTN4OXIyZ0cxMVJaVWFUeGNqNnlCOHdCV2J1NElIQ1p4QmFxcmpOVndOU3dqT2NTcE4yWXk4QTVzcjQyY3MwR3U0UDdMSUo2WDNOdF8zUGFIOE9oT0IwM2syeXFkU0otWkNzMzhZa2RQdHRhUmM?oc=5",
+      "source": "Euronews.com",
+      "date": "Mon, 07 Dec 2026 18:30",
+      "published_at": "2026-12-07T18:30:23+00:00",
+      "category": "Europe"
     },
     {
       "title": "Nina Gold On Working Across The UK & Nigeria To Cast ‘Clarissa’ & The “Terrifying” Experience Of Finding The Next James Bond - Yahoo News UK",
@@ -998,14 +1054,6 @@
       "date": "Mon, 07 Dec 2026 18:18",
       "published_at": "2026-12-07T18:18:04+00:00",
       "category": "Business"
-    },
-    {
-      "title": "FA Cup third-round draw LIVE! Fixtures, dates and ball numbers as Premier League and Championship teams enter competition - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZVpZR3dIUnNIajhSeEpKZVBwNU9jNFlkOHBrcDhhck1zTVlvY0VVbzhwOTlxdW02Zk40Y19RS1pCcHZjRkpreFh2TnF0RWt0d1F1TlV2ZEFLMVVnVTVEXzMybFB4U3Q0SVZOeVdfd0M3RmFoYmNoY0p5UmZCUjVkREtfVjZQMkpoNTBkaGhNWmNkSWt2REd3UEtUR3NrX0RCN0JxYWxWODQ5QmlLYzRadWFPMGlQUzhPSUwxR0owUGc0T0ZDZlJ4SnJsam5MRjdXbWktbWQ5dE9XN1NsZXZrLXRPeFpZMzItQzlmUDBDUlpjajk3VHN1VlNpRGNNaWd0dzE4?oc=5",
-      "source": "Sky Sports",
-      "date": "Mon, 07 Dec 2026 18:16",
-      "published_at": "2026-12-07T18:16:51+00:00",
-      "category": "Football"
     },
     {
       "title": "We Meet Again - Aston Villa",
@@ -1040,6 +1088,14 @@
       "category": "Africa"
     },
     {
+      "title": "Gold prices drop sharply in global market - bdglobaltimes.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iaTlQTmlHQy1TbzhjZUpnZkR6Q016M3owRHR2b3lRNy10b052a0cwd2s2dzlpMzJpUlJNcERzMWYyNDYwWTBHLXhVaVBXZFdfTm9QWWlYUU4xSW9wMmd2NmMzY05nS2xrallzRTRqS2dObUNuSDNjeWJ6NA?oc=5",
+      "source": "bdglobaltimes.com",
+      "date": "Mon, 07 Dec 2026 17:43",
+      "published_at": "2026-12-07T17:43:34+00:00",
+      "category": "Politics"
+    },
+    {
       "title": "Americas top stories: weekly summary - ICIS",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajIzcV9KOUtRNzZFS2h2MjhGSnpRSlhEV3Zna28tbmljdVAyRGU0bjl0b0V3aEgyZVpLdlJSWUhxZW9fLTV0Tk5qenJTdXNVeENLaFdHTDZGYmVUekppUDlqYUd4U3c5QzFUVndqN00zMDlGVk9yamRVZmp5OGZDcXdXSi0zLW5SWEdUU3RuNS0taG16UUdsMC1jUWh0SUhp?oc=5",
       "source": "ICIS",
@@ -1048,28 +1104,12 @@
       "category": "America"
     },
     {
-      "title": "Eisenkot courts ultra-Orthodox rabbis as Israel coalition deadline looms - bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzdfTmNoZnB1RnNwMUVNRnlHbmZLQUw0NVNXX2szZkJQYkFTb09hcVVIbVNOR2NLUGdtUXJGcnJQLUpINHJZV0xKVjNLWW13bXRxdjR5TFRUTnZyMC1qTGJXUVVVcW5sMkRLRWdoLTd1SnMtTFNHVW9PUWhLcWhoZk95QlM0RDFtN3E0aTVVYWlSamFucUZhQjBPV1luVmp4?oc=5",
-      "source": "bdglobaltimes.com",
-      "date": "Mon, 07 Dec 2026 17:41",
-      "published_at": "2026-12-07T17:41:34+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "Asia: Export strength looks set to endure despite trade risks - DBS - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1FyVm5uTFhxRHBfRjlyY3BFcS1lcHdTWUJPZVlJWXNLQVhybEEyNjdQN0VhTWl3WXloNFVSQURBUjZ6QUg3YXBPR2pUNEhCYWI3ZzZNZGVOY2RMUkx6czJ0bFdrRkVaTTJ0cjVLbld4bVRmUkhXOWljX3o2b21VTTg1OHJhakxQVlRNMldMaGpTOEo3bktka19DRXJLM3JrdTR0T1hKSUFfUVE?oc=5",
       "source": "FXStreet",
       "date": "Mon, 07 Dec 2026 17:36",
       "published_at": "2026-12-07T17:36:00+00:00",
       "category": "Asia"
-    },
-    {
-      "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans - Africanews English",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbi13QWxrWEFUUU1CQ2JzNmFMNnFMcjFFSHp1RjFuQ1p2VHhSbzBiMlB4Ql9yVzhEaXNQM0ZsTnVDMi1tcVRncXJuZ3J5UkkyeXcwSExXX1V5eVNQTWNJOWQ0Q2k2dFZGTm4tZHJSekhDV1hiVjFwdlVIeWxRUXMxUmZWaTBZTzdBTGZHVjVnVk5hUHFSUU5vX2xqaUhWYkRRbVJoMg?oc=5",
-      "source": "Africanews English",
-      "date": "Mon, 07 Dec 2026 17:32",
-      "published_at": "2026-12-07T17:32:20+00:00",
-      "category": "Africa"
     },
     {
       "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes - The Guardian",
@@ -1168,14 +1208,6 @@
       "category": "Sports"
     },
     {
-      "title": "Video. Latest news bulletin | December 7th, 2026 – Evening - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUp0WDd2dXUtbE9qdFB0eGhVMXlYb2dWNjM2cGF6M0VtOWR3cEVFWkF5cWtvQnF3anZTcHQ1Z01ncEluSFRjblJFVVhfZklWa01QcUlBV0pxOHRGX2cwaUpJeExtTUpXV1FEbVN4bmVJSUNtbmE2RzA5WDVRWm9tLXhQd1ZqVDJsRDdYbmFCUUZJZw?oc=5",
-      "source": "Euronews.com",
-      "date": "Mon, 07 Dec 2026 17:00",
-      "published_at": "2026-12-07T17:00:26+00:00",
-      "category": "Europe"
-    },
-    {
       "title": "Zelensky: Trump is not my friend - The Telegraph",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWl3ZHdQMGRMOEg4SVRlaWNjSDhoRE9MMHU3UDl1VHZabDBlTi1BMU5pUVVaYkVhaUliaHFubHpwTzRmWG1CRS1LTk1qbFZlZlBmM25scUZBYjI5NThrY0tCME0yLVBxdlhUdnZUcFkzbWxWcDVuUWRPZnNCaFZKZGFibTdtN2piaVE?oc=5",
       "source": "The Telegraph",
@@ -1259,8 +1291,8 @@
       "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit - ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0tzX3Z2LVdiR3R5TzZJdEstV1BpRjA3SFcxZEtMNUVEb29na1gyLUU5RlQxeFdkYlNNNVhfREVJT2dvRnp3LTk1VC1hRnE1eGtWSm5FS0RNNy1nczRjYmtCX05kRzJTQjI4aVcySDllZTJwOTdCeUxlLUhhTUNScDBTWS1EYjAzaGdRR0NfWlFMNmxQcmZsRlkwS3F4TGxpRUd0U055TWo0TlROWVI00gG0AUFVX3lxTE9ySXZ2YjBtRzF6ZHJiMWVHdHE4WW1KbzFiLUViVGRaNHR4aHdsSE83bThEVHV1c1N6X2FfN2Z5QW03cmNyR3dwbU1ITDd6d01fRlUxZFh6TXFGUm1ncEk1WEk4Y1V4VzEwYWR5Nkc5TmNzMjc5VERMTWJDZjFTQVBsUHNHaHU3dU1uN012RFdjVG80aUJtLUNmclNRUkhaMTlwaWtMREVGbXNNeXhxUFFibnY4NQ?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Mon, 07 Dec 2026 16:18",
-      "published_at": "2026-12-07T16:18:45+00:00",
+      "date": "Mon, 07 Dec 2026 16:24",
+      "published_at": "2026-12-07T16:24:09+00:00",
       "category": "Europe"
     },
     {
@@ -1344,14 +1376,6 @@
       "category": "Nigeria"
     },
     {
-      "title": "Why Are So Few Foreign Leaders Visiting Bangladesh? - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcloyNmFVMG1fMjVQV0VYQWJyVWlzcGEzdGFucFZXVFd0eWhEWkVuY1BSenJ1NlJkcEhvQlU1VVZiR3hFSGtBcjZLbmJTYXB2M3ZHc1FpcmEyWmE4UFlKWXJ0N3NLdTRwQnh3RFJoLUltdUVIU1dHV2oxalhSMjZoRGtuRnY2MzhDc1Jz?oc=5",
-      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "date": "Mon, 07 Dec 2026 15:44",
-      "published_at": "2026-12-07T15:44:12+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "Premier League: 10 talking points from the weekend’s action - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1l2d1JHaGk3OUQtbkJGTHZoNVAtYml5a09xUGdIR1NpZnpZUloyeXhxVnNjcWY4cEhsbi1DWURxeW9LbFdfSmJaNDFNWjFlZkNyT2RJeUI2eTFtZlBoSmZzS3JQYXhzb3lyWDdIUnFYQ3lVbE5aSXl0SlBkazJOTjBuZHMwZEcxdU5Xb3NUZGM2Z25VMGJEMTBrRGVRb0VGZW1aMUZzZGprQQ?oc=5",
       "source": "The Guardian",
@@ -1392,11 +1416,11 @@
       "category": "Football"
     },
     {
-      "title": "Accenture sacks Americas boss for ‘undisclosed relationship’ with employee - Chelmsford Weekly News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnVWRFhYUk9YQjJ6YnhYTko0LUEtSlZ3dWwyWlQ2d3poY1FBTERUUWNzbXk0aU9ia1c0c2tPbmNadk8tTnEySEhkQTBMR1dwTFdmbUh6ZHRRam1LRzRaM2kwNGxIMVNxLXFocDRKNW1fNGVJZmxmc3VPZWtmTndybFVySlVNSlRjTVdkRmtlNnZaZHpCZ1k2b2Vma3JjTW8yRHVqQ0ZJZ1oxSFM0MmxockRzWFJpXzNiVmhXX1RkZ1ZpZw?oc=5",
-      "source": "Chelmsford Weekly News",
-      "date": "Mon, 07 Dec 2026 15:22",
-      "published_at": "2026-12-07T15:22:03+00:00",
+      "title": "Accenture sacks Americas boss for ‘undisclosed relationship’ with employee - London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUDdlNVJ3anJQX1BJSUxDeUlhQThyQkNmT01sQ2ZWRG50dTluSWV6a2hWLTFxNjdLTzNSUEdBY290M1d6c20yS25JWDJwY2p5T0wyT3AxS2FKZ1lRNUk1WktlVlZiRk5SRlhacWF3eGx5RzBwLWNrVlJmajl4TXpId0dLZ3cwVmNlX3ZwWVNrbEhzNU44YTk1T0M3Rkg2dVdYR0d3SEl3aHY2N0R0QTdMMExSZW53dw?oc=5",
+      "source": "London Evening Standard",
+      "date": "Mon, 07 Dec 2026 15:18",
+      "published_at": "2026-12-07T15:18:09+00:00",
       "category": "America"
     },
     {
@@ -1448,6 +1472,14 @@
       "category": "Entertainment"
     },
     {
+      "title": "Security Council Live: Myanmar crisis in the spotlight - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4bl9WeFN5Q2dEaDJvNFY5RlJQWC1ja19BX19JVzNla2JiWHJuNjdTOWdCRVA5dTAySi03NWduUnUwLTEwZVBBN1J4dHRzRHBkYkRSUGZKSQ?oc=5",
+      "source": "UN News",
+      "date": "Mon, 07 Dec 2026 14:46",
+      "published_at": "2026-12-07T14:46:16+00:00",
+      "category": "World"
+    },
+    {
       "title": "Will the Premier League’s clubs ever actually play well this season? - The Athletic - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3kwamdZd3VuU2Uta2JEUEY1QkF0MWd3dXplaW5jVC1WcXJmZjNhQVhxN0dFUm1xemFtelJnV3htbC1SVEFEU2lRNGVpbUZzNmNPRWxKNjVxeS1reHdqbnlwTFBteWRtTUVtZ3NhVFA0RDV6eEN3ckk2c2F5azhpcFhjYU9WckJCSzF2Rk5pdXNsZGl3emUxOUljWHJ1S1NLc0RKdTB4VE5ydjJq?oc=5",
       "source": "The New York Times",
@@ -1462,14 +1494,6 @@
       "date": "Mon, 07 Dec 2026 14:34",
       "published_at": "2026-12-07T14:34:07+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "How to watch and follow United v Leipzig - Manchester United Website",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmxMSGdsbEdMMFk4X01POV9fdU1HbV9hbWFEU09LQkxlWlRHUjRWWnVEU3lhX2g5aENnN3FXLUU1eHJ2YmxPSDFRWUZOQWV0YnU1dTROdlZRdlMzRDdEN3N5b3NMUGJPZEdoT0ZIamIydzh6YlhqZFZHc041d2oxRHF2QzBsQzh5YmYwbG11QQ?oc=5",
-      "source": "Manchester United Website",
-      "date": "Mon, 07 Dec 2026 14:28",
-      "published_at": "2026-12-07T14:28:43+00:00",
-      "category": "Football"
     },
     {
       "title": "BI deepens global ties to shield economy from geopolitical shifts - ANTARA News",
@@ -1592,14 +1616,6 @@
       "category": "Football"
     },
     {
-      "title": "Accenture Terminates Americas CEO Over Personal Relationship - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWhpeGZ1UGIzajBjdmpSUDU1MXQtT09IR2dXQXNsLTZheWFKRnZ3VzJKdWZrd0ZPaFFoRXVsLVpESUVJM0Mya3FfMjZmNGtucXVHaE9mMWRERUl4OXdyQ3hId0c1b0dQUlpFWGdjNWZNV21DbktLbHRncm0wVXNEZ0d6U3MtZDZwaTRsdWFOcWNyOVVpNWxiNmRKZVRvV1JSVmRXUml0Tm1fQ21Ocjd1MA?oc=5",
-      "source": "Bloomberg",
-      "date": "Mon, 07 Dec 2026 13:34",
-      "published_at": "2026-12-07T13:34:40+00:00",
-      "category": "America"
-    },
-    {
       "title": "Liverpool v Porto: TV channels, how to follow and Champions League highlights - Liverpool FC",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkpTSXR0QU5OYzZzdUdUR0h2M1JxcUlxWnFWR0pkRDJWUHRaeWtQcEx3Sk42bnU1VzN1aFFjcGsxaVFVaVN4RHJBWkdNbWU4WWJ4WWZEM1Q1RnBhTmtRcTN3dVhWQjRHUzh5bXJrUDdnX2tPYlYyVi1Jc1hYbzYxc0VkSGw3MkZ6YVdRdEdhVU9tS1Zid3ZfQUxiQkJEdHo5YmNldnJ2RThnN0ZV?oc=5",
       "source": "Liverpool FC",
@@ -1629,6 +1645,14 @@
       "source": "TNT Sports",
       "date": "Mon, 07 Dec 2026 13:23",
       "published_at": "2026-12-07T13:23:00+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "It will be special to face City – Rodri - Manchester City FC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkVUY0Y5UXBWTEwyQlVqWTFkRUp0SnFiYUdWQ2lwTTBBQUx3S015RHpERXdza0RPcWZMeEtVUzB0Nzk4WGlnaGV4RHVKZ0JEQi1kQXVfOFB3b0lZbm4wVzZEWWM2cW9WMGNHd0lidVlrTnI4ajhWcmRHT0RTcHJocUh5QVo?oc=5",
+      "source": "Manchester City FC",
+      "date": "Mon, 07 Dec 2026 13:20",
+      "published_at": "2026-12-07T13:20:00+00:00",
       "category": "Football"
     },
     {
@@ -1664,8 +1688,16 @@
       "category": "Asia"
     },
     {
+      "title": "Ukraine says Russia attacked global security in Europe, Middle East - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGUtQ1Q2VWpkVkE4ekx3LXFIandmXzNHeGpOZjNUakpQRDVwQUJBLW41eHVueVpMWTU5WFFqOFFzaTJkcEZkVkViV1hBUU41dUw5WTREeF9QWWxLY0FUMERGeXNQMGR2cy1FYmh2MlFxdENRQnA5N3puT0MzMmlEU09TeTRPQXNDUE1qRi1zbGJ6VTZiYTFvV1hRZVZid3RteVZ5NVd6bFg2UFMyQ1R5c3lsMzI1bTN4SC0xcU10dHd1eDBm?oc=5",
+      "source": "Euronews.com",
+      "date": "Mon, 07 Dec 2026 13:03",
+      "published_at": "2026-12-07T13:03:27+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "Who could Arsenal target in January to solve their biggest weakness? - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGFUbVFYTmtxOXF0b2MzRWJUVmQwNVJ6WmVDYTV2aXRuaThJQ2NjNjZTWFFxcTJSOGNIVDVNUWRpT09DcUljeV9yNmF2c1h1WEw2UjFBWllFN3BpN2R0Z2tnMTh1QTVSdndZTTFsdXpDYmxMbEhPS2pvUVR1YUlYSHdFZ0FqUnc0RVdldFZjSXd5akFMalZwNzlHc1ZrRmtCSzlDbGh5REJtYkxzVHpvUXBTc0VMU2d0d3dr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3c4SG9jcW5jQzl0ckdnNTdjdS1iMERMRWRiTlJaUkhqUVQ5QTNoLVBhR1ljNEF5MmRwOWxTd3FFbVJiWHVoTU9YNnRVajFVUjgwT1psMGV1ZGt6c0RNQi1UYm1naHhQeGhScUl3R0ZRUzBFY01xZGNoNmVMUkVfVzFCYzYxYm9qVVB1Tm0yeS00Sk9oU3NtUWVUYVlmU3QzbEE2X0N1WWxEMjhQemxkcXdmQ1k3OFVl?oc=5",
       "source": "DAZN",
       "date": "Mon, 07 Dec 2026 13:00",
       "published_at": "2026-12-07T13:00:51+00:00",
@@ -1694,6 +1726,14 @@
       "date": "Mon, 07 Dec 2026 12:47",
       "published_at": "2026-12-07T12:47:00+00:00",
       "category": "Football"
+    },
+    {
+      "title": "The view from Ukraine: What Zelenskyy wants from UK visit - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWliVHV5ZnowQ2tHeEFPVmppc2F4aU5hWFJySnpiOEg5LTlsQTlWQ0x6UmM1V2FlWGdDSVRsZ0pJSUNCTFhTMEFFTmNrMzRzTTM0eUpWWmlXeUxFT2U0dEc5czFMRjZwS21WQTYtOGRqMzA5SjZrSEhiMXRLQ3cxbk5TV0pZeXZUZnpOQkxDaWtKRi1wRGc3eDVISG4xZDdC?oc=5",
+      "source": "Sky News",
+      "date": "Mon, 07 Dec 2026 12:38",
+      "published_at": "2026-12-07T12:38:06+00:00",
+      "category": "World"
     },
     {
       "title": "Accenture sacks Americas boss over undisclosed staff relationship - City AM",
@@ -1752,14 +1792,6 @@
       "category": "Asia"
     },
     {
-      "title": "Nigeria declared Ebola-free after no new cases found - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
-      "source": "Reuters",
-      "date": "Mon, 07 Dec 2026 12:13",
-      "published_at": "2026-12-07T12:13:11+00:00",
-      "category": "Nigeria"
-    },
-    {
       "title": "Man United highlight SEVEN transfer targets for January - TribalFootball",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTUc2dFpyT1dyWTQ5MEhVMUxrQ3R1UzVkekhVVWh0cEdxTl9wT2hyTGMxcXYzYTdLYWF3NjVLeVdKMzF0Z1YxaXBMWGV2dDZSWUkwOWJmc0QxUHlWNXlLMXlRN2ctM1cyQ29BQUdISEoxZXlldzNiNXY0Z0JUVlpqM282US14c3IybTRSRWNBN2oydmEtMlpYMlVNTkktRk9QM1lDdzQxTHp6bFlibEhNWEozeUxPc3drRVdoNXhraGZsdUlEYW00UDFRUVdMYWk4a3JpUU5td3FZTWZkci1jN2pfb2Y2RTBW?oc=5",
       "source": "TribalFootball",
@@ -1776,28 +1808,12 @@
       "category": "Nigeria"
     },
     {
-      "title": "Accenture stock slips after Americas CEO fired for policy breach By Investing.com - Investing.com UK",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTJpVDU4SGxqVlV5VWYtU0RwbXFwSGpTdWQxTUVZRUtkQl9DV3U1dGNYUEtZd194cTNyMV9nX1FiQ2hQMmRka0dmYllnMjJKNDh3NVg0dWF4RFRBdGpiZTRhSGZOeE1aRHI3dUxUaVVoVjkzNnk3MEEyT1BVNk1Fc1RlczZ4RVYtWXBEbjRGTVd6Z1ZYSFQ0TFhzdDdPVDdZeEtocE9XUW5NR0FNX3hVczkxUGc5ZXlVU2JYYlR5dDl5Z0U?oc=5",
-      "source": "Investing.com UK",
-      "date": "Mon, 07 Dec 2026 12:06",
-      "published_at": "2026-12-07T12:06:00+00:00",
-      "category": "America"
-    },
-    {
       "title": "ACI Europe: air traffic demand rises despite ‘uneven pressures’ - Business Travel News Europe",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFozTXRaWmRFXzMtWVRaaEtRMTdNZW0yWEF5RTgtMElRc0dncnk4NU9RaTBpcEhQb29WUi05VGN1eWNhQmdDQTdZTmhBZHlZN1FaUm1WSVpPV1R2SDd4T3hrS1dVNE5ObDlyZTJMMWEzRlJic2pGUTFYN2lXY1FzbDd5RTFZMnFyZjN0S2paRGducXRvVFFLa1pkazhWVkZtZS1BblhNSERLRzZ3QmtBS0xB?oc=5",
       "source": "Business Travel News Europe",
       "date": "Mon, 07 Dec 2026 12:02",
       "published_at": "2026-12-07T12:02:03+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "The World of Motorcycling- News detail - fim-moto.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzI0SGx2aWNfekF3WVV4QmdoTEJ0Y3dBNWZ2UzBsZUZLNHNVdTA4QUZaSW9tRDFDNVBYRU5CandIT1lwMkpZWDdrVjRpTldUdTVlTDUyNDJsRGZDVmxGSjZ4ZFU2OFVlMlotcmYyV1MwYWFVblBBcmZkaGY0UEtydUFici1EcXZPRXQ5ang2UnB3Sk8teTdTVEtVWW9tQjgwcW8zMElURk9DLUR3cHVRVWhuaw?oc=5",
-      "source": "fim-moto.com",
-      "date": "Mon, 07 Dec 2026 12:01",
-      "published_at": "2026-12-07T12:01:11+00:00",
-      "category": "World"
     },
     {
       "title": "David Beckham's $5 billion Manchester United takeover question gains attention as anti-Glazer protests in - The Times of India",
@@ -1846,22 +1862,6 @@
       "date": "Mon, 07 Dec 2026 11:38",
       "published_at": "2026-12-07T11:38:45+00:00",
       "category": "World"
-    },
-    {
-      "title": "Ref Watch: Premier League crackdown on kicking ball off cones analysed - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUR6M3E5ck5CR3ZRbUx6eE5GNGZtTzVOLVRSelZJUVgyb0RXTERObkpjMjBrUHNlREJjNHZsTjBYenZFakRiaHdpMjF2WkJ0S3BTTHRxbkJpdlU1R2YxTkNoeHNVSmdpcXcyOXhXd2ExdDRGWjlvSVo5R1ZxYzF2NnZjMDA2alZxMWh1b3VVMmZYNWs2OFJOSy1TSVY3X0ZneFg3OFpaUkpIY2pKNEpDTEVMZFBHSkR2cFZj?oc=5",
-      "source": "Sky Sports",
-      "date": "Mon, 07 Dec 2026 11:37",
-      "published_at": "2026-12-07T11:37:39+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Al Seyni Ndiaye wins sixth CAN Beach Soccer best goalkeeper award as Senegal dominate - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iSlQ5SFROT3RzMkJselByLVdRdzN4SkVLYTY3cWZUVmh6VU1VT3UyVUsxTlA5cHBwV0JxUG10VmdhbkhtbTNUOVEzSmdscUE?oc=5",
-      "source": "懂球帝",
-      "date": "Mon, 07 Dec 2026 11:35",
-      "published_at": "2026-12-07T11:35:00+00:00",
-      "category": "Football"
     }
   ],
   "jobs": [
@@ -7047,538 +7047,11 @@
       "source": "Remotive"
     },
     {
-      "title": "Solutions Architect",
-      "company": "SolarWinds",
-      "location": "Belgium",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Site Reliability Engineer (Forward Deployed)",
-      "company": "Teleport",
-      "location": "UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Account Manager -Federal Government Sales Australia",
-      "company": "SolarWinds",
-      "location": "Australia",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Technical Support Engineer (L1/Frontline Support), APAC",
-      "company": "Databento",
-      "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
-      "tags": [
-        "Technical Support",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Manager, Value Creation (Europe)",
-      "company": "Valdera",
-      "location": "Europe",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "company": "Teleport",
-      "location": "UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Federal Government Sales Account Manager -Canberra",
-      "company": "SolarWinds",
-      "location": "Australia",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Financial Data Sales Associate, APAC",
-      "company": "Databento",
-      "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Partner Executive",
-      "company": "Rithum",
-      "location": "UK",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167774-partner-executive",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Customer Success Manager (Europe)",
-      "company": "Valdera",
-      "location": "Europe",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
-      "tags": [
-        "Customer Support & Success",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "System Engineer (Compute Node)",
-      "company": "Nebius",
-      "location": "Europe",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Acumatica Solutions Consultant",
-      "company": "Pine Services Group",
-      "location": "Australia",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167766-acumatica-solutions-consultant",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Forward Deployed Engineer",
-      "company": "FieldAI",
-      "location": "Japan,  South Korea",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Product Marketing Manager",
-      "company": "Appfire",
-      "location": "Spain",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167763-senior-product-marketing-manager-10",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Business Development Executive (Southland)",
-      "company": "Halter",
-      "location": "New Zealand",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167762-business-development-executive-southland",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Customer Success Manager with German",
-      "company": "Appfire",
-      "location": "Poland",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
-      "tags": [
-        "Customer Support & Success",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Account Manager (Western Victoria)",
-      "company": "Halter",
-      "location": "Australia",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167760-account-manager-western-victoria",
-      "tags": [
-        "Customer Support & Success",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Deal Desk Analyst",
-      "company": "Appfire",
-      "location": "Spain",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167759-deal-desk-analyst-7",
-      "tags": [
-        "Finance & Accounting",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Territory Manager (Naracoorte, beef)",
-      "company": "Halter",
-      "location": "Australia",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167758-territory-manager-naracoorte-beef",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Project Manager",
-      "company": "Alimentiv",
-      "location": "Argentina,  Brazil,  Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167757-project-manager-9",
-      "tags": [
-        "Project & Program Management",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Mobile Software Engineer - Android & iOS",
-      "company": "Cresta",
-      "location": "Canada,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Director, Analytical Sciences",
-      "company": "Mineralys Therapeutics",
+      "title": "Senior Associate General Counsel, Commercial",
+      "company": "Kaseya",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167754-senior-director-analytical-sciences",
-      "tags": [
-        "Healthcare & Medical",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Speech-Language Pathologist (100% Remote)",
-      "company": "Expressable",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167753-speech-language-pathologist-100-remote",
-      "tags": [
-        "Healthcare & Medical",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Part-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Cresta",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4",
-      "tags": [
-        "Data Science & Analytics",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Regional Sales Director - Upstate NY",
-      "company": "Mineralys Therapeutics",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167749-regional-sales-director-upstate-ny",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Sales Development Representative - Virginia",
-      "company": "Expressable",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167748-sales-development-representative-virginia",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Infrastructure Engineer/SRE",
-      "company": "Cresta",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Director, Patient Marketing",
-      "company": "Mineralys Therapeutics",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167744-director-patient-marketing",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Director of Paid Media",
-      "company": "Expressable",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167743-director-of-paid-media",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Full Stack Engineer - Conversation Intelligence",
-      "company": "Cresta",
-      "location": "Canada,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Data Analyst II",
-      "company": "Motive",
-      "location": "APAC",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167731-data-analyst-ii",
-      "tags": [
-        "Data Science & Analytics",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "AML & Financial Crime Manager",
-      "company": "Trading 212",
-      "location": "Portugal",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167738-aml-financial-crime-manager",
+      "url": "https://jobicy.com/jobs/167962-senior-associate-general-counsel-commercial",
       "tags": [
         "Legal & Compliance",
         "Source: Jobicy"
@@ -7586,543 +7059,135 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Head of Demand Generation & ABM",
-      "company": "Inato",
+      "title": "Field Flex Agent - 1099 Independent Contractor",
+      "company": "Mainstay Labs Inc.",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167737-head-of-demand-generation-abm",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Marketing Engineer (AI Agents)",
-      "company": "Cresta",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Enterprise Account Executive, Networks",
-      "company": "Motive",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167735-enterprise-account-executive-networks",
+      "url": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
       "tags": [
         "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Product Manager",
-      "company": "Trading 212",
-      "location": "Bulgaria,  Germany,  Ireland,  Poland,  Portugal,  Spain,  UK",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167734-senior-product-manager-22",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Sales Director - Site Partnerships",
-      "company": "Inato",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167733-sales-director-site-partnerships",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Applied Data Scientist",
-      "company": "Cresta",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167732-applied-data-scientist",
-      "tags": [
-        "Data Science & Analytics",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Quality Assurance Engineer",
-      "company": "Trading 212",
-      "location": "Poland,  Romania,  Spain",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer",
-      "tags": [
-        "QA & Testing",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Content Developer",
-      "company": "CentralReach",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167729-content-developer",
-      "tags": [
-        "Education & E-learning",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Founding Head of Brand",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167728-founding-head-of-brand",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
-      "company": "JumpCloud",
-      "location": "Brazil",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil",
-      "tags": [
-        "Technical Support",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Legal Engineer (Transactional or In-house)",
-      "company": "Harvey",
-      "location": "Germany",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167726-legal-engineer-transactional-or-in-house",
-      "tags": [
-        "Legal & Compliance",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Payment Partnerships Manager / Associate Director",
-      "company": "BTSE",
-      "location": "Singapore",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167725-payment-partnerships-manager-associate-director",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Growth Manager",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167724-growth-manager-2",
-      "tags": [
-        "Marketing & Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico",
-      "tags": [
-        "Technical Support",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
-      "company": "Harvey",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking",
-      "tags": [
-        "Customer Support & Success",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Product Engineer",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167721-product-engineer-4",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Chief of Staff, Office of the CTO - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
-      "tags": [
-        "Project & Program Management",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Legal Engineer",
-      "company": "Harvey",
-      "location": "Sweden",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167719-legal-engineer-3",
-      "tags": [
-        "Legal & Compliance",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "AI/ML Engineer",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167718-ai-ml-engineer",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Channel Account Manager, MSP - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Security Engineer",
-      "company": "SEON",
-      "location": "Hungary,  UK",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167716-senior-security-engineer-7",
-      "tags": [
-        "Cybersecurity",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Product Owner",
-      "company": "Univeris",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167715-product-owner-5",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "AI Product Engineer",
-      "company": "Finary",
-      "location": "Europe",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167714-ai-product-engineer-2",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Forward Deployed Engineer",
-      "company": "Databricks",
-      "location": "Brazil",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167713-forward-deployed-engineer-17",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Entrepreneur in Residence (Intern)",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Internship"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "AR & Collections Associate - Mexico (Temporary role)",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167711-ar-collections-associate-mexico-temporary-role",
-      "tags": [
-        "Finance & Accounting",
         "Source: Jobicy"
       ],
       "job_types": [
         "Contract"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "3D Design & Implementation Specialist, CLO",
-      "company": "CLO Virtual Fashion",
-      "location": "Vietnam",
+      "title": "Cloud Database Administrator",
+      "company": "Quest Analytics",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167710-3d-design-implementation-specialist-clo",
+      "url": "https://jobicy.com/jobs/167960-cloud-database-administrator",
       "tags": [
-        "Customer Support & Success",
+        "DevOps & Infrastructure",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Senior AI & ML Engineer - AML Search Quality",
-      "company": "SEON",
-      "location": "Europe",
+      "title": "Strategic Account Executive (Chicago/MidWest)",
+      "company": "Deepgram",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality",
+      "url": "https://jobicy.com/jobs/167959-strategic-account-executive-chicago-midwest",
       "tags": [
-        "Data Science & Analytics",
+        "Sales",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Legal Engineer, Mexico",
-      "company": "Harvey",
-      "location": "Mexico",
+      "title": "Director of Revenue Operations",
+      "company": "Smartling",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167708-legal-engineer-mexico",
+      "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
       "tags": [
-        "Legal & Compliance",
+        "Product & Operations",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Senior Production/Studio Designer (Part-Time) - Advertising",
-      "company": "Truelogic",
-      "location": "Mexico",
+      "title": "Senior Sales Development Representative - US (4 Day Week + Remote)",
+      "company": "Laminar Projects",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167707-senior-production-studio-designer-part-time-advertising",
+      "url": "https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Revenue Operations Manager",
+      "company": "Influ2",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Intermediate Graphic Designer",
+      "company": "Kaseya",
+      "location": "Canada",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
       "tags": [
         "Creative & Design",
         "Source: Jobicy"
       ],
       "job_types": [
-        "Part-Time"
+        "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Account Manager, Mexico",
-      "company": "Palmstreet",
-      "location": "Mexico",
+      "title": "Enterprise Account Director, New Business (API/CPaaS)-Tech/Digital Native/Gaming",
+      "company": "Vonage",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167706-account-manager-mexico-2",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Contract"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Large Enterprise Sales Director, Spain",
-      "company": "Semperis",
-      "location": "Spain",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167705-large-enterprise-sales-director-spain-2",
+      "url": "https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming",
       "tags": [
         "Sales",
         "Source: Jobicy"
@@ -8130,135 +7195,16 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Customer Success Director",
-      "company": "Univeris",
-      "location": "Mexico",
+      "title": "Senior Sales Engineer",
+      "company": "Forma.ai",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167704-customer-success-director-3",
-      "tags": [
-        "Customer Support & Success",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Financial Crime Lead",
-      "company": "Finary",
-      "location": "France",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167703-financial-crime-lead",
-      "tags": [
-        "Legal & Compliance",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Associate Forward Deployed Engineer (FDE)",
-      "company": "Databricks",
-      "location": "Brazil",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167702-associate-forward-deployed-engineer-fde",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Product Manager, Core",
-      "company": "XBOW",
-      "location": "Europe,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167701-product-manager-core",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Staff+ Software Engineer, Privacy",
-      "company": "Anthropic",
-      "location": "UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167700-staff-software-engineer-privacy",
-      "tags": [
-        "Cybersecurity",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Founders Associate Intern | Summer 2027",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167699-founders-associate-intern-summer-2027",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Internship"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Founders Associate",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167698-founders-associate",
-      "tags": [
-        "Product & Operations",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Institutional Partnership & B2B Sales (Medical Doctor - MD) - Mexico/Latam",
-      "company": "AMBOSS",
-      "location": "Mexico",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167697-institutional-partnership-b2b-sales-medical-doctor-md-mexico-latam",
+      "url": "https://jobicy.com/jobs/167953-senior-sales-engineer-12",
       "tags": [
         "Sales",
         "Source: Jobicy"
@@ -8266,16 +7212,16 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Entrepreneur in Residence",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
+      "title": "Trust Global Partnership Manager, UK",
+      "company": "Concentric",
+      "location": "UK",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167696-entrepreneur-in-residence",
+      "url": "https://jobicy.com/jobs/167949-trust-global-partnership-manager-uk",
       "tags": [
         "Business Development",
         "Source: Jobicy"
@@ -8283,16 +7229,118 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Senior Regional Marketing Lead - DACH",
-      "company": "SoSafe",
-      "location": "Germany",
+      "title": "Enterprise Account Executive - Iberia",
+      "company": "Pigment",
+      "location": "Spain",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167695-senior-regional-marketing-lead-dach",
+      "url": "https://jobicy.com/jobs/167948-enterprise-account-executive-iberia-3",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA",
+      "company": "Concentric",
+      "location": "Ireland",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive - Benelux",
+      "company": "Pigment",
+      "location": "Netherlands",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Intelligence and Threat Assessment Manager, EMEA",
+      "company": "Concentric",
+      "location": "Ireland,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Engineering Manager - Frontend (UK)",
+      "company": "Pigment",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167942-engineering-manager-frontend-uk",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Freelance Campaign Manager, Fashion & Retail, Mexico based",
+      "company": "Kyra",
+      "location": "Mexico",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167940-freelance-campaign-manager-fashion-retail-mexico-based",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Community Field Strategist",
+      "company": "Huntress",
+      "location": "Australia",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167939-community-field-strategist-2",
       "tags": [
         "Marketing & Sales",
         "Source: Jobicy"
@@ -8300,33 +7348,16 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Associate Medical Editor - Portuguese (Brazil) (MD/DO)",
-      "company": "AMBOSS",
-      "location": "Brazil,  Germany",
+      "title": "Senior AI/ML Engineer",
+      "company": "Orion Innovation",
+      "location": "Serbia",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167694-associate-medical-editor-portuguese-brazil-md-do",
-      "tags": [
-        "Content & Editorial",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Data Scientist",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167693-data-scientist-8",
+      "url": "https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2",
       "tags": [
         "Data Science & Analytics",
         "Source: Jobicy"
@@ -8334,135 +7365,16 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "General Counsel",
-      "company": "SoSafe",
-      "location": "Germany",
+      "title": "Behavioral Threat Assessment Manager, EMEA (Dublin) Remote",
+      "company": "Concentric",
+      "location": "Ireland",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167692-general-counsel-4",
-      "tags": [
-        "Legal & Compliance",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Medical Education & Market Development Manager (MD) - Brazil",
-      "company": "AMBOSS",
-      "location": "Brazil",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167691-medical-education-market-development-manager-md-brazil",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Full-Stack Developer, Music & Audio",
-      "company": "Melotech",
-      "location": "Germany,  UK,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167690-full-stack-developer-music-audio",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Partner Manager – Public Sector DACH (m/f/d)",
-      "company": "SoSafe",
-      "location": "Germany",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167689-partner-manager-public-sector-dach-m-f-d",
-      "tags": [
-        "Business Development",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Sr Manager, FP&A, Game Development & Publishing",
-      "company": "Nex",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167688-sr-manager-fp-a-game-development-publishing",
-      "tags": [
-        "Finance & Accounting",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Accounting Manager",
-      "company": "LaunchDarkly",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167687-senior-accounting-manager-5",
-      "tags": [
-        "Finance & Accounting",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Sales Development Representative (SDR) Healthcare VBC",
-      "company": "Florence Health",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167686-sales-development-representative-sdr-healthcare-vbc",
-      "tags": [
-        "Sales",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Security Analyst - Governance, Risk, and Compliance",
-      "company": "LaunchDarkly",
-      "location": "USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance",
+      "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote",
       "tags": [
         "Cybersecurity",
         "Source: Jobicy"
@@ -8470,33 +7382,186 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Revenue Cycle Manager",
-      "company": "Florence Health",
+      "title": "Machine Learning Engineer 4",
+      "company": "Twilio",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167683-revenue-cycle-manager",
+      "url": "https://jobicy.com/jobs/167936-machine-learning-engineer-4-2",
       "tags": [
-        "Healthcare & Medical",
+        "Data Science & Analytics",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "IT Operations Specialist",
-      "company": "Nex",
+      "title": "Senior Engineering Manager, DC Buying",
+      "company": "Afresh",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167682-it-operations-specialist",
+      "url": "https://jobicy.com/jobs/167935-senior-engineering-manager-dc-buying",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Machine Learning Engineer 2",
+      "company": "Twilio",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167933-machine-learning-engineer-2-2",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Software Engineer (AWS / Python)",
+      "company": "Evio Pharmacy Solutions",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167931-software-engineer-aws-python",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Digital Sales Representative - Expansion",
+      "company": "Twilio",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167930-digital-sales-representative-expansion",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive",
+      "company": "Afresh",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167929-enterprise-account-executive-48",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Product Operations Analyst - Digital Health",
+      "company": "Evio Pharmacy Solutions",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167928-product-operations-analyst-digital-health",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Developer Software Engineer, P2",
+      "company": "Twilio",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167925-developer-software-engineer-p2",
+      "tags": [
+        "Technical Support",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Commercial Director",
+      "company": "KoBold Metals Zambia",
+      "location": "Canada,  Europe,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167922-commercial-director",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Developer Evangelist",
+      "company": "Twilio",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167921-developer-evangelist",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Systems Engineer",
+      "company": "Cologix, Inc.",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167919-senior-systems-engineer-4",
       "tags": [
         "DevOps & Infrastructure",
         "Source: Jobicy"
@@ -8504,152 +7569,101 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Sales Commissions Analyst",
-      "company": "LaunchDarkly",
+      "title": "Summer 2027: Marketing Intern",
+      "company": "Amplify",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167681-sales-commissions-analyst-2",
+      "url": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
       "tags": [
-        "Finance & Accounting",
+        "Marketing & Sales",
         "Source: Jobicy"
       ],
       "job_types": [
-        "Full-Time"
+        "Internship"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Practice Partner (Registered Nurse)",
-      "company": "Florence Health",
+      "title": "Strategic Account Director",
+      "company": "Enterpret",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167680-practice-partner-registered-nurse",
+      "url": "https://jobicy.com/jobs/167916-strategic-account-director-2",
       "tags": [
-        "Healthcare & Medical",
+        "Sales",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Research Engineer: Clinical Simulation & Agent Evals",
-      "company": "League",
-      "location": "Canada,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167679-research-engineer-clinical-simulation-agent-evals",
-      "tags": [
-        "Software Engineering",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Program Manager",
-      "company": "Lunar Energy",
+      "title": "Senior Associate, Revenue Strategy & Growth",
+      "company": "Clipboard",
       "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167678-program-manager-3",
+      "url": "https://jobicy.com/jobs/167915-senior-associate-revenue-strategy-growth",
       "tags": [
-        "Project & Program Management",
+        "Product & Operations",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "English to Serbian Linguist for Life Sciences",
-      "company": "Welo Global",
-      "location": "Europe",
+      "title": "Senior Commissioning Engineer",
+      "company": "Cologix, Inc.",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences",
+      "url": "https://jobicy.com/jobs/167914-senior-commissioning-engineer",
       "tags": [
-        "Healthcare & Medical",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Contract"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167676-english-to-bosnian-review-lead-for-ui-marketing-product-content",
-      "tags": [
-        "QA & Testing",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Contract"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Senior Rust Engineer",
-      "company": "Polygon Labs",
-      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
-      "tags": [
-        "Software Engineering",
+        "DevOps & Infrastructure",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "AI Platform Engineer",
-      "company": "Polygon Labs",
-      "location": "EMEA,  USA",
+      "title": "Summer 2027: IT Services Intern",
+      "company": "Amplify",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
+      "url": "https://jobicy.com/jobs/167913-summer-2027-it-services-intern",
       "tags": [
-        "Software Engineering",
+        "Technical Support",
         "Source: Jobicy"
       ],
       "job_types": [
-        "Full-Time"
+        "Internship"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Sales Engineer - DACH",
-      "company": "Doppel",
+      "title": "Account Executive, DACH, Commercial (Existing Business)",
+      "company": "Stripe",
       "location": "Germany",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167673-sales-engineer-dach",
+      "url": "https://jobicy.com/jobs/167912-account-executive-dach-commercial-existing-business-3",
       "tags": [
         "Sales",
         "Source: Jobicy"
@@ -8657,50 +7671,33 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "BD Director, Payments (Mexico & Central America)",
-      "company": "Polygon Labs",
-      "location": "LATAM",
+      "title": "Senior Product Marketing Manager, Growth",
+      "company": "Enterpret",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america",
+      "url": "https://jobicy.com/jobs/167911-senior-product-marketing-manager-growth",
       "tags": [
-        "Business Development",
+        "Marketing & Sales",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Senior QA Engineer - LATAM",
-      "company": "Lifted",
-      "location": "LATAM",
+      "title": "Account Director",
+      "company": "AudioEye",
+      "location": "USA",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
-      "tags": [
-        "QA & Testing",
-        "Source: Jobicy"
-      ],
-      "job_types": [
-        "Full-Time"
-      ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
-      "source": "Jobicy"
-    },
-    {
-      "title": "Sales Development Representative, Japan",
-      "company": "Cresta",
-      "location": "Japan",
-      "remote": true,
-      "url": "https://jobicy.com/jobs/167669-sales-development-representative-japan-2",
+      "url": "https://jobicy.com/jobs/167910-account-director-6",
       "tags": [
         "Sales",
         "Source: Jobicy"
@@ -8708,16 +7705,152 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Senior Learning Solutions Partner",
-      "company": "Skillsoft",
-      "location": "France",
+      "title": "Senior Security Engineer - Blue Team",
+      "company": "Loadsmart",
+      "location": "Brazil",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2",
+      "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Digital Video Producer (Casual Worker)",
+      "company": "Newsweek",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167907-digital-video-producer-casual-worker",
+      "tags": [
+        "Creative & Design",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Threat Intelligence Analyst, Asset Tracer",
+      "company": "TRM Labs",
+      "location": "UK,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167906-threat-intelligence-analyst-asset-tracer",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Medical Information Specialist III -",
+      "company": "Inizio Medical",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167905-medical-information-specialist-iii",
+      "tags": [
+        "Healthcare & Medical",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Relationship Manager - London",
+      "company": "Allica Bank",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167904-relationship-manager-london",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Scheduling Representative",
+      "company": "Loadsmart",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167903-scheduling-representative",
+      "tags": [
+        "Admin & Virtual Assistance",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Digital Content Editor (Casual)",
+      "company": "Newsweek",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167901-digital-content-editor-casual",
+      "tags": [
+        "Content & Editorial",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Part-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Threat Intelligence Analyst, Money Laundering Networks",
+      "company": "TRM Labs",
+      "location": "UK,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Manager, Product Training and Quality -",
+      "company": "Inizio Medical",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167899-manager-product-training-and-quality",
       "tags": [
         "Education & E-learning",
         "Source: Jobicy"
@@ -8725,25 +7858,892 @@
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     },
     {
-      "title": "Platform Engineer",
-      "company": "Polygon Labs",
-      "location": "EMEA",
+      "title": "Senior Business Development Manager",
+      "company": "Allica Bank",
+      "location": "UK",
       "remote": true,
-      "url": "https://jobicy.com/jobs/167667-platform-engineer-5",
+      "url": "https://jobicy.com/jobs/167898-senior-business-development-manager",
       "tags": [
-        "DevOps & Infrastructure",
+        "Business Development",
         "Source: Jobicy"
       ],
       "job_types": [
         "Full-Time"
       ],
-      "created_at": 1796584545.49565,
-      "fetched_at": 1796584545.49565,
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Financial Operations: Senior Collections Specialist",
+      "company": "Loadsmart",
+      "location": "Brazil",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist",
+      "tags": [
+        "Finance & Accounting",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Digital Account Manager",
+      "company": "Newsweek",
+      "location": "Argentina",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167895-digital-account-manager",
+      "tags": [
+        "Customer Support & Success",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Field Sales Representative - Doncaster",
+      "company": "Teya",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167894-field-sales-representative-doncaster",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
+      "company": "TRM Labs",
+      "location": "EMEA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking",
+      "tags": [
+        "Customer Support & Success",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Healthcare Contact Centre Supervisor -",
+      "company": "Inizio Medical",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167892-healthcare-contact-centre-supervisor",
+      "tags": [
+        "Healthcare & Medical",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Backend Engineer - Performance - UK",
+      "company": "Teleport",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167891-senior-backend-engineer-performance-uk",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Sales Development Representative, DACH",
+      "company": "Keyfactor, Inc.",
+      "location": "Austria,  Germany,  Switzerland",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167890-sales-development-representative-dach-2",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Partnerships Manager (North West)",
+      "company": "Allica Bank",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167889-partnerships-manager-north-west",
+      "tags": [
+        "Business Development",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Solutions Engineer - EDI/e-invoicing (f/m/d) - with German or Spanish",
+      "company": "ecosio",
+      "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167888-solutions-engineer-edi-e-invoicing-f-m-d-with-german-or-spanish",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Financial Operations: Invoicing Specialist I",
+      "company": "Loadsmart",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167887-financial-operations-invoicing-specialist-i",
+      "tags": [
+        "Finance & Accounting",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Backend Software Engineer",
+      "company": "Newsweek",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167885-backend-software-engineer-4",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Field Sales Representative - Sheffield",
+      "company": "Teya",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167884-field-sales-representative-sheffield",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Software Engineer, Remote Vehicle Assistance",
+      "company": "Motional",
+      "location": "Singapore",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167883-senior-software-engineer-remote-vehicle-assistance",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Threat Intelligence Analyst, All Source",
+      "company": "TRM Labs",
+      "location": "UK,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167882-threat-intelligence-analyst-all-source",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Health Care Communicator -",
+      "company": "Inizio Medical",
+      "location": "Philippines",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167881-health-care-communicator",
+      "tags": [
+        "Healthcare & Medical",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Presales Engineer",
+      "company": "Twilio",
+      "location": "Ireland,  Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167880-presales-engineer-3",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Backend Engineer - Performance - Ireland",
+      "company": "Teleport",
+      "location": "Ireland",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167879-senior-backend-engineer-performance-ireland",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Technical Account Manager - Travel Supply",
+      "company": "Hopper",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167878-senior-technical-account-manager-travel-supply",
+      "tags": [
+        "Technical Support",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Growth Lead D2C - Acquisition & Lifecycle",
+      "company": "Airtm",
+      "location": "LATAM",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167877-growth-lead-d2c-acquisition-lifecycle",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive - EU",
+      "company": "VGS",
+      "location": "Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167876-enterprise-account-executive-eu-2",
+      "tags": [
+        "Project & Program Management",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Solutions Consultant, Clinical & EHR Systems",
+      "company": "Vitalize",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167875-enterprise-solutions-consultant-clinical-ehr-systems",
+      "tags": [
+        "Healthcare & Medical",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "AI Engineer, Customer Success",
+      "company": "Samsara",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167872-ai-engineer-customer-success-2",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Principal AI Solutions Architect",
+      "company": "Neo4j",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167871-principal-ai-solutions-architect",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Creative Associate",
+      "company": "Access Destination Services",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167869-senior-creative-associate",
+      "tags": [
+        "Creative & Design",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Account Executive, Mid Market (West)",
+      "company": "Samsara",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167867-account-executive-mid-market-west-2",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Corporate Account Executive",
+      "company": "Neo4j",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167866-corporate-account-executive-2",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Implementation Specialist",
+      "company": "Vitalize",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167865-implementation-specialist-7",
+      "tags": [
+        "Project & Program Management",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Salesforce Administrator",
+      "company": "D2L",
+      "location": "Canada",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167864-salesforce-administrator-3",
+      "tags": [
+        "Admin & Virtual Assistance",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Account Development Representative II - Toronto",
+      "company": "Samsara",
+      "location": "Canada",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167861-account-development-representative-ii-toronto-2",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Consulting Engineer",
+      "company": "Neo4j",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167860-consulting-engineer",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Freelance Mid-Senior Campaign Manager Food (Meal prep) & Lifestyle (UK)",
+      "company": "Kyra",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167859-freelance-mid-senior-campaign-manager-food-meal-prep-lifestyle-uk",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Lead Product Manager",
+      "company": "Trading 212",
+      "location": "Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167858-lead-product-manager-5",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Customer Support Engineer, Tier 2 - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167857-customer-support-engineer-tier-2-mexico",
+      "tags": [
+        "Technical Support",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "Newsweek",
+      "location": "Argentina",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167856-ai-engineer-7",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Junior Campaign Manager, Influencer Marketing, CPG (Freelance, German Based)",
+      "company": "Kyra",
+      "location": "Germany",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167855-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Contract"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Sales Manager - Medical Education",
+      "company": "AMBOSS",
+      "location": "Brazil",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167854-sales-manager-medical-education",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Commercial Account Executive (EMEA)",
+      "company": "infisical",
+      "location": "UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167853-commercial-account-executive-emea",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Trading 212",
+      "location": "Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167852-product-manager-18",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Customer Support Engineer, Tier 1 Windows - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167851-customer-support-engineer-tier-1-windows-mexico",
+      "tags": [
+        "Technical Support",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Business Operations Manager",
+      "company": "Airalo",
+      "location": "France,  Italy,  Poland,  Spain,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167850-business-operations-manager-4",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive - Florida",
+      "company": "Glow",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167849-enterprise-account-executive-florida",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Engineering Manager - Agentic Products",
+      "company": "Spotify",
+      "location": "Canada,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167845-senior-engineering-manager-agentic-products",
+      "tags": [
+        "Software Engineering",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive - Philadelphia",
+      "company": "Glow",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167844-enterprise-account-executive-philadelphia",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Security Engineer - Incident Management",
+      "company": "Spotify",
+      "location": "Sweden,  UK",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167843-security-engineer-incident-management",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Enterprise Account Executive - Missouri",
+      "company": "Glow",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167842-enterprise-account-executive-missouri",
+      "tags": [
+        "Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Data Scientist - Music Promotion",
+      "company": "Spotify",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3",
+      "tags": [
+        "Data Science & Analytics",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Field & Channel Marketing Manager (West)",
+      "company": "Glow",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167840-senior-field-channel-marketing-manager-west",
+      "tags": [
+        "Marketing & Sales",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Data Scientist - Music Mission",
+      "company": "Spotify",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2",
+      "tags": [
+        "Data Science & Analytics",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Senior Product Manager",
+      "company": "Fluxon",
+      "location": "Canada,  USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167837-senior-product-manager-23",
+      "tags": [
+        "Product & Operations",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Technical Account Manager",
+      "company": "Glow",
+      "location": "USA",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167836-technical-account-manager-16",
+      "tags": [
+        "Customer Support & Success",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
+      "source": "Jobicy"
+    },
+    {
+      "title": "Security and Compliance Lead (Canada)",
+      "company": "Proof",
+      "location": "Canada",
+      "remote": true,
+      "url": "https://jobicy.com/jobs/167830-security-and-compliance-lead-canada",
+      "tags": [
+        "Cybersecurity",
+        "Source: Jobicy"
+      ],
+      "job_types": [
+        "Full-Time"
+      ],
+      "created_at": 1796672035.373009,
+      "fetched_at": 1796672035.373009,
       "source": "Jobicy"
     }
   ]
