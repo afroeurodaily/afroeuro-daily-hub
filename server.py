@@ -103,6 +103,7 @@ class Handler(BaseHTTPRequestHandler):
                     headers={'x-api-key': key}
                 )
 
+                from urllib.request import urlopen
                 with urlopen(req, timeout=20) as response:
                     data = json.loads(response.read())
 
