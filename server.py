@@ -87,6 +87,32 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path=urlparse(self.path).path
+
+        if path == '/api/billboard':
+            try:
+                cache = getattr(Handler, '_billboard_cache', None)
+                if cache and time.time() - cache[0] < 21600:
+                    return self.json(cache[1])
+
+                key = os.environ.get('APISH_KEY')
+                if not key:
+                    return self.json({'error': 'API key missing'}, 503)
+
+                req = Request(
+                    'https://api.api.sh/billboard/v1/chart?name=billboard-global-200&limit=10',
+                    headers={'x-api-key': key}
+                )
+
+                with urlopen(req, timeout=20) as response:
+                    data = json.loads(response.read())
+
+                Handler._billboard_cache = (time.time(), data)
+                return self.json(data)
+
+            except Exception:
+                return self.json({'error': 'Chart temporarily unavailable'}, 503)
+
+
         if path == '/sitemap.xml':
             try:
                 urls = [SITE_URL + '/']
