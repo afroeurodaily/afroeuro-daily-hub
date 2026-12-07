@@ -109,8 +109,10 @@ class Handler(BaseHTTPRequestHandler):
                 Handler._billboard_cache = (time.time(), data)
                 return self.json(data)
 
-            except Exception:
+            except Exception as e:
+                print("Billboard error:", type(e).__name__, getattr(e, "code", ""), flush=True)
                 return self.json({'error': 'Chart temporarily unavailable'}, 503)
+                
 
 
         if path == '/sitemap.xml':
