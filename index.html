@@ -1209,5 +1209,69 @@ setInterval(loadFeeds, 30000);
 </script>
 <!-- End AFROEURO Cookie Consent -->
 <script src="./homepage.js"></script>
+<section id="afro-global-chart" style="max-width:1100px;margin:24px auto;padding:20px;background:#071b2b;color:white;border-radius:16px;">
+  <h2 style="color:#16c79a;">🌍 GLOBAL TOP 10</h2>
+  <p>Billboard Global 200</p>
+  <div id="afro-chart-list">Loading music charts...</div>
+  <p id="afro-chart-date"></p>
+  <small>Source: Billboard via API.SH</small>
+</section>
+
+<script>
+(async function () {
+  const list = document.getElementById('afro-chart-list');
+  try {
+    const response = await fetch('/api/billboard');
+    if (!response.ok) throw new Error('Chart unavailable');
+    const data = await response.json();
+    list.textContent = '';
+
+    data.entries.slice(0, 10).forEach(song => {
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #294052;';
+
+      const rank = document.createElement('strong');
+      rank.textContent = song.rank;
+      rank.style.minWidth = '24px';
+
+      const img = document.createElement('img');
+      img.src = song.image || '';
+      img.alt = '';
+      img.loading = 'lazy';
+      img.style.cssText = 'width:55px;height:55px;object-fit:cover;border-radius:8px;';
+
+      const info = document.createElement('div');
+      info.style.flex = '1';
+
+      const title = document.createElement('strong');
+      title.textContent = song.title;
+
+      const artist = document.createElement('div');
+      artist.textContent = song.artist;
+      artist.style.color = '#aabac7';
+
+      info.append(title, artist);
+
+      const movement = document.createElement('strong');
+      movement.textContent = song.change > 0
+        ? '↑ ' + song.change
+        : song.change < 0
+        ? '↓ ' + Math.abs(song.change)
+        : '—';
+      movement.style.color = song.change > 0
+        ? '#16c79a' : song.change < 0
+        ? '#ff6464' : '#aabac7';
+
+      row.append(rank, img, info, movement);
+      list.appendChild(row);
+    });
+
+    document.getElementById('afro-chart-date').textContent =
+      'Chart week: ' + data.week;
+  } catch (error) {
+    list.textContent = 'Music charts temporarily unavailable.';
+  }
+})();
+</script>
 </body>
 </html>
