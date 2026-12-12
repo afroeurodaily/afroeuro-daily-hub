@@ -56,7 +56,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('X-Frame-Options','DENY')
         self.send_header('Referrer-Policy','strict-origin-when-cross-origin')
         self.send_header('Cache-Control','no-store')
-        self.send_header('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https://a.espncdn.com https://*.supabase.co https://threejs.org https://*.mzstatic.com; media-src 'self' blob: https://*.supabase.co; connect-src 'self' https://api.frankfurter.dev https://open.er-api.com https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com; base-uri 'none'; form-action 'self'; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com;")
+        self.send_header('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https://a.espncdn.com https://*.supabase.co https://threejs.org https://*.mzstatic.com https://charts-static.billboard.com; media-src 'self' blob: https://*.supabase.co; connect-src 'self' https://api.frankfurter.dev https://open.er-api.com https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com; base-uri 'none'; form-action 'self'; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com;")
         if cookie:self.send_header('Set-Cookie',cookie)
         self.end_headers()
     def send(self,body,status=200,kind='text/html; charset=utf-8',cookie=None):
