@@ -88,9 +88,17 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         path=urlparse(self.path).path
 
-        if path == '/api/billboard':
+        if path in ('/api/billboard', '/api/afrobeats'):
             try:
-                cache = getattr(Handler, '_billboard_cache', None)
+                chart = (
+                    'billboard-u-s-afrobeats-songs'
+                    if path == '/api/afrobeats'
+                    else 'billboard-global-200'
+                )
+
+                caches = getattr(Handler, '_music_chart_caches', {})
+                cache = caches.get(chart)
+
                 if cache and time.time() - cache[0] < 21600:
                     return self.json(cache[1])
 
@@ -99,20 +107,25 @@ class Handler(BaseHTTPRequestHandler):
                     return self.json({'error': 'API key missing'}, 503)
 
                 req = Request(
-                    'https://api.api.sh/billboard/v1/chart?name=billboard-global-200&limit=10',
+                    'https://api.api.sh/billboard/v1/chart?name='
+                    + chart + '&limit=10',
                     headers={'x-api-key': key}
                 )
 
                 from urllib.request import urlopen
+
                 with urlopen(req, timeout=20) as response:
                     data = json.loads(response.read())
 
-                Handler._billboard_cache = (time.time(), data)
+                caches[chart] = (time.time(), data)
+                Handler._music_chart_caches = caches
+
                 return self.json(data)
 
             except Exception as e:
                 print("Billboard error:", str(e), flush=True)
                 return self.json({'error': 'Chart temporarily unavailable'}, 503)
+
                 
 
 
