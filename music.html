@@ -125,8 +125,20 @@ footer a{color:#16c79a}
 <article class="card">
 <div class="flag">🌍</div>
 <h2>Afrobeats Top 10</h2>
-<p>Explore the Afrobeats sound taking over the world.</p>
-<a class="btn" href="https://www.billboard.com/charts/" target="_blank" rel="noopener noreferrer">Explore Charts →</a>
+<p>Source: Billboard U.S. Afrobeats Songs</p>
+
+<div id="billboard-afrobeats-list">
+Loading Afrobeats charts...
+</div>
+
+<p id="billboard-afrobeats-date"></p>
+
+<a class="btn"
+href="https://www.billboard.com/charts/billboard-u-s-afrobeats-songs/"
+target="_blank"
+rel="noopener noreferrer">
+Explore More Charts →
+</a>
 </article>
 
 <article class="card">
@@ -347,5 +359,81 @@ if (song.image) image.src = song.image;
   }
 })();
 </script>
+
+<script>
+(async function () {
+  const list = document.getElementById('billboard-afrobeats-list');
+  const date = document.getElementById('billboard-afrobeats-date');
+
+  if (!list || !date) return;
+
+  try {
+    const response = await fetch('/api/afrobeats');
+    if (!response.ok) throw new Error('Unavailable');
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.entries)) {
+      throw new Error('Invalid chart');
+    }
+
+    list.replaceChildren();
+
+    data.entries.slice(0, 10).forEach(song => {
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e5edf0;';
+
+      const rank = document.createElement('strong');
+      rank.textContent = song.rank;
+      rank.style.minWidth = '24px';
+
+      const image = document.createElement('img');
+      if (song.image) image.src = song.image;
+      image.alt = '';
+      image.loading = 'lazy';
+      image.style.cssText = 'width:48px;height:48px;border-radius:8px;object-fit:cover;';
+
+      const details = document.createElement('div');
+      details.style.cssText = 'flex:1;min-width:0;overflow-wrap:anywhere;';
+
+      const title = document.createElement('strong');
+      title.textContent = song.title;
+
+      const artist = document.createElement('div');
+      artist.textContent = song.artist;
+      artist.style.cssText = 'font-size:13px;color:#667986;margin-top:4px;';
+
+      const movement = document.createElement('strong');
+
+      movement.textContent = song.is_new
+        ? 'NEW'
+        : song.is_reentry
+        ? 'RE'
+        : song.change > 0
+        ? '↑ ' + song.change
+        : song.change < 0
+        ? '↓ ' + Math.abs(song.change)
+        : '—';
+
+      movement.style.color = song.is_new || song.change > 0
+        ? '#16c79a'
+        : song.change < 0
+        ? '#e53935'
+        : '#667986';
+
+      details.append(title, artist);
+      row.append(rank, image, details, movement);
+      list.appendChild(row);
+    });
+
+    date.textContent = 'Chart week: ' + data.week;
+    date.style.cssText = 'font-size:12px;color:#667986;margin-top:12px;';
+
+  } catch (error) {
+    list.textContent = 'Afrobeats charts temporarily unavailable. Please try again later.';
+  }
+})();
+</script>
+
 </body>
 </html>
