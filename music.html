@@ -302,7 +302,8 @@ document.querySelectorAll(".card").forEach(card => {
       rank.style.minWidth = '22px';
 
       const image = document.createElement('img');
-      if (song.image) image.src = song.image;
+      image.referrerPolicy = 'no-referrer';
+if (song.image) image.src = song.image;
       image.alt = '';
       image.loading = 'lazy';
       image.style.cssText = 'width:48px;height:48px;border-radius:8px;object-fit:cover;';
