@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:01:14.174220+00:00",
+  "updated_at": "2026-12-13T14:05:41.356427+00:00",
   "football": [
     {
       "home": "Preston North End",
@@ -558,9 +558,9 @@
       "away": "Feyenoord Rotterdam",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-      "status": "30'",
+      "status": "34'",
       "state": "in",
-      "score": "2–0",
+      "score": "3–0",
       "date": "2026-12-13T13:30Z",
       "league": "ned.1",
       "league_name": "Eredivisie"
@@ -570,7 +570,7 @@
       "away": "ADO Den Haag",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-      "status": "28'",
+      "status": "32'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-13T13:30Z",
@@ -582,7 +582,7 @@
       "away": "AFC Bournemouth",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "status": "1'",
+      "status": "6'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-13T14:00Z",
@@ -594,9 +594,9 @@
       "away": "Everton",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "6'",
+      "state": "in",
+      "score": "0–0",
       "date": "2026-12-13T14:00Z",
       "league": "eng.1",
       "league_name": "Premier League"
@@ -606,9 +606,9 @@
       "away": "Nottingham Forest",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "status": "Scheduled",
-      "state": "pre",
-      "score": "",
+      "status": "5'",
+      "state": "in",
+      "score": "1–0",
       "date": "2026-12-13T14:00Z",
       "league": "eng.1",
       "league_name": "Premier League"
@@ -618,7 +618,7 @@
       "away": "Torino",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "status": "1'",
+      "status": "6'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-13T14:00Z",
@@ -630,7 +630,7 @@
       "away": "Lille",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "status": "1'",
+      "status": "5'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-13T14:00Z",
@@ -642,7 +642,7 @@
       "away": "Norwich City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-      "status": "1'",
+      "status": "5'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-13T14:00Z",
@@ -952,12 +952,28 @@
   ],
   "news": [
     {
+      "title": "The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOME5McEhFR1V4MUgwMUxjWWt6VHNFZVhKck5fUWZyNmZ2dHhHaWVVcnJvOHJPTUt0Q2VPLU44UmFxaW9TQ1NVTjlreEkzMGFlZUxYaVlQZmxKdEFUT1BCb29GSDdXdjc4M1ZyVWM4MEtoV0M0Wlg0dEZnN0pJcVJOdE5nbXBPTDQ0eUIwcy1nN2YzeEtmelNDWHhIb0JqQWlfUkE5MWZHYWRWNU96dWUtSDVrZDBtQXdEWW00MkxkMm1JMFg1WWRtcFA3UjJnbU5VbnpGb3ZxeWxHMG5lR0xndEc5ZlpOUVhBay1wS0FnX25Kdw?oc=5",
+      "source": "The Guardian",
+      "date": "Sun, 13 Dec 2026 14:00",
+      "published_at": "2026-12-13T14:00:00+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Arsenal transfer news: Real Madrid star Vinicius Jr off the table as club draw up eight-man January shortlist of forward targets - Paper Talk | Football News - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUm1Ibldra0lkZlo2MVJEU0wxNHAxZWFXaTVPZU5BRGNTRnJ3TFc2aGs0UFBUa3RKM3YydVRVLWRDMlZwUkNac0lxMUhHUnhSTG1kLVhZTnJvU3N2bzVmQTFXYng2UFF6SFdydVF2bjNHSGNOdFVFT2xjZ3dZekpSdDdJX0xWeTRVYVFUUG15SUlsMGdOLWhHc0JCQm9PTXRYVE9zZGRpWlp2czd1eXFGRFJlTDJiYTZHcHQ5MVdrdzRLSi1xUzZJMDlud2JSZ1ZZVXdOQ2tXNzRSTFEwR1BMUlZkNzIwQ1JCMlozNUtzN1BlNnhoWVgzN2p0NWdlNThoZXhyQjdIZ05QS1JwMFR2TWJJbTVwdFJOVUlkd3MtSTZxRFFEZG5GOEd3?oc=5",
       "source": "Sky Sports",
       "date": "Sun, 13 Dec 2026 13:56",
       "published_at": "2026-12-13T13:56:53+00:00",
       "category": "World"
+    },
+    {
+      "title": "“You need to focus”: Anthony Joshua opens up on what ex Nicole Osbourne told him as he chose his boxing c - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPSmhPcllLX1llQVV5RUZLYVdwT0o4eGhGZHNaeV9uSExRZUtLMTdEc3JxbGVueS1CTmwzWGxOQUxtcHZkcEp2VkN0a2N3dEZXY25aMDdFTkpKRnJubmF3ZmlkX2oxcWFQUGx5eUc0dHFCaXNrYm1WSU5fV0dWZVNXclU4cFRYUk1RUTZQNFFaR1kzY2d1dUdVRGtyQkRablBvcWwzNDJVLWxkZDFEdU1QVnZ6azg3aHhQaTB5ZTJLMlpqenh5aWRTN1JtN2VhQ2pTWFJITUhQWlNQb2g4WWJqNzAzY081UFpoY05pbVB1VjBSUHBZTVZJblNHN29pX1VKdDg4dzdGVjRodGgyWE9vSXJrWEpQWnZ6WTZZbjlWX0o0M1o1Y1R6WlUySlNobmJZUUhfNWZ3UkR5bVczbmhDci1ndkhpY2RINWhzYWQya1hnZG_SAdgCQVVfeXFMUERpTG9TRUsxWjZQeHJ3eVRWb1RMQ2k4UzRPYzZMM2ZhSldJclZYcFpWSE1ndEw3WTZCSWJKNEZKekhjeW81ak5BbHJoaGZVYmFJemxYNXl5anRXOUsxSUUtT2hyV1prcWtzNUN4OFp2ellKdzlWMmlWaEZsYVRzRHFqVWprQy1lUWx4VFZsLTRxQmQxMWJMVTNDUklkMU5GWExzWndheV9kSEpSY3F1Y1hrbDdDSUFrLUp6ei13S1o3QkFGZXFFTWpZRnR5X2RDeTkwendFOEhNWVhueThTT0ptU3FvclloMWM3R2gxNm0yZFM2eHQ5MGVVZUd2UjZxNHVlOWdSbEFGU3BzWW1EU0VXVEhrVzdTcTZWbW02VmdOUDVGX3N2S3diU1BDME1xdkZMY1ZEbDM2VkNBYnpPRjJ4Rk1KU2VBeGlKZnJXRTd3SFZXRDhFZ2g?oc=5",
+      "source": "The Times of India",
+      "date": "Sun, 13 Dec 2026 13:54",
+      "published_at": "2026-12-13T13:54:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "Team News: McInnes Names Cup Final XI - Rangers Football Club",
@@ -992,12 +1008,36 @@
       "category": "Football"
     },
     {
+      "title": "Champions League at 72 editions: why Europe's elite competition captivates the world - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoR0lzc0tsSE1wci1ON242cG41RngzV3RyY21mU2QzcUFNcm96YnpoTFh3MHlLRHo3YVcza0lGOF9LMWY1VXF2R1pyTVQ0ZFU?oc=5",
+      "source": "懂球帝",
+      "date": "Sun, 13 Dec 2026 13:35",
+      "published_at": "2026-12-13T13:35:00+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "G20: Tinubu’s US visit can position Nigeria for foreign investments – Economist - Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmQ4dVNtWFJPS2tmYjZQZjBDUV9MdVNoeFhsVjBqOGc2YUkwQW1zd0UwUE1Fc1dFTnFneXVOYzJYaWRTeFpMQ2pkTWpDNjRZeFM2OUE0MHhDTDN3YjFTeWlsWVFDN0FPdWlCcF9feDlha0tHMTZYbnE4aWxmZ2ctQS1qbXVFZGh5UXZodnlRMzNoX1dNQkV2azFPbEI1SW9WcFJzMkxsY3NneW5DaTBuaXRzVTNpTkExRVFfQzI4ZGFwOGM1V3lmenYtZmExUQ?oc=5",
+      "source": "Premium Times Nigeria",
+      "date": "Sun, 13 Dec 2026 13:33",
+      "published_at": "2026-12-13T13:33:45+00:00",
+      "category": "Nigeria"
+    },
+    {
       "title": "Latest news from the Middle East. Israel: Lapid says, ‘The plight of the Palestinians in Gaza is a human tragedy’. Three oil tankers ablaze in the Strait of Hormuz - Il Sole 24 ORE",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQT09GTEoxM0dzV0tMZnlhLWFMbnY4RjhCUHl1dnBPTjI1TGpDZkdlc2lGMmZ4bHBxYldKWkZ0blZYU3pybXNYeUM0ekQ5NFNyUWZwWDlFSkdHaFBwTUlNbkRoN2N5X3hjM0J4YVQweXVkQ002STlVWWxlWWdpUGpEdFNqeG1lSWhIUXpQa29rdUpWVDRuVndOeGZJYjFqMFVFWFk3cXppbGl1eS1VSElXbzlzRnJOZnlaZlFPWEl1anNPTlI2V1o0SFlCWkpRd09yaTNHQzVNNkJYaHV2elB6SHA4amRqZ29icjFFcjg4LTdhX2NtNjFHWmxaSQ?oc=5",
       "source": "Il Sole 24 ORE",
-      "date": "Sun, 13 Dec 2026 13:27",
-      "published_at": "2026-12-13T13:27:03+00:00",
+      "date": "Sun, 13 Dec 2026 13:31",
+      "published_at": "2026-12-13T13:31:03+00:00",
       "category": "Middle East"
+    },
+    {
+      "title": "Garrick Higgo’s unexpected PGA Championship penalty: How arriving late for his scheduled tee time at Aron - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNN2tQUG9RTG92T2ZzQ2RHWlg2cDlZSHFyWE9tSFRSU1ZVaFA4Q2lGbU42QWw3Ujg1SnFQX0lMbGNlVFJTYVNva3g4bUFoSjIxUXVpY19nMFAwMWdsekRyQ1l4b2VHWjBZZlRwWEw0a2R6ZzNIbTVDWEpvZjM3TVUzTWNoaHpxVGJSUDIxOTBOTVVHeWZ3Wkw2eHdvM0E4b1dDV29vVnJIT3ZFQ0xIT2UwbnBrUVFDdm5LWnRQVlJpbmhqUEM2WXM5Q1JOY05obTJrTHVjVWcyXzFONTE2VjVfTzBXaUV0TlE3N2oyRmYwM2M4aG1fS1VKTTFxZXhLbXBMUlliYlAtRDZCcG9UOG54MTIwckY1dC11VkhxOGdFM1A0aXNKVXpEZXVoSTBOcVdKVGtyVVIyYTk4TXI2cWFfdXhSa3NGTzAxR1BoNlA0aHNjXzEtQnNnSGZGWmVpSWpqd3kyYnk0bjR0LTV3WDB1TXR3cDVXM3AzLUgtY0xGRHMzclpweWlMc2FGUzR5TWsxS2fSAZcDQVVfeXFMTXJsNWhqUTY1QlZZb2FSN1oyWURzTlRjLUpOQnF6enVNNS0zemJhaXhtcHpwTE1tZDQ1NWE1Y21FcHI2cFdPc3BXSGNPM0JVY2hCRFg0alhlbHhGZ1hmOFFrT3AySjg4LUhjcHpYTWFrNDdFVEJIZl83TEZZUTVpWHpaYko5ZVdtQW9rVjJ3RXBhd1JUaDNXaWtueTdWcmE0NU5WXzJCQXlLbndDVVctamJjcnBrV2dPd2F0MzVmOTdObk5qS3dWeWM1T0VOaHp2bTBYRm5pVUM4bTJ3SHVDSGdneEcwN2NwX1hQNHp0eDl5eHVlb3NCam1waktxTlNtUmh5Z3hOc3NaWDcyVHJIWXczVm01c1l2WDY3SVhtTGpPaGpGRWhiX3VCQ1dGNTA1aFBCMmE3QnIzdVVGUTdxeGQ5b0h1WWhYOTdWajRsaTZkX2lQVjIxOUpBc0pXQ1FJYU5kMUsxQ3dtLTlsd0FlVjZnSXFWcURMM0RFWFZtbE5EdlNRb21leENFcUxuVVBnYXJZMUpNTEE?oc=5",
+      "source": "The Times of India",
+      "date": "Sun, 13 Dec 2026 13:30",
+      "published_at": "2026-12-13T13:30:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says - Reuters",
@@ -1048,14 +1088,6 @@
       "category": "Nigeria"
     },
     {
-      "title": "Middle East and north Africa - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mUXo4RzBTYnBSblRjT0IyTFFSSWE0b2ZyQlR6RHVPMGdMd1dHTDhYTGxsXzQ4MERJUTNsV2c1YzVxQnA1VFBEc0VlYmgtcDBzSFUtZ1JZWQ?oc=5",
-      "source": "The Guardian",
-      "date": "Sun, 13 Dec 2026 12:47",
-      "published_at": "2026-12-13T12:47:20+00:00",
-      "category": "Africa"
-    },
-    {
       "title": "Rushine De Reuck named 2025/26 NBC Defender of the Season in Tanzania - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3QjBZcjQ1STE2TFhqQ0IyU3ZtMjB3a3h1T1gtZmpUdkNIVldveUgwREJHMFN2UUREYTJoSDBvaTN6aUVfWmVEUkdRYzgybE1fbUE?oc=5",
       "source": "懂球帝",
@@ -1080,19 +1112,19 @@
       "category": "Business"
     },
     {
-      "title": "Sunderland vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to stream and watch - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaGJQRlZ1d2YtOVBSUGtIUGh4TVp2akVLcFZOVnNCU2haeG8tZmpJWldNc0x0Z0VQaHNtUDd3aFhtSEs0YnE0dmpSQ0EwUHY4dU1DdkxZYTk0UEJPQ2NtRmZrWXJhRGNxNU5TZGoxTWc1X0M1YUdHdGd4aHhzNXpzQUxCelVYMGo5YlhLek8xUXhtTHlHeURTanp4a3pxTDZKaXozTFUxS251SVdlWVlCWmw3UGdUdFBTMzhwdkwyNFFpMnVJTEl1Zm5BZkFBQlVaZnZ5REJwaG1VTWtiUHhkdDltYzBaUFQ0Y1ZPSE42UXN1Z2U2Rzk3czd5bEZiVG9IeHc?oc=5",
-      "source": "Sky Sports",
-      "date": "Sun, 13 Dec 2026 12:36",
-      "published_at": "2026-12-13T12:36:10+00:00",
-      "category": "Football"
-    },
-    {
       "title": "Brighton vs Everton LIVE! Premier League score updates, news, prediction, line-ups and how to stream - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3Z2RGtqRi1lcEt4dzZSN2ZSN0JYcEhNblQxUWZvUzZKMnVpdndXS0RyTDE2VF9tbEZmS0Vwc3d1bkxSQXFuanBEYnNka1VDZVNxa2lRM1F0Y3Y4bzM4TE1MZWVnVlV5dlpHQ3VMYjFQcXFxV0RsdzRZUVBuelNRZjFkVHo2TmFHQThLNlprVktsUzRTTHFZSWNXY244c1BnWXhaci1CMkJteG5uVkd5bHBWRVNJWU52VkZId1RnQlI5MkVneHJfNFVkVHE0c2F3Vy1uVFBUME9icWZlUlFaTGhZUWo?oc=5",
       "source": "Sky Sports",
       "date": "Sun, 13 Dec 2026 12:33",
       "published_at": "2026-12-13T12:33:01+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "Sunderland vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to stream and watch - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaGJQRlZ1d2YtOVBSUGtIUGh4TVp2akVLcFZOVnNCU2haeG8tZmpJWldNc0x0Z0VQaHNtUDd3aFhtSEs0YnE0dmpSQ0EwUHY4dU1DdkxZYTk0UEJPQ2NtRmZrWXJhRGNxNU5TZGoxTWc1X0M1YUdHdGd4aHhzNXpzQUxCelVYMGo5YlhLek8xUXhtTHlHeURTanp4a3pxTDZKaXozTFUxS251SVdlWVlCWmw3UGdUdFBTMzhwdkwyNFFpMnVJTEl1Zm5BZkFBQlVaZnZ5REJwaG1VTWtiUHhkdDltYzBaUFQ0Y1ZPSE42UXN1Z2U2Rzk3czd5bEZiVG9IeHc?oc=5",
+      "source": "Sky Sports",
+      "date": "Sun, 13 Dec 2026 12:30",
+      "published_at": "2026-12-13T12:30:52+00:00",
       "category": "Football"
     },
     {
@@ -1102,38 +1134,6 @@
       "date": "Sun, 13 Dec 2026 12:29",
       "published_at": "2026-12-13T12:29:26+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Netanyahu takes to the streets after losing power - bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMXhleTBPSEE4VVJiMmNEVWtYTnlXTHB3UExmclpvSXktWHEtZHRLTUszQmIydUNoRkc4ZHY2WVpsZVBnd2JjWTk5OTJtY2ROT1FuQVJOMzhTblJTWDNEcDFLMy1uMzhscFgtenF4bnRzYWU3U09DU1o1TG5fNzBOaFJWNlpCZw?oc=5",
-      "source": "bdglobaltimes.com",
-      "date": "Sun, 13 Dec 2026 12:28",
-      "published_at": "2026-12-13T12:28:56+00:00",
-      "category": "Politics"
-    },
-    {
-      "title": "Israel + Middle East and north Africa - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zM2JzdHZvMGxQU2t4R2Z4bEhuTTVoVTZSTFFudGlzVV9KZXBUZTlMSmh6RVFoV24yaDN4MnpjakhLYjNCRjRUd09OM29lV2hNSTFkWUtOUUJTWGR1YWNPdA?oc=5",
-      "source": "The Guardian",
-      "date": "Sun, 13 Dec 2026 12:24",
-      "published_at": "2026-12-13T12:24:25+00:00",
-      "category": "Middle East"
-    },
-    {
-      "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
-      "source": "Sky Sports",
-      "date": "Sun, 13 Dec 2026 12:10",
-      "published_at": "2026-12-13T12:10:16+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "‘Justice is a complex issue’: Asian communities grapple with response to killing of Jacky Jie Cai Liang - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXJxb09OMUVhRGNxYVNTX01rS0dyckFGNDJENE9JSEZVUGhZVFp6Vk84b01IX19kMVczajdJSGJ5eTl2U3JoOEhISXB4dkM0ZGFVWWxzT1pKbnZMbERXaF91T2pfaVVKTEpJekdacmZ2TTBnMTI4ZW9EWnB0MWJDZTZFZUwyRzk5di1TbzNXY1dzNUlY?oc=5",
-      "source": "The Guardian",
-      "date": "Sun, 13 Dec 2026 12:02",
-      "published_at": "2026-12-13T12:02:00+00:00",
-      "category": "Asia"
     },
     {
       "title": "Official match breaks to see Champions League action with packages from £100 - The Sun",
@@ -1168,28 +1168,20 @@
       "category": "Football"
     },
     {
-      "title": "Laporta says Champions League is Barcelona's only unfinished business this season - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CVjlYbk53SU5YZFp5ai1QWWZSRmpLaGF1Y0ZXM0pONFZXODhaRjM2ZHdmS0UxRlVxQ2JSdFZWY0R5MmtCS1NXM3ZvcW5zemM?oc=5",
-      "source": "懂球帝",
-      "date": "Sun, 13 Dec 2026 11:50",
-      "published_at": "2026-12-13T11:50:00+00:00",
+      "title": "Kimi Antonelli sparks controversy after appearing at Meloni's Atreju festival through video message - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQNGVxSlJqVnM2Yml5RXVhRG5YbWFib0ZTOGlpQkhmUFlOVnR2RXRSQjFNY3lHU1ZYUGZlOGMta29ZX2l4LXNNQUFFLVl6aHFFdXB0Sk5qUHFvWlFXRmxDcXZKNzNZYVpiT2VkYUN4Rml3UXp6Ul9RSXk2bXRGeXNLZG0tcUNrTzdpbHYyUWtQbm51Ui0wUUMyWER3Q0QtbzBrV1dacUdrOGhQVlgwZlUtMHRmYXJYOXNBbG9NSmdLRE4xaVlxVEdBeTc5N0wwNW1hcFprMFJCZDRKb2hMZEp0eDdxamZMdFk0UTRYaFNiOE5EclFEb1dUSVEyaWR1RTVBZVNhM3pQZ0NESDJqNWFtaVJoZmJNcU3SAZwCQVVfeXFMT1VWMG1QaVJMejFsb2FNLUYydWpiWFJDaUdtdVlKcmxPU21qa2ZjUXUwMl9XZnBDM3JubEFhdUNZcGJpVUlTLUJRVmplN3lCNU5SSVQxMWt5a05udUxQb19NS1pjckF2Y204MldVcnBfcHc1b1VBT09DeVd1WlhZcTFudVFjemJiUzAzdS02MVFlTmQ0eWZxUkx5d2dLVWNnM01DZVhwWFpXNHV6OFZoRUFXUWhHN0hsNVBRQzNKSS0walNkV0FSZk55b3NRcS1RQVp1Ty1zaDdrMThXZFp2Rjh2WWIwV1B1ZDcxeExqU0VCNmZ5SVRmeDNheDM2MDRNbGxKWHVkM0xURzF2a0NVOGlfZkhoZnd0SWxLMUM?oc=5",
+      "source": "The Times of India",
+      "date": "Sun, 13 Dec 2026 11:58",
+      "published_at": "2026-12-13T11:58:00+00:00",
+      "category": "Sports"
+    },
+    {
+      "title": "Relive the FIFA U-17 World Cup 2025 final between Portugal and Austria - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTl2MGdVclFPSGgweU5yRWR5NUtBdTU2QXJ2UEZXZ3l3X0ZHczhTTDhCY1YzeVRJbk5YMnpSY29wcGJ5c3h2NDBtYjhKZFBvZkxNZmN2VnhKRkxSQmRBOXc3aUR5VV8tUGltZ1hSR0xaUXdnY2J0V2VJV24tMlE5d0VvYXZ2YzJMV0FYQ1QzZXJtQWczdGt6cGZzZk4yRTYxYndpMXVqakYtYzZoMUtqelZ3MnJQRGZxZlJr?oc=5",
+      "source": "DAZN",
+      "date": "Sun, 13 Dec 2026 11:30",
+      "published_at": "2026-12-13T11:30:00+00:00",
       "category": "Football"
-    },
-    {
-      "title": "Cathay brings flat beds to short-haul Asia - Travelling for Business",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHl6cUlQZ3BiWks4Z1hBWXVmZjRhTmI0MkVmdFc2cjk2czZYTkY4MHR5UG5FZlB4Y1YxYnVIRVNXU1k3elB1Q0g0M1lTZFhhUjFDY1c3cmtRcDBkM3JVSW5lRHN6eVFVMk1lb213a21fajFfRVMwUl9Rd3p4UXVUSS1B?oc=5",
-      "source": "Travelling for Business",
-      "date": "Sun, 13 Dec 2026 11:33",
-      "published_at": "2026-12-13T11:33:30+00:00",
-      "category": "Asia"
-    },
-    {
-      "title": "From University Correspondent to Newspaper Editor: The Journalism Journey of Rezaul Karim Lotus - Daily Sun",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2JWWGlnUmoyNW9FczhpX2dHMWFaeFdjVnM0U3NkS01nR0NRNlQ3ZU5GQzUwVFh1eDdmQnEwcDl2SlF2TW9MNDViZG9wTTg4azNoeDNIN20yOGRPMGxaeXNJa1FDX1M4R09qV1ZpQVFKMjNFQUQtaWhDQ0dKcVJod0JKcUo5QjFzSkotcXVjc2oyWE51RUVyUUFySnowUHk5TlJyUTY5NnNsYjNuZklfQ3FEZmFBQnIyNlBaWC1wS1M1LWRybXJZeWFqWndDWTZm?oc=5",
-      "source": "Daily Sun",
-      "date": "Sun, 13 Dec 2026 11:21",
-      "published_at": "2026-12-13T11:21:46+00:00",
-      "category": "Politics"
     },
     {
       "title": "Laporta lays down the gauntlet: 'We want to win the Champions League at any cost' - Goal.com",
@@ -1208,28 +1200,12 @@
       "category": "Europe"
     },
     {
-      "title": "From the Liberal Order to the Democratic Order - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTNGbk9LZTZxZHhOOGV2UFJ2QXVLTkFuaGUxQ21mdGtJNkpjYnZsMXliODUxNFlfWV93YVBWNWRsS2t2eXItZjJMWFB0U3lMdUNnek5qSGhLQjRVcmlSeW1LT1dlQjhkTTJrcWlwN0pkN1NTY0N0WVdadE5tZHNZVnlBRTNWX1lNdUNVd0YyZkNPclFtUU13eThqRkZsWjd2UzNRaFE3TDlGRUQ3SFE?oc=5",
-      "source": "Atalayar",
-      "date": "Sun, 13 Dec 2026 11:15",
-      "published_at": "2026-12-13T11:15:00+00:00",
-      "category": "Politics"
-    },
-    {
       "title": "UEFA Women's Champions League knockout phase draw: Where is it, when is it, who is involved? - UEFA.com",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbEQyRHRMdWVEMUFUdU5CMHBoSmpuMjViRVQzUFItNnI4YU9rbFFDRTlMNXlIa0NZS3QwVE9tb19Va1l4Z0k1OHpCeDJpOUNDR2VhLVR0SXBCZWk4dDdvRGlsOFFQYk43OGdjM3RBajg3Y0tBb1dzVHl3aXBZMHgtbzI3akRaMGlIdl9tYTZfRC1jUFpyM1Nna2Y1dkpaVFBBa1lZSU13dkJ4aE5wNG1hTktKYS04cGlQTjNEekVRNmhsUzRBNWhzS2JDUFZkeU9GQ2dnS3J6eW9PR1h4?oc=5",
       "source": "UEFA.com",
       "date": "Sun, 13 Dec 2026 11:09",
       "published_at": "2026-12-13T11:09:51+00:00",
       "category": "Football"
-    },
-    {
-      "title": "Ayew double lifts Sheffield United past Burnley 3-0 · SNA - Sport News Africa",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWRaaTZnaFozUVdzTk8wVl9GRV94VW5BczBfV1UzT2ZhNFp1ZUR0cEFrSno5bnpNZTVvVVJOS25VdnltbDFfWjRNOW9DOG00SUktQmp5TEpNRDhIdnpwM2cwMHpVNzZsVmhBQTEtX1d0NFgxdUhrNllJU3M0VmdoYnM3Sm1sdVp5b1Vua0Zjd1ZRODB6eVp4ZkU0Y0l0YUl1dHdUYw?oc=5",
-      "source": "Sport News Africa",
-      "date": "Sun, 13 Dec 2026 11:09",
-      "published_at": "2026-12-13T11:09:43+00:00",
-      "category": "Africa"
     },
     {
       "title": "Press association urges new Israel PM to restore Gaza access - Al Arabiya English",
@@ -1246,6 +1222,14 @@
       "date": "Sun, 13 Dec 2026 11:07",
       "published_at": "2026-12-13T11:07:29+00:00",
       "category": "World"
+    },
+    {
+      "title": "Lewis Hamilton refuses to follow Max Verstappen and Fernando Alonso into other racing categories despite - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOekZudWtZV3hvMW4zT09OSm4taWtjUHA0SlBtN0YwdmkzN281V1ZvdzdGV0FHeElPX29vZkZpNnlaVUN0Vk1pZmhHeDYtRWZRellMVlQwS2pjbnNzUGh6Z2tXTU5kbVpDdGU5b1J1aTY0X25rbmgzNGJFRVhtbWVMdEVCT1pyY0w5MFNDSXlrVEJrWEM0eXVJWHVHSHBJbDdsLXRkakRCN29OV1VESnAwc3lpUHQ4bHZ0c2hPdGNxVmdHeUhkaFEzNW91ZUJWS3pXNnhMd1FKRXFHN2piSGZUUXhRYXpaLVpuYnFzS0x2cHE3czNSYzlfRzlYSGFlNnNobHRsalNVelFyekRIdXFPbzM4RTBWRTRGTFR2RFdjbVA2QjYtMXQ0eExyMERkU2V5dl9CTXAyQ0lsWnEzTE1NdkxJZUM2bkYtekVFa3pWRG7SAdYCQVVfeXFMT2FqSnJOc1QyaVJlNTktV1R2MzBfX0pRZkpZY3Uyb1kxczNhNkhHb2lDRGdRczBka0dCVUg5SHd3Y3FxNks3MmFNZjB6X3BpTGtrN0wtZ3lTVHl0TV9sMHFndG96LXcyZXBySldScjdmM3BPSHZLZjFDR0ZzZ25zLWI2RDgzNWpYVzZKVHhZSkNnODU2aEpzakF5ODdSVndVVkFYZHltaDZCZ2RxVkFHUFh5ZlhGUEFvZDVjQUF6NTJlb1VVQTNJUmg2NEF3VVBCZHprRDMyVEk5YTd1X0gxWlJaV0RDN3h1SUdDd2pTaERYeUVONjF5eVJhQlluN1ZrM3JyQld2VC1BQnRNaXh4WUs4N2ZpVi1mOFRIQVF4YzZKNnduUG9nU0VmcGhkM19jcktxcUVSdlMwY1NsMkJlcEtmTFREeDFzTzdQU0RQQW96TG03NVRn?oc=5",
+      "source": "The Times of India",
+      "date": "Sun, 13 Dec 2026 11:07",
+      "published_at": "2026-12-13T11:07:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe - The New York Times",
@@ -1273,7 +1257,7 @@
     },
     {
       "title": "Courteney Cox, 62, ditches her signature style after sharing regrets about getting fillers - Daily Express US",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdUdxQ3B1RVFwM1NNQS1lTVlWSC1mYjVDM3N6aFpRRVA0alFNRjY2U3pxWUZzNXc5SzB0SWRQSUduNzJIZjhyU0U2aXMxVGVNclFubVZJQ3FNTmJrMW1OeHRyTjY5OU14czZBQVRLcFJhc2stWmNLdFU5YzBud2wwalpBWnB4akUzaEJXUWdrUVRtS0U0M1JLUWpueUpwZ9IBnwFBVV95cUxPQk1OSFFtMHNMTm9LcmNwQXhJRUwyMFduSXJrem9PaXNiNHd6OTNaVGowMDlKZTNDNDd4UTBIRV9fOFUzb05HenVndURHWTRxWkQ4OG53Q3BwY0dFZkpoZDFhZzVaR29WUVBMSlFFSy0yU2luRy1McEkwalRsQjNQNzVfMF9rRnpPQVpSd1VwYXNFMGczT0prMThPNkpiT0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQk1OSFFtMHNMTm9LcmNwQXhJRUwyMFduSXJrem9PaXNiNHd6OTNaVGowMDlKZTNDNDd4UTBIRV9fOFUzb05HenVndURHWTRxWkQ4OG53Q3BwY0dFZkpoZDFhZzVaR29WUVBMSlFFSy0yU2luRy1McEkwalRsQjNQNzVfMF9rRnpPQVpSd1VwYXNFMGczT0prMThPNkpiT0XSAZ8BQVVfeXFMT0JNTkhRbTBzTE5vS3JjcEF4SUVMMjBXbklya3pvT2lzYjR3ejkzWlRqMDA5SmUzQzQ3eFEwSEVfXzhVM29OR3p1Z3VER1k0cVpEODhud0NwcGNHRWZKaGQxYWc1WkdvVlFQTEpRRUstMlNpbkctTHBJMGpUbEIzUDc1XzBfa0Z6T0FaUndVcGFzRTBnM09KazE4TzZKYk9F?oc=5",
       "source": "Daily Express US",
       "date": "Sun, 13 Dec 2026 11:00",
       "published_at": "2026-12-13T11:00:00+00:00",
@@ -1296,28 +1280,20 @@
       "category": "Business"
     },
     {
-      "title": "Why have Liverpool not kicked on under Andoni Iraola after Manchester United thrashing in November? - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xoMVZHUnlDN19JWHU4T0E4ODFvRWtRQVN3bXNtVGhUdkxSbXZ6TW1GTXprV0JRWVB1cGRUbTFjRkZfdU40dlFIVVZ6T0dDUnVucU1kaEVjSTF1a0hUYWcyYWszRTk2RjlQd09YTFFOejA5UVRhREFsY1FNc2NBeno2bEhxZGUzNFF1eFlxb01yRlVNWE8tMDQ5QlpKajg1ak0yY1A5Wk8xeGdMejlDSi1FcHBrN2dCSklTRENla19HcE1OeDNXQXloa0EyY3J2V1laTjdtcVlrRm1ZRGw3MA?oc=5",
-      "source": "Sky Sports",
-      "date": "Sun, 13 Dec 2026 10:54",
-      "published_at": "2026-12-13T10:54:26+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Makinde’s Warning: Nigeria Cannot Afford Another Armed Experiment ‎ - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2VlMXp2UU44c21lTWEwSFJ0V1lfdFBVRGNLcWlVaDFFZ3JEeDVmVndkaXl5aG9zZmp2NkFXQlFxRW1fWWk3MHFmUmhaMzBBc210NUhYQkFvUlczemxmb3VOdENFWmxLcF9vdDBOc2VZbTFfV3JRMU1UdHY2VEhtck9JNW1kQTliREtwdTladF9uNXNHT1RR0gGWAUFVX3lxTE9HdE5rOGNDQTdIUHVmbDNqU2g3eUl3V1JwbXhKWGY4a2o5UjFQME90SlByN0hNdXc3WGg3aEVybWt5NnFNVjlXVjEtUUI2LVpzWGZVOXVZX291MEIwRVFueGMwU3Q4bkFmMlRyOWpuNG1xTWI1eG1vLVFPRmpYbDhvdG80YlhFc0J5M2JmUUFZTUpzQTlFUQ?oc=5",
-      "source": "Modern Ghana",
-      "date": "Sun, 13 Dec 2026 10:52",
-      "published_at": "2026-12-13T10:52:00+00:00",
-      "category": "Nigeria"
-    },
-    {
       "title": "Putin’s plan to become Europe’s overlord and disband Nato - The Telegraph",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnJYN0lMM2swcV9wYjJ1bFRUZDhJd0l4R2lFc0xzS2pySnFDRUVaUEh0WTRmc3JJN3ozMFNEdkZsendYSGNwT2dELVEzd1kyOWVCSFNUXzBHM0wxNzIyODIxNFhRSEIyb1FYaXJsc0VnbGkwWEx1b041TzRMWGVWcUdDeXRnWkVLbU1lOVhFaF9ybnd6T1phTl9kRFAyZU9yeUxQQVl6YnR3UQ?oc=5",
       "source": "The Telegraph",
       "date": "Sun, 13 Dec 2026 10:52",
       "published_at": "2026-12-13T10:52:00+00:00",
       "category": "Europe"
+    },
+    {
+      "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
+      "source": "Sky Sports",
+      "date": "Sun, 13 Dec 2026 10:50",
+      "published_at": "2026-12-13T10:50:11+00:00",
+      "category": "Football"
     },
     {
       "title": "Is Washington applying different nuclear standards in the Middle East? - Middle East Monitor",
@@ -1352,20 +1328,20 @@
       "category": "Football"
     },
     {
-      "title": "Asia's weekly TOP10 crypto news: Malaysia Launches National Blockchain Policy, SGX Plans Asia's First Regulated Prediction Market, Hong Kong Weighs Crypto Tax Exemption for Family Offices and Top10 Ne - Substack",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRTNBOF9wVU9HdU5RQXBWWGwwTDEza2JiWTM0ZEVlbGM2OGVaUW9pcDZyMEVOY1dqZDBtZ2phWVFldDlzYjR1bER0SGdTWFBSWUxkdk9yazVoWkZ0aU1VRHhnOTVYWWxhNkMtTWF0d2s1ZnAzTEJoT2RaUGZNTGs?oc=5",
-      "source": "Substack",
-      "date": "Sun, 13 Dec 2026 10:30",
-      "published_at": "2026-12-13T10:30:26+00:00",
-      "category": "Asia"
-    },
-    {
       "title": "PSG stand between Mamelodi Sundowns and African football history - BeSoccer Livescore",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFaMGNvbl9xbHdHbE5rWTJIdDZZRzExS0s3M0FpQlZONTNfbjhtV1RpQW1INGpPWXZPckl5NGI5NGgwYXBJR0JlanJ4amVqaTlORTJNYjhWODBBVlhXZEIxdElmTElCN3Y1Zkh6dWdleThDelhQMDgtLVFSN3VhcTZuZFFBVHhOVHRrR2hVN2ZlcGx3WW9PWkhjRklTY1QxeUt3?oc=5",
       "source": "BeSoccer Livescore",
       "date": "Sun, 13 Dec 2026 10:30",
       "published_at": "2026-12-13T10:30:01+00:00",
       "category": "Football"
+    },
+    {
+      "title": "Germany plans big munitions buy, including Israeli rockets - JNS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjlYb2Q4NkduWUdSMnJKc0NrQ2ZqR0xQTWpPQTNnQ19EbVYyRkU3cktoX3BReEFzaU5fYUcxZlU0ZVhDc3FDVTBWOTVIQWFOaFJ3a3NwblF5YnZnTXhtaTI3MFlpMF9DOXBGTVQza2IzajR3ZnJjVlBVUHczUnQtRlZmYWhjS1hjeWdyMlNQbVBKZEo0aHViX3Bn?oc=5",
+      "source": "JNS",
+      "date": "Sun, 13 Dec 2026 10:12",
+      "published_at": "2026-12-13T10:12:13+00:00",
+      "category": "Germany"
     },
     {
       "title": "G20 2026: In search of new drivers of global economic growth - CGTN",
@@ -1376,6 +1352,14 @@
       "category": "Business"
     },
     {
+      "title": "Why some Jews are considering leaving leaving Germany | DW News - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQkVuRFFaWTNYT3UxWmtLZTBUOTZLM20tZEdZdTdXdVZhZFBVcU1fNHRXSTZaeUNyWm56c2RQaTFJMlBua0RZODcxcWVOemNfUEJhRDdWVzdlWTFEWFHSAVxBVV95cUxOb2NFZW16TE5fU0pVb2J2eUxzcFpLTmZOby12VVFBT0MwMmExMHhoelBPaUdoSFphN2tZRDF1TDJRLWg2NzVpc0xUaDRxdVpBUVBZeEhsTlJaX0RnWg?oc=5",
+      "source": "Modern Ghana",
+      "date": "Sun, 13 Dec 2026 10:10",
+      "published_at": "2026-12-13T10:10:00+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "Al-Taddamon transfers: signings and departures by window | All Football - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50dFFXeGx4ZU11YVVydGtTUFVVeW9yX3Z4QTBtV0N5VU05LUxOanRRQ2pzSlZyWXFxMVdjd3RlUmZmOVVqWU81bXJiVTZUel9Wc19zUzFmS1BfV1Z3Rmlv?oc=5",
       "source": "懂球帝",
@@ -1384,12 +1368,20 @@
       "category": "Football"
     },
     {
-      "title": "Can the Austrian School Save the World? - freebeacon.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93cTB0WHdqSWJaQzhxXzJra3hwMHhlZk9LMjNSWFZKTktxRnRNMW92dVNOYkt6enZaZ2dMUHRScGtGaDRVend6eGVxZEFzbTJ2M1dFelpyWHVtdnhHLVlJSHVJMG1UZzdmUHU2ODlrZEFKSUtzSFd6RWNB?oc=5",
-      "source": "freebeacon.com",
-      "date": "Sun, 13 Dec 2026 10:04",
-      "published_at": "2026-12-13T10:04:12+00:00",
-      "category": "Politics"
+      "title": "King Charles urged to make painful decision over Prince Harry and William feud - Daily Express US",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczRvWUJtZlk1TGZ2WEVYZnFZX0ZWaGtCTnRYZ3o0QjZiNmU3NU0zanZsZjZYQ3RGT0tkV2FKSjBGVnFmemN0SG43SjRiY1QtZEZjQWhtTnR0dDlmNGpqUnBKRDlnUUgtakdIQVBRd3BXU2FnUGloZFpIMllwNFEwUm9lRktoUGxrNG5JbUdseGZtZ01aam41Y3VydzZSQktu0gGgAUFVX3lxTFBzNG9ZQm1mWTVMZnZYRVhmcVlfRlZoa0JOdFhnejRCNmI2ZTc1TTNqdmxmNlhDdEZPS2RXYUpKMEZWcWZ6Y3RIbjdKNGJjVC1kRmNBaG1OdHR0OWY0ampScEpEOWdRSC1qR0hBUFF3cFdTYWdQaWhkWkgyWXA0UTBSb2VGS2hQbGs0bkltR2x4Zm1nTVpqbjVjdXJ3NlJCS24?oc=5",
+      "source": "Daily Express US",
+      "date": "Sun, 13 Dec 2026 10:00",
+      "published_at": "2026-12-13T10:00:00+00:00",
+      "category": "Entertainment"
+    },
+    {
+      "title": "Sunday Supplement: How crucial will January's transfer window be for Manchester United? - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHBZOVVhNXMxUldpZ0FiN0ppejlJNTVEaWh6OVZ4ZmIzaDdoSk83UW9mdmFlRjU3eTZ4aFRfZGxlaG5qRzQzUXY1bmFfMjRUVWNPSzlBWWQtWFlQRHFUcFozS2pZY2hqZ1F0YmtjV0EwRGM5Ty1sYWxMWTVhMkVoT1AtNEZ2YXRGaHI5WHhyUVR4eTlJanExRGxBaUlmd201X1I1N0trQm5lam9Fb0Y1ODVyaW5aRng2aVV1NFhKUGJER3lJTG9PX200NVI4VHM?oc=5",
+      "source": "Sky Sports",
+      "date": "Sun, 13 Dec 2026 09:54",
+      "published_at": "2026-12-13T09:54:15+00:00",
+      "category": "Football"
     },
     {
       "title": "Fagbemi Says Tinubu Underestimated Nigeria’s Economic Challenges Before Assuming Office - Arise News",
@@ -1398,14 +1390,6 @@
       "date": "Sun, 13 Dec 2026 09:33",
       "published_at": "2026-12-13T09:33:58+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Highlights: Rangers Against Thistle Women - Rangers Football Club",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0bGdpbXVOb2JtTHVleWxsNVF5WUoyNkJzZVBJcXFUZWNFQmNrUmw0RGxSMmc4SXg1eWlQT0ZVU3RtTzRMend2Mlc0SGNXNU04UklfZjFXVFp0SjRYRHBGNzBldldKbVpqakNjeGR1U0dOcjNZOGliMWVPVQ?oc=5",
-      "source": "Rangers Football Club",
-      "date": "Sun, 13 Dec 2026 09:33",
-      "published_at": "2026-12-13T09:33:07+00:00",
-      "category": "Football"
     },
     {
       "title": "Gallery: Gers Defeat Thistle By Four - Rangers Football Club",
@@ -1424,22 +1408,6 @@
       "category": "Football"
     },
     {
-      "title": "Allianz Commercial names Mandy Wang as Asia head of business operations, operations delivery, transformation and governance lead - InsuranceAsia News",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORHpLOUtZSXBDNExKV3Z5X1g0SE1yWXlva21PMlRhZExMOS1PTXBIU21fNWM4WDB0c2hKRVEwREJPeUdCWDRpZmVTa2M5UExJQlF4VWROQjdXNjZGcU5DeDRLSlRCcS1DY2ZWODFNdGx3NmxjTlR1ektaQ1hNY1FUYzByQWRoZWdWamlneU95R3d1RlJreG5OczlVS1I3ZjlMUENxRmRmdXMxN2plSmNjMmFkX1VJaWUzVVEyRVFEcEItbXpnV0JTRmlEZGlGNEdoTmhHX1JDLVQzZUVLbmRnbWg4eC1nb01HTHhSVndR?oc=5",
-      "source": "InsuranceAsia News",
-      "date": "Sun, 13 Dec 2026 09:19",
-      "published_at": "2026-12-13T09:19:39+00:00",
-      "category": "Asia"
-    },
-    {
-      "title": "Who Is Kiran Mani? OpenAI's Asia-Pacific Head Quits Within 6 Months - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFhVUVQzbHQ2U1pzVHZSQS1jMTgtY1gyZUJDQ25PSUFxb0EwdENwdDBZNUZlTE0weHh2bzBieW04WFdTVGVjMXh4ZnNJV3o2M1dvMjhTbFB0TF9hREFsWUZVUkhYNzJOTFBEb0taYVk5X3NwNF9oYVBoUk9UazhJSlZaRkdmSlVwbWp5Q2tabzdCWnZRNUM3bzR5bGFTUGZSR0dtMHJtZXhuMlRv0gG0AUFVX3lxTE9JXzh3UVhLM1gwa3l0Rm0xMzZQQXJWUEdOTjlXRWhiSU9SZjhLRHk5Zk03dWhjOHdSMlRKMHVGVTRvX2thUGpCWXlDSS1QLV9aX3N1cGFqckdyOG5oamUwRTJPaHZ0U3JlTnN5U2RRczBMUnpQMW8zbV9NWjFlZm01VVZBT1c0V2ZNZDkzZnU0ZnhQMjBUM2w4akxBakh4UF9URmFqcXJ1XzFaWldCSVk5UjdJcg?oc=5",
-      "source": "NDTV",
-      "date": "Sun, 13 Dec 2026 09:17",
-      "published_at": "2026-12-13T09:17:10+00:00",
-      "category": "Asia"
-    },
-    {
       "title": "Nigeria reassures international community over immigration security breach - Africanews",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmJ3Yy1QLUJsbnI4SWVvRlpvZ0tlOEREYUVsQTlLTkQ5LVJDOGxEMTQ5WDFLZ1dlSk5mbXh2VzJZc0FWYjlneEtyS0FuYVR1X28yVzlzOHdMRUs1U3ZpZzAyRnV3WTdDN3hSZEZEQjZpV3VOTG1NaDN5bFdWOWVXbkZWS3ZERlVFTktnSmxyMEZUeXRoZmF3cVVtcTRlTzM2NVNnRnlvUlNRSV94U2J3VjQwTdIBuAFBVV95cUxOMzlLb0JBNWlucE90aXVDaVZ3RWRJMVljU2dTVG5oRVVGcWNia2tHUmVSZzFCenFKODFCMTg4c3pJeG9wYkFBNjRxUjFQOHVVazllVTBQdGRPWHl1V05neWlfem1LRmZTVHdaWVIzdzR3aDRsLWpqX21BYzFMZ1V6cTRBN2ZzYTFQU005TFNkSTRPbHdVdHhzbjR1ZUtyTWRaQWxlanphZzktcHZaRHNDNFhHelB5WjF6?oc=5",
       "source": "Africanews",
@@ -1454,14 +1422,6 @@
       "date": "Sun, 13 Dec 2026 09:00",
       "published_at": "2026-12-13T09:00:13+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "AFCON 2027 qualifiers table and standings (12 groups) · SNA - Sport News Africa",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dd1Y0WS1tRzUyenJiZmNRQ0pqOE1EWlZ0YzNIakd4cnN5UjVBRGs1SEJfZGJjRTk0Mlp4eEc2bEhuUmJvZWZzWVNLaHZVTmwxUGxWU0R6WjlTd0FTN3VZOHd4dXFiODY2bl9VNWowcmZETkZkY0pZ?oc=5",
-      "source": "Sport News Africa",
-      "date": "Sun, 13 Dec 2026 09:00",
-      "published_at": "2026-12-13T09:00:00+00:00",
-      "category": "Africa"
     },
     {
       "title": "Europe is betting €10B on space autonomy and its lunar ambitions - Euronews",
@@ -1486,14 +1446,6 @@
       "date": "Sun, 13 Dec 2026 08:42",
       "published_at": "2026-12-13T08:42:00+00:00",
       "category": "Football"
-    },
-    {
-      "title": "Italy and Iran, the diplomacy of civilizations: when culture and archaeology reach beyond politics - Tehran Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemtMSjdhNXVtMWxrckxSRlpkTjAzWlpLQzVQZlR6UkpmejNnY3UyVWRuLTNDbkJQMGl1dUpwOXI4d2lUdjhsNmtIRnRjaElKMGMxSnkzSFBqTEM3ajNZcmI1RzgxVDB6UWthZXBQNlYwQnJtYzV4dm4wenFnMVQyQ3hjYkRXeU51d0VySUYtNEZUTFdkTTgzMzE1c2dVYzg?oc=5",
-      "source": "Tehran Times",
-      "date": "Sun, 13 Dec 2026 08:40",
-      "published_at": "2026-12-13T08:40:51+00:00",
-      "category": "Politics"
     },
     {
       "title": "Eisenkot orders Gaza ‘assassination policy’ to continue: Report | Middle East News - Yeni Safak English",
@@ -1536,6 +1488,14 @@
       "category": "Africa"
     },
     {
+      "title": "Mikel Arteta just paid Jose Mourinho the ultimate compliment - LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYy0zYkJ3VWMzS3NsblpKT2xXeS15dEhCZXZMeEZmaTUwWkhzVmdtOFZSR3pFakpJX3R2aFlhb1dJZ2hya2FQQzdRcy0weEcwY25QdmwxeHZ6b3VZdUZGVmJBa2F3OHFRY21YQWNCa3pzOF9rQjJpa2lOWkZoUGYxM0pSd2pROHRWdXBrOW50alZJMjZ3bS1WakcySW1fakxfWUoxZFptRlBpdmRUTWJqdmc4bFo1SGQwWkRSaWtQNjFtamM?oc=5",
+      "source": "LiveScore",
+      "date": "Sun, 13 Dec 2026 08:07",
+      "published_at": "2026-12-13T08:07:51+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Premier League Forum: Are Liverpool wasting a golden opportunity this season? Are Brentford the second-best team in London? - The Athletic - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYmNVTUJURkRzTzd1ZkJtc3dlTEZYQ2tqQURsa2ZRYUxfNWVtR3UtT1p2OHZGTjBvNi1ObFU4OGF0S1NyNUNCa29mR0Ruek9xR2UzZVNFb1B5a2l6d04tQVlGTXhMSlloeExqQnFkcnFyVzVmc25sMC1Rckk3b05uWEFiMU9QUGhlTEhnMGJPYldaclZwc2V1SnpNcG8wekJfeGJ3ZllZMGswS3B4X2RUOGJXNTRjM0psbUZNRDdLWHpYSkxSMG1tT0RLWFJ1aUxPRHNfc1lNelAxNFhkOHFwWWpmY2Rad1E?oc=5",
       "source": "The New York Times",
@@ -1568,12 +1528,28 @@
       "category": "World"
     },
     {
+      "title": "Demonstrations against far-right AfD across Germany - Ghana Business News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjBqNGd2MXY5RHhFdS1TSldtS2tQUG54c2JsNTU0U0pNeVBweGxDY1NSdnFsNU1lR2YzeWg4WEkyMUx0alZsU0VRYzE2VzNPZTdmc19XajVCNUVuQWdoYVZlQlJ1REN2bFRJREJuSnJJa25ndzZTV3pueTlyb3pfOE9mUF9VRWo4aDYtRmpzblJEQ1NDVlgwTHN0RDhydw?oc=5",
+      "source": "Ghana Business News",
+      "date": "Sun, 13 Dec 2026 07:42",
+      "published_at": "2026-12-13T07:42:19+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "Jurassic wonder marks 25 years as a Unesco World Heritage Site - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YQTRXbUJwUUZvYlpyb2xMc1AwUk5KWEZobU5ZVVJkUzBaTS1qSTZPbHdvd3dEV0NscE4yTll2RkNubVd5MFVEUU4waURwNXEya0J3dUs3TmxVVEU?oc=5",
       "source": "BBC",
       "date": "Sun, 13 Dec 2026 07:28",
       "published_at": "2026-12-13T07:28:11+00:00",
       "category": "World"
+    },
+    {
+      "title": "Presidential candidate for Angola's MPLA rallies supporters ahead of 2027 election - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1VRRUFOOGgwa21lNzZEc2JteTZwV0JGUGF4MDUwOElsbi11ZWVEYzFDTUZaQk51WXVKUFVvNnRLb2xmaTM2U0xCemp6aFpOWms3ZXNuS2Nuc1dZVUQzaXRTMjV3SWZpMXBCamU1VlJMQVQ3c05JM0ZwanZOZFlwQkZoWUtaV2VKZGxfZHdzamNFMTVrRXNSLVZmcjA0Qko4aEtVZmcxcXh3LWRfVXZidlEyWU1sSHhmZVdad9IBwgFBVV95cUxQV0V3ck14VVluM2t3RHAzclhSSHRwTkJUU2JBQ0hlR01taGtaZ1VHZEZOZkxGc3VxejBySFh4alVEWGZQYTV2LVk2YVJhbzctUG1qSmlWYjk1S3huZldpZzczTXk0Y2ZYZ182ajhNODJVd1JsSTNiQl84bzU1d2M2UHBkRFdMS1AyRUVHZXdkOV9zV0xpY09IZ0JCWUFCWjV0SW5vV2I4VjZRTEZOZklnRTlFYWg0SnNNVDg3a0JYNk90QQ?oc=5",
+      "source": "Africanews",
+      "date": "Sun, 13 Dec 2026 07:27",
+      "published_at": "2026-12-13T07:27:17+00:00",
+      "category": "Africa"
     },
     {
       "title": "Pharma industry expands footprint in Latin America, Africa - The Daily Star",
@@ -1590,6 +1566,22 @@
       "date": "Sun, 13 Dec 2026 07:20",
       "published_at": "2026-12-13T07:20:00+00:00",
       "category": "Business"
+    },
+    {
+      "title": "The gilded republic: America's democracy is paying the price of oligarchic politics - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV25MSW9mQlh3OWt3N1UwV3RzTFJTbklfS3BaMVUyVnkzS0lEcFJtTEFEdkZ3SXFMREpZZWdMeUlFVVdHMnJwc3hQTTlzRk1UM1VycTVrdVZ0T3huUXptZGUtcklNUkQ3V2kxOVRvdjJubk50Q2xIam02RkxsdVBoeDFyZVhLQ1Q4ZGNXNV9UOGp4RkUxMnc0dFowWV85X21WMExQQkFVekpsN1VOSXZQUGRmUGx4UWczM3VseXg1eHd2aWxIaGEyc9IBzgFBVV95cUxON2tfR0pfMGZWOFVGaWJzS3EzLTZPN3lQcXZEVi1CbEdKbWZXZDU3NWVHaEU4M0ZOV2NOOG9rU3BRYk5ESWlxNzVmLTRJS1VrMFkzQ3ZiS2labHRYV2JhRVBGVG45NUlfSUI0SUVycjFlMl9YZzZfckZzeHJJUmY4Tk0zaUhUSWhfc2hwYzdpQnoyZ19jNXJPa1JRU0tuYUk3X1RmUUhrQXdfb25rMmRFUnZQZ0NISk5BM0dZYWhGWlV2MG4xNmJXR3pjcHdwdw?oc=5",
+      "source": "Firstpost",
+      "date": "Sun, 13 Dec 2026 07:19",
+      "published_at": "2026-12-13T07:19:26+00:00",
+      "category": "America"
+    },
+    {
+      "title": "Sports Minister Participates in ICA International Half Marathon - Ceylon Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGJsMGVDaDhJdjZUZmFzeXY2YlFDbjRRTzFHZUFNSzYzMzdJRUFBMmF2NnhNQnFKdW9Ec2h4SmtMcFp5Slkwby05eGJ3UFdtcVlaRFdCTHdpNVFnQUxvRFhBZ3RQa0RJVTJidHVmV3EyX1g0bWVhQW9kY2ZLbEo4bDE1TS1nOXhkbTBOZkV4S05aWm52dXh1bGFXN282Y05HS1UzV25obThySVdxNXpfNXQyRTFtWUgxZEE?oc=5",
+      "source": "Ceylon Daily News",
+      "date": "Sun, 13 Dec 2026 07:14",
+      "published_at": "2026-12-13T07:14:41+00:00",
+      "category": "Sports"
     },
     {
       "title": "What we know about the Serbia factory explosion - Sky News",
@@ -1632,6 +1624,14 @@
       "category": "Football"
     },
     {
+      "title": "Why have Liverpool not kicked on under Andoni Iraola after Manchester United thrashing in November? - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xoMVZHUnlDN19JWHU4T0E4ODFvRWtRQVN3bXNtVGhUdkxSbXZ6TW1GTXprV0JRWVB1cGRUbTFjRkZfdU40dlFIVVZ6T0dDUnVucU1kaEVjSTF1a0hUYWcyYWszRTk2RjlQd09YTFFOejA5UVRhREFsY1FNc2NBeno2bEhxZGUzNFF1eFlxb01yRlVNWE8tMDQ5QlpKajg1ak0yY1A5Wk8xeGdMejlDSi1FcHBrN2dCSklTRENla19HcE1OeDNXQXloa0EyY3J2V1laTjdtcVlrRm1ZRGw3MA?oc=5",
+      "source": "Sky Sports",
+      "date": "Sun, 13 Dec 2026 06:24",
+      "published_at": "2026-12-13T06:24:22+00:00",
+      "category": "Football"
+    },
+    {
       "title": "We visited the giant AI data centers reshaping America's energy map - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2JGWXRaaHVzd2kweUF6OWJjTDZKb1VWMWNDSDJhN1lOeUN1RExKT2N4N19XNEdxdTVpV3U4YXhtd0ZMT3R5Ym0wRUlyMURISUNaWWtiLURNbGR2TzFYN2JOOFYtb0hFcXMyUzFTdTB1emV0OGtFdjFJbFJBNnY2djI3R3ZyZVhyQXpfV0FhLU9GQkpOQUE?oc=5",
       "source": "Business Insider",
@@ -1646,14 +1646,6 @@
       "date": "Sun, 13 Dec 2026 06:07",
       "published_at": "2026-12-13T06:07:00+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Birds or drones? Dangerous politics on the India-Bangladesh border - Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3JKODEwRXFJT2ZLb3RWWkJ3UWxSR0pTVWc5ZXJxVmJleWlDNWppYXE1cnlCei0zMkZISU9OdlFGN0VCeFZQOUlxWjRzbGE5TGh6X3A0NUM2T3JTYklLZFlJaFAzNkpicWgybWVVYlhHVzBaWEN1OG9EcS1sbGU2MzJ0QkdhMHhYVnhWckJucjRmbmp1dURTX3d4b3U?oc=5",
-      "source": "Asia Times",
-      "date": "Sun, 13 Dec 2026 06:05",
-      "published_at": "2026-12-13T06:05:59+00:00",
-      "category": "Asia"
     },
     {
       "title": "South Africa’s poorest pupils still learning under asbestos roofs - Al Jazeera",
@@ -1686,14 +1678,6 @@
       "date": "Sun, 13 Dec 2026 05:33",
       "published_at": "2026-12-13T05:33:03+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "German football and the far right: ‘If we see that flag again, we’ll shoot you’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXMwTVRsekM5REFaZ1dzcFpVeXJRaEs1M2J6bVMwcXRTdFA0TzYweDBkckl0ZkZkWUd2Nl9Ca3BLUVRqTU9ndGdSVVdkZmlnRjZYX0tZRTlzYk5vNTMtVHhzS2VhcDhEUzM1Yk9TSUJJMmtGRXJDd2dxQ0cxR3czWFZKQ1JQQ0tFMjh2QUNJanBrdDdvUVU1NkxVVHNhOUJQdkRCYU9CS2s2dUZidWNKZWZHYndqdHhyN0JzU3lBTHBPcU1YQVE?oc=5",
-      "source": "The New York Times",
-      "date": "Sun, 13 Dec 2026 05:10",
-      "published_at": "2026-12-13T05:10:56+00:00",
-      "category": "Football"
     },
     {
       "title": "Coventry vs Aston Villa – Match preview and team news - Yahoo Sports",
@@ -1760,14 +1744,6 @@
       "category": "Football"
     },
     {
-      "title": "From Tidal Flats to the “Special Zone Within a Special Zone”: Shenzhen’s Qianhai Grows into a Model of Regional Cooperation - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdlZwNUcyWDhZMGlCeVRJRk9ORnZ1dWpQeTFCZkdkR21aS09BbUFpX1BxbmhDLVBVZGFiOWFmMUNWSFQtWUZhZG4tcXFuM0NMNG0zRVFoNXRZbFZoZE1vczZSY2YtNU5pSGJDck5oTEhQd2lEc1ZlZUlFZ0xvaXpyYXVXOVJ0X0VVQUpNYThBaUd5RThOTVhoQndjaVRuNU9MMGJXbVBYWDZGR1ljZURzV1lFcU5YNXZOa0xucTE3RnQwU0RjUUJlempLem1TSmM4UHBmMEJCVFZ5U1hyUmc?oc=5",
-      "source": "Asia News Network",
-      "date": "Sun, 13 Dec 2026 02:13",
-      "published_at": "2026-12-13T02:13:55+00:00",
-      "category": "Asia"
-    },
-    {
       "title": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT2xzM3I5SnBJM3pxV3BZblhIakJ4dlRVWUhCWmVXYzBaUjh1b2trd3NtVzRuTzhPQTNwOWFzdk1kemJQbGlVbWpQOC1zaVI1V0ctZG44Qng3SzIyM1ZRSDZHNGZwQktNcDVDN1NNc1hhb0JQdDVQQTZ6a2hwRnJxaGowTUI4azZaNlBGUE1ENC1OdWgyakVmNkpPYkhvUHAtdFdTLXFHZHpYX0Z3dG84ZmhvQkZnUFd3VndhekJrTzRBdnh0R0ZxQ0tKbGJwZW9fekh3ZXdJcUhZVURGT1ZsX3M5WVZvZzFvd2c?oc=5",
       "source": "Sky Sports",
@@ -1784,12 +1760,12 @@
       "category": "America"
     },
     {
-      "title": "Writers' picks: Dream Champions League ties - Manchester United Website",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUklPcnJicFpVRFIzaHRQVEpGR2NNTlNDdldWM2diVTJsM25TMzFaMkRIMzF3eFc2NWNKQzVJU1FoRFNtNHFZT0FhbXJiX0tMQTU0LUVXYWQtZU1SdDhJU0wza2RORl9YWWhzODBOWHNwdFVmYjdnVnZsTU95MWdlWHBkNVo4RThwQVo4?oc=5",
-      "source": "Manchester United Website",
-      "date": "Sun, 13 Dec 2026 00:55",
-      "published_at": "2026-12-13T00:55:17+00:00",
-      "category": "Football"
+      "title": "From sporting glory to a $5.53 million business loss: Andre Agassi's startup pursued a $2.7 million AI-po - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRWh2QnFjTUpybkR6MEswaEQ1Qkhwd3NVY0ZuR1d1cXVXcmgxd05SaGRNRkR2WjhyUExMLVVzMDl5ajNyQUN1NDFVSmx5S3dqSDBpWlNNN3pUaEpDTVZCVlJqZWZLVWU2TlQ5YnU5QkMzUkVWRDQ3WDIwM0lPZWNJSXBLTDNzTGt3dldzX3FSNV9QSnBUZDdHZWR0TFpTRkRjcXI2MjlhUkVoeEJGVmtLbFRMcW9OamFHeEJUTDZxZDdpUEVjTHc2UllyQ1llaFpQblRtTXJHQlZJM2JjOW5qc3d6NkRlR1l3SFhKdmR3YkZSYklkektFTzRuZTI3NWFMVmJBOTVnX1duY1RXNmd1MlBQSkxwdVl1UkFINnphM1ItMHVJbVI5dE1Jc9IBsAJBVV95cUxNU0Ztb1l0bkladWtYTGt0N0NIc1hpdk5MblFleUZmN1hUSWxlSFFyekNnWXdsRHE2dk9NQjZuRENneXByUzZRRDNUNUJqalZKZ1poNjNSd192Q1RVV1dQbkRTd2NhOXdSWnJkelhpbmxJRU5GejdUaXBLT19VM3NVYjlwWWREbDBDZDA1X1ZXZlZoN29meWZBbzZQbk1mV3ByemlhbGNwNG44RGZuWjdxQjltTTQyMUs0LTB1cjYyVWhIQ0wtamRscGdfSVh3RUQ5ZFprYnA0Yy13VVRzbU1pR2x5bXk0NlBxTkFweFJpeEgzbm42dFRwQXRjQi1WU2gwdHN6SEJTbVdGcGpkOFVKcUUtSzB5YmtZVHdvU2FsUlV5cDNCR0xHUXZHdHJ4R1l4?oc=5",
+      "source": "The Times of India",
+      "date": "Sun, 13 Dec 2026 00:32",
+      "published_at": "2026-12-13T00:32:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "Protests in Israel, Yemen Claims Operations, Iran Downs US Drone — Middle East News Roundup - Palestine Chronicle",
@@ -1798,14 +1774,6 @@
       "date": "Sun, 13 Dec 2026 00:20",
       "published_at": "2026-12-13T00:20:26+00:00",
       "category": "Middle East"
-    },
-    {
-      "title": "China, US working together vital to worldwide governance - China Daily Global Edition",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTNGOUlIRDQ4X1BrZWhTbUlCU3MwREktRldGTW9Sb0l3YjJLdk1fU18zdElJWGFGelB1WkpHSGdJOWpWdTZ5Wk5SZllfbkpPd2tKLXpMcHhrQk5hRXgtQzQwS0JtMHpNUUJyTklaX29VUHFodXl2ejBMZWVIZUlmNi1B?oc=5",
-      "source": "China Daily Global Edition",
-      "date": "Sun, 13 Dec 2026 00:19",
-      "published_at": "2026-12-13T00:19:28+00:00",
-      "category": "Politics"
     },
     {
       "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit - NBC News",
@@ -1832,6 +1800,14 @@
       "category": "World"
     },
     {
+      "title": "David Beckham's £750 million fortune and Mathieu Flamini's reported £10 billion wealth spark fresh Manche - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQMkRISGJ4bVhySWx3dUZLS3VITnUyWDJpSEUwaFRXalpNRXFTMGpiZjg2b29xenljVjU1aEswUk4wS2xPSHVQVS1HOTlfU1ZITkJ6dU5JbjJpdG1hNUwyamN5NlNLbzJCdF9zT2tIbjUycEYtTkpNaUM3bmFiTTJsTW1sVi1DeVR6VGpXR04tYWpINklxRG4xZndLTU1palh4X0JOZUlBbDlzSEZVTkJja3htX25PUWxjLWpzcGtzLXdfSXNQWkt0QTNCYXhUamc4eExTRThsbHdkdHhvZE1UN0gzNnJMVnJ1SnhoQWZtWEZ3enkxXy1rWHo1NkVBaUpZN2NPYlhfa1EwckpvS1pVd195ZHEzZVgwckg1a2tVTWw3OU9uNThPYVFzQS11UXVpc2JvTkNqSHAyTjZiRWVaN2xQOEgyOUhReUHSAcoCQVVfeXFMUDJESEhieG1Ycklsd3VGS0t1SE51MlgyaUhFMGhUV2paTUVxUzBqYmY4Nm9vcXp5Y1Y1NWhLMFJOMEtsT0h1UFUtRzk5X1NWSE5CenVOSW4yaXRtYTVMMmpjeTZTS28yQnRfc09rSG41MnBGLU5KTWlDN25hYk0ybE1tbFYtQ3lUelRqV0dOLWFqSDZJcURuMWZ3S01NaWpYeF9CTmVJQWw5c0hGVU5CY2t4bV9uT1FsYy1qc3Brcy13X0lzUFpLdEEzQmF4VGpnOHhMU0U4bGx3ZHR4b2RNVDdIMzZyTFZydUp4aEFmbVhGd3p5MV8ta1h6NTZFQWlKWTdjT2JYX2tRMHJKb0taVXdfeWRxM2VYMHJINWtrVU1sNzlPbjU4T2FRc0EtdVF1aXNib05DakhwMk42YkVlWjdsUDhIMjlIUXlB?oc=5",
+      "source": "The Times of India",
+      "date": "Sat, 12 Dec 2026 23:38",
+      "published_at": "2026-12-12T23:38:00+00:00",
+      "category": "Sports"
+    },
+    {
       "title": "Man Utd target Hall transfer as Raum move blocked - Paper Round - TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPOGd6TWRmd1E0UHpmR0s2ei1WNUxjdzBkZll1NkpUelNEU2hIODcxRU1raWNuX0ZVbkxDVHVBbTJxZDBzU25aR1BzYVRKR3pTalkyeXZQMXdKYWlSQW5ENUlnTTZuZl80M1BDaW5NMmtSNUlYbzJMa01vWHdwN3o0T0VDY0ZGRkRGd0dHclZXX0xNeTdQR1JpQzNhYXdKbXZnR0dBRDdmRHZUYWg2RmN2NmlwWjNYRHZTajh1MXhNT2dRTWlOTUJ2aGViV0pxOFhLWkZTUE9pazVLS0ZHNzV4eS1ud29PeEV6QTJCeF96ODY3dVNnTWhXbzFPSVFoWmRRTGhfVVZCcnVVc3N4bHVMYVVlQTMzOXhJclR2TFZfVmxzUjdqMGs2d19BU2RPd2N2dkNwc3N1Rmg1SXczb0hyUU40OHN1Sk1YWGthaFFVRXRaanJvZW5sQ2luQmRHaDdlZ1MxUFVESV9LUFJCckE?oc=5",
       "source": "TNT Sports",
@@ -1848,12 +1824,28 @@
       "category": "Football"
     },
     {
+      "title": "Tens of thousands rally against far-right AfD across Germany - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0FCQlFnc2dDbEg3SVd0dElkN0g1TVRYaFJjNUZwZFFRVnItSGFTNlNsdGFqNnBJMTV1cEJuTjl5TkQ4blBaU0JweUR0TUk5N2ltRDdKd1pKU3lfdlZ1LWpKR00tM2I0THJCY2tNb09UclNwQzE5cXhqOVd5LWdwc0lsTjFjNUUtV1BGQ2xSazVUcWRneUxsbk9Sd1JXWVdBZjRzatIBqgFBVV95cUxNamxhcnUzaG5XVmJHdG9YdHl5dEhSOFNoeUZfblUxWk5Pa1hINTE5czBXYnVWMlpDdHBlNnVodWNtNkhYWHZkMEYzSWtBMDhfOWxYdUhScUxEeU1Jam5fWVBxV2lvWGhyUU9vWkpaWHFMOFo2RV9sSzFXdThnMmNqYm5wUncxNWpHU1l6dmVDODRVMjBWSjg1Nm52Z29rdmU0MkZPaHNxV2ZWdw?oc=5",
+      "source": "Al Jazeera",
+      "date": "Sat, 12 Dec 2026 23:03",
+      "published_at": "2026-12-12T23:03:01+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "When is the Champions League draw? - Manchester United Website",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2NZMk5RSURpcmlaZ2Y3ME1SWHk4UVhEaXFGWklhS2ZiWW9uMWZxakY0ZHV3WWtPMENFdTNpRGRRWmFVV25selFmcnBmZFpKSWYtbG40dUV5eEo4YVpnVEo5NHg2WXRkeC1YUVM5S0Vib3JLXzVZZHFsS2V2bENqVDI4V0tncDNqLWVaVTRn?oc=5",
       "source": "Manchester United Website",
       "date": "Sat, 12 Dec 2026 22:53",
       "published_at": "2026-12-12T22:53:52+00:00",
       "category": "Football"
+    },
+    {
+      "title": "Stellar panel of sailing talent to inspire at 2027 SheSails Breakfast - Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOG1qZlRtOG4wVDBCaXpTMkdLa0prV1VQaFBHTmM0N2lrXzQ2VmV0SjlzdmczY0ItMkRJb0dzVFdaVklqLTRsSGZjeFVTNDhmOXV2cFNQSml1cDdVWGFybWF1cE1McXd1aW5jN2NYdVFqZmtfRF9yQi1sb05wY0NQMDZzMTloVG5XMkxHT0dSREp1S28?oc=5",
+      "source": "Sail-World.com",
+      "date": "Sat, 12 Dec 2026 22:53",
+      "published_at": "2026-12-12T22:53:00+00:00",
+      "category": "Sports"
     },
     {
       "title": "Prince Harry's reconciliation hopes dismissed as 'white noise' by King Charles' courtiers - Daily Express US",
@@ -1872,20 +1864,20 @@
       "category": "Middle East"
     },
     {
+      "title": "Germany news: Anti-AfD protests draw tens of thousands of participants nationwide - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEV4TmZWZWVod2tVSTF3THhzdm1QTXM2bnB6ME9TcGUwTHdZbUpRV29vZk1jX0MyUXlKVjJ4ckxuQkNzZk92TF93elU5UGJCNlZXX3hiczQzYkp3TE1DTlJlYktGMlprUEhJU1JkazlfcUVpTmxNZEFUemJJTWpSbVNvM0dFQWpIN0tzV2JKdmJoZw?oc=5",
+      "source": "DW.com",
+      "date": "Sat, 12 Dec 2026 21:41",
+      "published_at": "2026-12-12T21:41:59+00:00",
+      "category": "Germany"
+    },
+    {
       "title": "CINO RICCI: 1934–2026 - Louis Vuitton 38th America’s Cup",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15c2JYVlU2czZlZzI3d2VNX05wd1d6RTZLTHpId05rWkhTc0dGUEJlMmI1N1IwVEtPNHRtbFRyN2htS003bFo0XzJzUXRZaW8tVlF5YW9tZ0FBRkJGUU1CeHh4ajFpOHNf?oc=5",
       "source": "Louis Vuitton 38th America’s Cup",
       "date": "Sat, 12 Dec 2026 21:29",
       "published_at": "2026-12-12T21:29:00+00:00",
       "category": "America"
-    },
-    {
-      "title": "Opinion | Trump’s Big Move in Central Asia - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWUFlNMXo2cEdsM3ByYXhieG9iNXBZbndmeWgxQXMyNVNCWkFQTnpvMElDRGw0MHBfVjkyc3gyQjA4azkzUWxzanFVVko5YlJ2aVRWclo5OUxNWjQwMVZzdkJiQ1h3VnEtbUNCVFZadEVNSEpzRVNz?oc=5",
-      "source": "WSJ",
-      "date": "Sat, 12 Dec 2026 21:10",
-      "published_at": "2026-12-12T21:10:00+00:00",
-      "category": "Asia"
     },
     {
       "title": "Britney Spears appears to take a subtle dig at Justin Timberlake after Netflix documentary - Daily Express US",
@@ -1909,6 +1901,14 @@
       "source": "Africa Top Sports",
       "date": "Sat, 12 Dec 2026 20:39",
       "published_at": "2026-12-12T20:39:51+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "African champions Mamelodi Sundowns make history with FIFA Challenger Cup triumph - CAFOnline.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT05sSUtvZ1dzTVZHeTNuSTZsbHRPdmhPS2pfcGhIbzVZVVBuWHZxN3hHYVAtTDZ4djNIMEUwemMyYTRaNHFudk85MjdsQzlwMWNRM2RYXzhONnZlSWdPTkxtRkV1Qkl0MWZZRm1nQVVsMklEM3lRQURZV2oxeGhCNlc4ZTlxOU5lZGZveUlqMnZMMVdUdU4tcVhDMThFdkdMdWc4RVdxUnpJMk5lc3pPNzVIMA?oc=5",
+      "source": "CAFOnline.com",
+      "date": "Sat, 12 Dec 2026 20:25",
+      "published_at": "2026-12-12T20:25:46+00:00",
       "category": "Football"
     }
   ],
