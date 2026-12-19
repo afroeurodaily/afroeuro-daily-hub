@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:20:55.017201+00:00",
+  "updated_at": "2026-12-19T19:25:42.677157+00:00",
   "football": [
     {
       "home": "Pyramids FC",
@@ -462,8 +462,8 @@
       "away": "Tottenham Hotspur",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "status": "90'+4'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "2–1",
       "date": "2026-12-19T17:30Z",
       "league": "eng.1",
@@ -474,7 +474,7 @@
       "away": "Villarreal",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "status": "87'",
+      "status": "90'+1'",
       "state": "in",
       "score": "1–3",
       "date": "2026-12-19T17:30Z",
@@ -486,8 +486,8 @@
       "away": "Borussia Dortmund",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "status": "90'",
-      "state": "in",
+      "status": "FT",
+      "state": "post",
       "score": "2–0",
       "date": "2026-12-19T17:30Z",
       "league": "ger.1",
@@ -498,9 +498,9 @@
       "away": "Sparta Rotterdam",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-      "status": "78'",
+      "status": "83'",
       "state": "in",
-      "score": "1–1",
+      "score": "1–2",
       "date": "2026-12-19T17:45Z",
       "league": "ned.1",
       "league_name": "Eredivisie"
@@ -510,7 +510,7 @@
       "away": "Gil Vicente",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-      "status": "55'",
+      "status": "60'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-19T18:00Z",
@@ -522,7 +522,7 @@
       "away": "Horoya",
       "home_logo": "",
       "away_logo": "",
-      "status": "21'",
+      "status": "25'",
       "state": "in",
       "score": "1–0",
       "date": "2026-12-19T19:00Z",
@@ -534,7 +534,7 @@
       "away": "Simba SC",
       "home_logo": "",
       "away_logo": "",
-      "status": "21'",
+      "status": "25'",
       "state": "in",
       "score": "0–0",
       "date": "2026-12-19T19:00Z",
@@ -988,6 +988,14 @@
   ],
   "news": [
     {
+      "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS241RUtrS0FRT0JwSXNvWThreGIwS2xRNGx2M2RseTdnRlJiYkU0dklPNzloZlk2OVhHc3E4NXB4UTB0OFdhUFJ0WGNEZExSN2VrdHZRSkFBalRNYTZxeGtvVWVveDBjUGE4ZFcybXdIQTNRN2R5bXFCampjcTR1Rjk3SENFOWo1SnVZRDhlZlZVcXFNUHdIMXFLOUZvTlJ6WWo5MzdxNDk1R3kxMTdWVkVsY1pDdkwwZzE3SHpRak1NT0UzWEpmcGl0a2I2Z0xvZ0pmS05fQlNpMXRhaWNuZEt6WQ?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 19 Dec 2026 19:24",
+      "published_at": "2026-12-19T19:24:09+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Chelsea - Aston Villa Live - Premier League: Football Scores & Highlights - 21/12/2026 - TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGdwTHhBNm9QVFlHeW12Mm44SjBLZWFyUDZ2MGpHMWhCaUVldVhheE1IRWhkaGtVbzlsRjZjRWhIbTgwZHBjZ0dsSjB1WG83STMwcEhOUlhocGJiSk1kR1JBcDFlVWpZczFlYzlDWUV4UXIzbVlYVUhoMjdHUGpwUEdjN0JNQmJ4QkZWMEdfYWpPSVp3T25yTG1vYUhWQTdQQTFZLWJTNA?oc=5",
       "source": "TNT Sports",
@@ -1034,14 +1042,6 @@
       "date": "Sat, 19 Dec 2026 18:56",
       "published_at": "2026-12-19T18:56:15+00:00",
       "category": "Middle East"
-    },
-    {
-      "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS241RUtrS0FRT0JwSXNvWThreGIwS2xRNGx2M2RseTdnRlJiYkU0dklPNzloZlk2OVhHc3E4NXB4UTB0OFdhUFJ0WGNEZExSN2VrdHZRSkFBalRNYTZxeGtvVWVveDBjUGE4ZFcybXdIQTNRN2R5bXFCampjcTR1Rjk3SENFOWo1SnVZRDhlZlZVcXFNUHdIMXFLOUZvTlJ6WWo5MzdxNDk1R3kxMTdWVkVsY1pDdkwwZzE3SHpRak1NT0UzWEpmcGl0a2I2Z0xvZ0pmS05fQlNpMXRhaWNuZEt6WQ?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 19 Dec 2026 18:54",
-      "published_at": "2026-12-19T18:54:39+00:00",
-      "category": "Football"
     },
     {
       "title": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League - Sky Sports",
@@ -1108,6 +1108,14 @@
       "category": "Football"
     },
     {
+      "title": "Hull City transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEt5MVJXa0ZrZWRROUtnMVdEeUJ5OGJKMjRvX2hIVVRyWHl1TDJnOFpXS0o5eEEwaGtXZ2RMamNEMDZXdUZRMGozeVdVSUpWblpwQkhKQy1ILVM5b2hrZVlTRHVFRnhGY2Z5ck94dkQ3dXFySzRxWUE3dkdqclFjTUQtUW9pNkdrTFZRd2k5UXhQS1hlMksxNVF6czh4dzJXZThDaE5JMmtyOV9aSDZXaDJMMXRtWmF3bzlEZXU5MW1aYjEtN0h1ekJWbzZnSkkxdTRZcw?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 19 Dec 2026 18:07",
+      "published_at": "2026-12-19T18:07:37+00:00",
+      "category": "Football"
+    },
+    {
       "title": "EXCLUSIVE: Arsenal take major step to keep Kai Havertz amid Bayern interest - FootballTransfers.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1hPdzFjS0ZQWWxKYjlJRV9sQnVMLVBkSGl0WFBKZDhoWWItRURFTGFTUmRhTXMzcUxFRDA5QU5sdUVhejFHamVZc2pUM0djZi1YU0FRbXRjYTBtOVI0RUtqOEJBVV85bHlOMUw2ZW9rNzRaOTh5MVJ4QUVOUmpvYzdrTGxJM1BlM1Rib2FiRnNjVnQyWjhDclZyYmFENW9hMDRGNzNzZVRqTUxIbGstWXN6QTR3Q05PTEhNcS10TFBxcHNJYUh5SnpJUkFOSGFZT2w5WFBsZ0ZudG9xdFJ4WUIzTThadw?oc=5",
       "source": "FootballTransfers.com",
@@ -1164,22 +1172,6 @@
       "category": "Football"
     },
     {
-      "title": "Opinion | Europe did what Trump wanted on Ukraine. Now he’s mad? - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUThaTHlLWHk3UDFyU2NuOWZsaXVGQ2RJMEZONEJGRy1Cd29oZmd3aG5YVWtMV2ZEbkhRQVF6YVhlTTd1LVpyR2ZQTEZsb0NCZkVCeF9RYUJyejRKZnRaYXBmejM2TF9qcUwtbEpoVGFzb1REZU1JM3k3S09DR3h4azZ6Z3M2MDd4QTIxNkhOcEVUR0NSdE5YUTBuRm1kUEVVRnpQZ0wwUm45QWYteWNIQkJfTHI?oc=5",
-      "source": "The Washington Post",
-      "date": "Sat, 19 Dec 2026 17:29",
-      "published_at": "2026-12-19T17:29:28+00:00",
-      "category": "Europe"
-    },
-    {
-      "title": "Leeds vs Fulham LIVE! Premier League match updates, news and score - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjB4UjBLV3JDSnpOOTRRQ2tfSnRpQVVtNlRGZEZxc2ROQUlSbjY4NUJhOXRNcEhGUkNpTVhTbTVJU1B2Tk0teGtRM2hjNG10bVFZQ2UtMUlTbkpGV3pYdFQ0T243MVA5b0IxZkV3bko0ajVKelNKY28xam0yb1RzV3B2TmpfVFptX1pVQ2pHdVBsRDY3anFka3VfZkQ5X2t1cnJJeTh0VFY3SWtGNWhVY2N2LXdMVEdVQWc?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 19 Dec 2026 17:27",
-      "published_at": "2026-12-19T17:27:44+00:00",
-      "category": "Football"
-    },
-    {
       "title": "Manchester City 2-1 Hull City | Premier League highlights - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmtKa3pJeE9aelhyVTJtMzVoMjh1dnp5TWxnY0ZweFU5SnMyQTlDNU45RDZNdGdmWE9DaW9JeHZYSXFwbmNRczRJMU9QUkVYcS1SY1VXYTBiSzI2bUZvbDlOeEljMDlZX1dTSEVkUnE0Uy1pQU1mdXNaQXczZ3VseFR3WExEUUxYd29FYTlsMkRhaVNFQmNyVDdkQVFxTGhxamJzeEdqYkE?oc=5",
       "source": "Sky Sports",
@@ -1202,14 +1194,6 @@
       "date": "Sat, 19 Dec 2026 17:22",
       "published_at": "2026-12-19T17:22:40+00:00",
       "category": "Europe"
-    },
-    {
-      "title": "Calvert-Lewin double helps Leeds beat Fulham to extend unbeaten home run - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbngwRWlGbTF2UEJsOVF0SHdIZUhjVjNDTVAyNG1wdXJPRVNCeUdhQnhBTHl0SFNJRGR4RDl0Ync5My1DbVNOVjVsM19fSWFpOUFUbS01VV91WWd6eGVCRU5Na1hQUXFxNzVJaUNFdzVpekRnUU5OUUpacmU3NkxwY25hZDE5TnpNeUIzVUVoai1TV3c?oc=5",
-      "source": "The Guardian",
-      "date": "Sat, 19 Dec 2026 17:17",
-      "published_at": "2026-12-19T17:17:00+00:00",
-      "category": "Football"
     },
     {
       "title": "Bournemouth 1-1 Coventry | Premier League highlights - Sky Sports",
@@ -1268,14 +1252,6 @@
       "category": "Football"
     },
     {
-      "title": "South Africa vs England | First Test Day Three Highlights - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEVjdjdnZ01hOWNZcWw2TDdMYWJDd1daX3poZFBOMmNLMkt5Tkk0YXV0Z2JoNmV5R3c0WWc3WGQzTUVQNlRXbTNNQXQzWFJ4SVNJMVpHU003TXVyYVBad0VhRXI5YnBMTHpIdi1taURZdmxNQklaUU1sd1hMZG1HZ1dUaWdPSWxyTW81bUcyWXlvZ0FBYUpNc1lyZkV5bHlEVldQdg?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 19 Dec 2026 16:46",
-      "published_at": "2026-12-19T16:46:55+00:00",
-      "category": "Africa"
-    },
-    {
       "title": "Bethlehem: Restoration work pauses, Grotto of the Nativity reopens - AsiaNews",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkxWT1RhM2ZvaTVYZUlJYjJHbEZteXc3VFZDZzh6Y3NOQ01Tc0NWX3lZMjJvY0h6TEdhd3k0NllGbkFVU0diTWdYNmF6b0ZPZFU1WHU5UUVsSXFoc0YzSFk1WHNBRHpTWkdEbFAtWEZINTZqOUhaODJzZUpXdk5HQTdEb04yRUJGS05Zb24xM3M4a0V1alpZazFIdm5aNk8yUFhNUmhMSmxmcHl3c1k5c0Z6SQ?oc=5",
       "source": "AsiaNews",
@@ -1306,6 +1282,14 @@
       "date": "Sat, 19 Dec 2026 16:26",
       "published_at": "2026-12-19T16:26:14+00:00",
       "category": "Football"
+    },
+    {
+      "title": "South Africa vs England | First Test Day Three Highlights - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalBiZVlmYkliU3VNckJPbTVFTjhtaTVkZm9xLU1GSWUxQk5KdndFSjVMX29pYldzNmRiWWxaX3VyS094T09kd0pFWGI2VHlVZk1lOUpjdFFYQk5tbGo4Q2JZYXpDdngzSndjbEtZQ2ZIY2l6UVpLaV9HSjI0SUY0a0ozTlljY05kUjhWeENIMWt3dkk0MDQ2bWlmM2FXaGRXNVdLMzBfTQ?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 19 Dec 2026 16:15",
+      "published_at": "2026-12-19T16:15:56+00:00",
+      "category": "Africa"
     },
     {
       "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur - Liverpool FC",
@@ -1404,14 +1388,6 @@
       "category": "Nigeria"
     },
     {
-      "title": "Newcastle transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQektvRWxpTEZNU1Z4Yi0yOVJwYWdTc2hzbDFYT2I4eGhBVFEzQkNpTzFmUTgtRFVDQ2xfRTFaTldaQkFHblNjd0xmSXAybWpyNHFYaC1TbFppNV9BZDJ3SENqSVlDY1NIclNwTE85ZUszM25MeWZ0eTlrOWxXWDhOdEpDcEVxVDVjaU5tbzNkR085c1ZmMGduc3gybVdZMHgwUmxIR29aa3oyWEJxd2RrYzZoT19ub01CMktIWGFLYS1fUURieGtqRVJLMFAwME1UZ0Fhd1AwQW4xbTIycUJmWjRCY3B3RmtPS3NPLVB2Zw?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 19 Dec 2026 15:00",
-      "published_at": "2026-12-19T15:00:30+00:00",
-      "category": "Football"
-    },
-    {
       "title": "‘Elite players don't move’ – Why Arsenal are ‘snookered’ in January window - TNT Sports",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVjhGUVZmd04wYl9YcXhsYzhwaGVzWXRwYzVhQ3JMMHpSTlhheEJxVUVxNVRWajA4em1qQnRfdTNRSHh3UDRXdDFhNVFNS0cwemFjd0tEMWs1ekE1bXBwb0Znb015dExvdTFlMV96R3dfWXB5ZzB4TThmRXdlMUZUMUpmQzV0bldRSzluZk1YSmxWY0RXNUJ4Q1o5T2hSOXFCVHlHbjJ3TVFyX1BReUhoT3hoNDhUVXozRHdaNW1Tbm4zTDVnSG9qcGdpa3R5ZWR0eDVWeEdOUmpTN3J1cWhDU1pJYVhiQk9IRnBSX0xmQ2NGb19udkUtY2FaVlBUZw?oc=5",
       "source": "TNT Sports",
@@ -1444,12 +1420,12 @@
       "category": "Nigeria"
     },
     {
-      "title": "EU agrees on data deal with Japan - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MWEd3YkxvZzJxZ3d3OHZqV1NEc0VJZ0NPRnVsYlV1MHh6RGhKUTN2b04td2loZ2RvTFVEaW02TGZacFM1TDdLTlQwaTB5RVB5Y3dJZjI2cXNMWmZrXzJ4N2NPMnp0Ui1UMTVaVU81ZE5rejlZUlZLbmh3R0o?oc=5",
-      "source": "Yeni Safak English",
-      "date": "Sat, 19 Dec 2026 13:36",
-      "published_at": "2026-12-19T13:36:24+00:00",
-      "category": "Asia"
+      "title": "Premier League News - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQa2dHSHRNUXNOcXI4M0xGVmtuSllfZzRXSTFOd2lrR2ktRDdvMlRjRHJpdGptalFROHZiWnI3UEN4ME5GSzEyanpaajAwbWxiQ2FKUDMtcjB2YXB2TTdyY096SVlqdDduNDJuSkM2cnNVUDVZRVh2UXZFMnpXZnowZHp0dFpudXltaGdTczZEcHgxb1REd2VraTliN254TDctZ2Q3TG5BUzhKSy1RNzVYNW5EbGlIczFaa0swbzBMYkVjRVFlM3BCYmtVTG5YNDRHODdhODVLZ05sTHo5b0JVYWJIWlJzZnU4RExldXQ3cVRMcnVmMmdxVTk5XzBMVFl4RkRMX2dBbFh2eGVsX3hMVnhoeGlQZl93SFdSMEt0VUhLU1JxcnIzVUNhVWt6cGVNa0FqVzhLUTFFVjE1aTV4VnNFVXd0bEJKaEVN?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 19 Dec 2026 13:39",
+      "published_at": "2026-12-19T13:39:37+00:00",
+      "category": "Football"
     },
     {
       "title": "African nation ask FIFA to give them automatic World Cup spot due to CIVIL WAR - The Mirror",
@@ -1458,6 +1434,14 @@
       "date": "Sat, 19 Dec 2026 13:35",
       "published_at": "2026-12-19T13:35:00+00:00",
       "category": "Football"
+    },
+    {
+      "title": "UK gov’t accused of complacency over COVID-19: report - Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk5GR0pTLWJYemxvYWVWRkRaRjhjalQtMjlXT0N4MnBmX2VybXNRUDBYVjlqMjlhWk1nOXVDMk1zTEdCSHNJV0hvaDJwOHJLSlhRRVFBRE16MzVtdGpQODVKS0FGdUZMYUQtT2xOUkNlNUdqSExEZGR1SlQ4UjhkZ0VDOVp2V0w1amFBSDV0SHZPOFRE?oc=5",
+      "source": "Yeni Safak English",
+      "date": "Sat, 19 Dec 2026 13:32",
+      "published_at": "2026-12-19T13:32:15+00:00",
+      "category": "Europe"
     },
     {
       "title": "Africa news today: $755mn for DR Congo, Somali refugees face removal - DNE Africa",
@@ -1564,11 +1548,11 @@
       "category": "Football"
     },
     {
-      "title": "photo_2026-12-19_11-57-44 - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc3hIejBFMC1XZDVuOVJTZ1JUT1ZnUXFrNjIwS2tILUFmTFlfemxUMXIzTVJjcFBUSXUyYXVrTnNtbE1FQkdWSGVRMnQ4RThvSHNCLVFqMHNaX0lydWxDcnFqY1pwN1UwTVY5LXNKaFhXWVZxcFF4NkI5Rk1nTkJ5Z1RZUWNMSDFQMFNELUYyd1VTX3RSc1hycUpoQkFNWjU3Q2ZMSmMwcy1NeWVwbWQyUktJZHNzOUhjVTFsU3puUXdzNWlvMzQxTktEQzZETHlTZUtmZzJ1UWJQSUVmMWVScjZfMGtYQzNzRGlOa3NCQ2M0TkxVbUpNRzg3cS0?oc=5",
-      "source": "Middle East Monitor",
-      "date": "Sat, 19 Dec 2026 12:00",
-      "published_at": "2026-12-19T12:00:00+00:00",
+      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire - Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3V1UHI2dmlrX3ZvQnlDVnRiYk0zX3NWeDJiQWhnR2NWSndkRXhzaGh6QndONXhoaTVIMDIzZlBfd0dyZHdGd2RhUGw5WVV2aUtCdWtsV0NmdFVSU2dTdjdlR1hWLWJGazlNMGhGcVBmNGkwQk85bHlrYmxuSmRONnU1XzVaRUcydWZ3dnVUZms4U29yVS00UTZZUVNGaGwtRnhfLW1CYTRmbGRKNUdwRl9ETTc0SWxJYVpVZtIBwgFBVV95cUxPNVpmNmdXb2JGdkJ6bVZNaGpEazVnSHVfSFZ5V1VVSFFtMl9aNjlCd1JTYnR5N3ozLVdxc0twQ1JVSVcxcXVETG8wb1cxVFhjeDZDS0Npd0JuemZnVW8xdXRTSE5CVVlOaUxpRksyanBuWFJzZU1yeFRUaEl1SGdPMVNwMjhOdTRUNnN5eE1aanQ5c3U4aXQwNDlhUnNnalduZms5Y1JSSklTeTc4NU9zeUU0ZTV6bmZiN21FaGJPZlBSZw?oc=5",
+      "source": "Al Arabiya English",
+      "date": "Sat, 19 Dec 2026 11:55",
+      "published_at": "2026-12-19T11:55:00+00:00",
       "category": "Middle East"
     },
     {
@@ -1708,22 +1692,6 @@
       "category": "Africa"
     },
     {
-      "title": "Writers' picks: Dream Champions League ties - Manchester United",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUklPcnJicFpVRFIzaHRQVEpGR2NNTlNDdldWM2diVTJsM25TMzFaMkRIMzF3eFc2NWNKQzVJU1FoRFNtNHFZT0FhbXJiX0tMQTU0LUVXYWQtZU1SdDhJU0wza2RORl9YWWhzODBOWHNwdFVmYjdnVnZsTU95MWdlWHBkNVo4RThwQVo4?oc=5",
-      "source": "Manchester United",
-      "date": "Sat, 19 Dec 2026 09:36",
-      "published_at": "2026-12-19T09:36:18+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Haiti violence drives thousands from their homes as school becomes emergency shelter - Africanews",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVM3OE04SEdFWDFMSEgtdU9RdndMZ21uYzJVVGtSN2RRTzBuWExVQlVjbGNucktoemlmSWZubjBBRHgzSDFQbjJ4dEVrM1ljYjN4QUlENUF5ald5QVdyNDdQVFU0LUxpZzk1NEpKUE5mUENnNWQ3N19ROXhLeUlYdnh6UjVvYjFNYllsSjFYU1RFQzJzNlE5UzVmRkdwRWxaUkJOZmszQi1pNU41eXFFSGFNOVNUVHdJT01Tc2g3cmTSAcYBQVVfeXFMTTRGY1VlOVpHWFFEeDdSb1JSSlh3ZXNZb0c4UTJNbHZ4MnVmSHdiaUMyZWY2VHlRTjJYVlk0b1BuM1U5YmRscjQxQjE3c08xaTl1RS1PSy1RSFB2LTBNVHVJeURNZ1dEakl4dENWc25RcU1TZWtWbTk1U2dUeUlXTTNMNkVfakNKMXR1NUtiU0dab2duQWFuM2FNelhLdEZtd1RlMWlQM3RxRHNCMGFjWjFxUlFkRnFQVkZOR01vbGZXWW45RWF3?oc=5",
-      "source": "Africanews",
-      "date": "Sat, 19 Dec 2026 09:27",
-      "published_at": "2026-12-19T09:27:02+00:00",
-      "category": "Africa"
-    },
-    {
       "title": "Where to watch International Swimming League All-Star Match: Schedule, time, channel, live stream for ISL event - Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFAzX0J3Skc0TVgxbmRZeVduNkJKWk9tczJ5ZERTaTBXV0ZjRUl5Tm9HdGZEbjF1SE5hcjhOTXJQc0VOelhHXzV1V2c2eUh0dVpUMXVMWVVzOEVvWWxaZ3hEMHZzQ2tjWkZFNmhsTDc2ZGRsN1dFYnp4UlhHRmRrZ0RQcVB1Q0J1X3l0VXNFM3lLaDd5eUpIUmQycUtSTzA?oc=5",
       "source": "Yahoo Sports",
@@ -1828,6 +1796,14 @@
       "category": "Germany"
     },
     {
+      "title": "MLS Cup final: Vancouver Whitecaps 1-0 New England Revolution - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01TWhKN3dwbGFSV04teEx4NktpMk1MMjExMVFpQzBMV3NRaUN5OVRHQ2EwVzdZX2phNnNBSl9mTDJYSGtDR0NGa2hlZUY4UGNxRXlHakl6MEhKV0s2T3htaWdFcVVrdlZW?oc=5",
+      "source": "BBC",
+      "date": "Sat, 19 Dec 2026 07:34",
+      "published_at": "2026-12-19T07:34:41+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Meet Donut - a deaf cat with the world's loudest miaow - BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52SFBNd3RQUUl4Z2dkYVVRX3BKMkgxeEZ2akZGMUFrdDZfeGh4LUljaEZGdTZjOURpU0hkSkVUYW5aREIzaFB1VjNna0tlREwybU1pMW5NS0x3QndDb0E?oc=5",
       "source": "BBC",
@@ -1844,6 +1820,14 @@
       "category": "Football"
     },
     {
+      "title": "BBC World Service South Asia - Schedules, Friday 22 January 2027 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80b1lHOHE0YnNsWXpOd2Z3b1V1Tm1SekExdnFTVk4wUVVvLUEwNzJBUkRodzd3c2lsbjluemFUTXVoam1SeERZNndnaDZvMHktVHBIbG0zaHpUNXVMek44UU1FYTdzLThsektlWVJ4ZGJ1QmRaaENZcmN3?oc=5",
+      "source": "BBC",
+      "date": "Sat, 19 Dec 2026 06:41",
+      "published_at": "2026-12-19T06:41:31+00:00",
+      "category": "Asia"
+    },
+    {
       "title": "South African football stands at a crossroads after Bafana and Sundowns’ global exploits - thenational.co.za",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHhLeGJTT0FRdUJjbWZrMUlsc295QVhZTTFfcWZXclI0eVBCdlRqODV1NS1hNGl5NEJQbjQwU0p2M1pOTG9qWkxpUE1sTkpLQnBwT3I0UjBjcnpvSVRLUmFjSWwwYW9tNmNmUy1JTmNlNW4wX0JQN2Q5dWpnSmNoTG1IaHVLUkc5b3FEVmJYM213bnFpdUt1ZHBvZ0ktZ3Z0WVNiaDhTN1piZGhKd2k5S3BtS3JzOVJyUXFxeDlOcXNvWXpnS2tLX1hrNA?oc=5",
       "source": "thenational.co.za",
@@ -1858,6 +1842,14 @@
       "date": "Sat, 19 Dec 2026 05:30",
       "published_at": "2026-12-19T05:30:24+00:00",
       "category": "Nigeria"
+    },
+    {
+      "title": "Sipho Chaine stats 2026/27: goals, assists & ratings - Afrik-Foot",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HZ2tfSV9vNGZtY00yMW5DUExFWm9DajFMREZiX01JUHVESFY4YVE2c1k5VVlxQXJKVmtneVZYS25yYXJNamFCZEEtVkdEZlV2Q25DNlNEVjZjOTd2LVBWMXduMzRUNnFVV2ZF?oc=5",
+      "source": "Afrik-Foot",
+      "date": "Sat, 19 Dec 2026 05:01",
+      "published_at": "2026-12-19T05:01:17+00:00",
+      "category": "Football"
     },
     {
       "title": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian",
@@ -1946,6 +1938,14 @@
       "date": "Sat, 19 Dec 2026 00:20",
       "published_at": "2026-12-19T00:20:01+00:00",
       "category": "Asia"
+    },
+    {
+      "title": "Watch Esiri Brothers Bring Virginia Woolf to Nigeria - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUlkWEFCdXFUYlNGdVJXZXpBZnNwS2phYm9Pa0FmUVN3NEVqTDdaT1RlMC14eVBBUGNCTUU4WVRuSUJVSDdNSE1yWVFFWkNwR3NHOWJDZVluX3hBX09aMkhWRWRJcnhVYlhWSWlBcnN2UTdlc3dWbkQxSEZSejI4UzFKTWRwUXN5Y0ttY0ZkYkcyMFNFVjI1ZkU2SFlyVXUtVVZB?oc=5",
+      "source": "Bloomberg.com",
+      "date": "Sat, 19 Dec 2026 00:00",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "category": "Nigeria"
     }
   ],
   "jobs": [
