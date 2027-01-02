@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:45:55.009632+00:00",
+  "updated_at": "2027-01-02T13:50:51.970715+00:00",
   "football": [
     {
       "home": "Millwall",
@@ -174,7 +174,7 @@
       "away": "Manchester United",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "status": "58'",
+      "status": "63'",
       "state": "in",
       "score": "2–2",
       "date": "2027-01-02T12:30Z",
@@ -186,7 +186,7 @@
       "away": "Dundee United",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-      "status": "56'",
+      "status": "61'",
       "state": "in",
       "score": "1–1",
       "date": "2027-01-02T12:30Z",
@@ -198,9 +198,9 @@
       "away": "Atlético Madrid",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "status": "45'",
+      "status": "HT",
       "state": "in",
-      "score": "0–1",
+      "score": "1–1",
       "date": "2027-01-02T13:00Z",
       "league": "esp.1",
       "league_name": "La Liga"
@@ -736,12 +736,28 @@
   ],
   "news": [
     {
+      "title": "Prime Minister's statement on the Middle East: 2 January 2027 - GOV.UK",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGxzcVExdlk0cVlWWm5OYVZmOVI3N1lwMjZWZDlmNS1qVWJseVNSZG1ER0Y4U1VkajNaYTlUeWcySER0VlNIVzhYc0I2MWJXa2V2NXhNNmV4THpHdm9TRUhlTzg1bi1naWlJLU5DdUl2ZlBVdXdLbl9zWmlXQU14dlFPU0lERU5zQkNGRE1GNnBiMlgyT0Zya1hB?oc=5",
+      "source": "GOV.UK",
+      "date": "Sat, 02 Jan 2027 13:48",
+      "published_at": "2027-01-02T13:48:14+00:00",
+      "category": "Middle East"
+    },
+    {
       "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
       "source": "Reuters",
       "date": "Sat, 02 Jan 2027 13:37",
       "published_at": "2027-01-02T13:37:19+00:00",
       "category": "Europe"
+    },
+    {
+      "title": "Swinney calls for end to attacks in Middle East as conflict escalates - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zU2R6dWZjckVCemxqZVQ3bGEwcmFUclJIX283UUpTRXl1b3poRDF6WFpVTkV1SjJzVV9yLWZNUUFuMmFGZUFUSlN0dEdkYWdPMWxHYzN3T2I0Nlk?oc=5",
+      "source": "BBC",
+      "date": "Sat, 02 Jan 2027 13:34",
+      "published_at": "2027-01-02T13:34:28+00:00",
+      "category": "Middle East"
     },
     {
       "title": "Marking a century of the Disciples of the Lord, established by Costantini - AsiaNews",
@@ -784,20 +800,28 @@
       "category": "Europe"
     },
     {
-      "title": "Fuel Prices in Germany Could Jump Again After New Strikes on Iran, ADAC Warns - upday News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUZGaUNZMzRWMThHU2V0SzQ0R1B4RGl0R2RWLVktNzV4U2xTcXowdGlUWEhuWml0UkxQek9jRExMbmY0aWZLa3JlVFJUSUd2TC1ESTBWdVg4TVRwSF9MbmRfcjFrQUlfRWZWd2JjTDR6a251TzFLaWVCeDMwMHVRaGNSbFdGc0RfS0pQSGVfS1Atbmh0aFZWenU2eVZFVXV6LWV5X3RZU1Z0Vk9xYlE?oc=5",
-      "source": "upday News",
-      "date": "Sat, 02 Jan 2027 13:15",
-      "published_at": "2027-01-02T13:15:04+00:00",
-      "category": "Germany"
+      "title": "Nottingham Forest vs Fulham LIVE! Premier League score updates, news, prediction and line-ups - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNak50TjJKZUNwc1dNeXdGaEczb2Q1cmFGRUhwRF9UekNUQzAwaHZGOEZzUUFDMDdaOTJIU0hqTHgzcjc1cy1YSzJ3bFdmaDgwWElMMmN5TXAzdXdNcHNUanNYU3pOVllLdXlIdjQ4NWxYZ2tlbndYcDVUM1ZLSG8zbHpOR2stQmNHbS1ieTFwVGFsU3FBazJPRW53ZFRtSEZtVldTbWk0QUd5YlZsMGhjNGduRmlPYXRHRTl1cmpuU2JGZnBXYUxLM2tmaTUtSF82U1NlYmljbjVxUEF3?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 02 Jan 2027 13:30",
+      "published_at": "2027-01-02T13:30:00+00:00",
+      "category": "Football"
     },
     {
-      "title": "Is it safe to travel to Dubai? Latest Middle East advice after Trump strikes Iran - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjlDZ3htWFFOWjd5S1prYWp6VkU5VGVZQkdDMW84amJsWkt2ZDNSUFV3STFRVC16WTlYbnVQdEpLRjhUTHgwQ282SWE4YThZN1VGM3pyS253TVVVSEptbVNuNzdVd05WSE1pMGwtdUU4ZlZjQUd3RDNPM1lSVGFxYUNfeDJVdmZGX2ZSbko4bWJYU1ZubHpIRlZ5VTA3a3dKR2g4c2NzVklWZ3ZF?oc=5",
-      "source": "The Independent",
-      "date": "Sat, 02 Jan 2027 13:10",
-      "published_at": "2027-01-02T13:10:00+00:00",
-      "category": "Middle East"
+      "title": "Pick Up Another Packed Old Firm Match Programme - Rangers Football Club",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGk4QzhRRFNYTHFEVWxkWjR1QnJ5ZkpRdmljeTRFcUVVR3RCZzhuZ0NXY3dyMDZSeDNHbjJoZDdrdExUWk83YzdqbzRCMTdrR2JMSkpzc0t3UlZqQjd1eUt0bzBURXNBOWNvdGxyN05nMzY4TlItZ1UwX3hWUjNoNA?oc=5",
+      "source": "Rangers Football Club",
+      "date": "Sat, 02 Jan 2027 13:11",
+      "published_at": "2027-01-02T13:11:25+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "Premier League predictions & Jones Knows' best bets: Bournemouth vs Aston Villa, Chelsea vs Newcastle and more! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDF6b3lsRG9ZSWNkQ2NQT1hGWlRnRlNpaXVjSmlzeHdIZ2oyYWx5YVkzOWNHdzJSTHNCSktRYUZQQWNkcExkSDhZYW02cW55WXNjQ25MWWV4cExmX3VicEJGMUgzMmVsRkUwYkVhV3ptdS1qejFNdGRObDlFZWdlR21UazczbG41VWZtQmdYNWlfUnhUb19PeklpQWlsM3Bwd09HaFBpN08tQlFaa0FMNGpJbXRQd050Smt4LWxFcThSTWhHWEtlUkV1VV9Tb2xtcTRqY29vMkZ0STVpVUJoNnFR?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 02 Jan 2027 13:06",
+      "published_at": "2027-01-02T13:06:34+00:00",
+      "category": "Football"
     },
     {
       "title": "Liverpool vs Coventry LIVE! Premier League score updates, news, prediction and line-ups - Sky Sports",
@@ -805,6 +829,22 @@
       "source": "Sky Sports",
       "date": "Sat, 02 Jan 2027 13:00",
       "published_at": "2027-01-02T13:00:09+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "Statement by President Costa and President von der Leyen on the situation in the Middle East - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelF4VTNJeUczVDg0TG5ySGVIZFhsV0J5YV90d2tyVTM3UGNBZVl0QWtnX1dMbnhGN0tMWG40MG1vNDBHbENrTDBPTzZBdTc5ZjJ3VUtSYzZwQU14VW5fU2Y5bzdmVV96R1Nfc3dLUWVXclNMYXIyQVV4aDZYMTVCNExQNjNVTldqSHlfQ0J5Y2dITkllVkpzeGVzTU1NVnFPS2ZpbUlSMFRXb0pqWThTTXAzUXlFdktjd1haVTZhYlhka1c5SnAyYmMyUjBiWlA5MjRURi1kazZHY1F3MVZ4LXNRSS1hNko1c3YyTjgwWG5NQQ?oc=5",
+      "source": "Council, European Union",
+      "date": "Sat, 02 Jan 2027 12:56",
+      "published_at": "2027-01-02T12:56:40+00:00",
+      "category": "Middle East"
+    },
+    {
+      "title": "Ipswich turn to Benitez to rescue Premier League campaign | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNE1faWxhTW0zWDJ0d25sTVZFc1BnRHc2VHNneHgwOEhsY0xCOXhPVllyTFJyYmc3bFZKcVFVdHBEZVUtbUZDMVhlbkY2RVNMcEwyaGoyQ0lia0hwRjN4cWNDUEtXei10ZkJNdDRIOTlwOEwwMHV1OHZKRUJTV2NLb1ZaTEtlaFU3S2Q1REo2c2tzS2kydDZkMzVZNjVpUjU5LVHSAacBQVVfeXFMTklCUEY1Y2dhMFJCc3BrMm0zYUc4eTdaeXFEMDBWSWtIa28zSXpCYXRVU0NrQmtza1NMd1hsd1p1Z3FzUHkyWXRaY2hFNFkzQUQza0lCNUk1Ny16VFJDSkhaejFEeTRQdUdsSHh0VFdpOWZIMXlTSW1TV3pYbTJpcVdJSDNoWUtldTB2cUp3eDJGSXptd1VGYlAtQ01fdFAyM0VLdEs0NFE?oc=5",
+      "source": "Daily Sabah",
+      "date": "Sat, 02 Jan 2027 12:51",
+      "published_at": "2027-01-02T12:51:00+00:00",
       "category": "Football"
     },
     {
@@ -856,6 +896,14 @@
       "category": "World"
     },
     {
+      "title": "Ipswich Town appoint Rafa Benítez as their new manager in a bid to keep their survival hopes alive - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjUtcXQzNDRqX0hCNWFWbGpQYm9la3R3c05tS25fY3FJaHF6ZnhGdy16OVltMFAxT0x4eTByMVF6QVNxTk9vVmlqZTJzdV9aRklweC0wdWxTLVJhaXhkODcxQVhkMjhfMVc0Y3pKUGl2a2cwcHdKdFF5VkY3SjB2eDdVbDhFZzJJUVBqUlh4dUpveUNiS1h4TEhsMTlSRDEwRGk2TGZtY1VTUQ?oc=5",
+      "source": "DAZN",
+      "date": "Sat, 02 Jan 2027 12:30",
+      "published_at": "2027-01-02T12:30:00+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Arsenal vs Ipswich LIVE! Premier League score updates, news, prediction and line-ups - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHBpWDFfWmVENEFpcnNubl80Si1RODNKeVZsMnRkV0Nmcy04WUgxYkJPaWZ1aXZpX29vU2JFa3ZfSUpKY0JwdjA0a05pQnlwM29uMEViQ1JXRHBwZFVwQkplZEZITl9IQmF3UFNscVFVbVJZZVBfZzVZRnZlRUJqSmNLMmVkaVJsUGVGb3lBM2piZ1NiWTZKZ3FuQzhINXZJVzNEOTk4dl9HMnE0MG1QZXNVZHc4Y0xRcEppRjR0RFhRalRSWVgzREFnSG9YYjA2?oc=5",
       "source": "Sky Sports",
@@ -872,11 +920,11 @@
       "category": "Football"
     },
     {
-      "title": "Fabian Hurzeler talks January transfers and says more to come from Brighton - 'We're in the middle of a process' - TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZTQ1dEZLVEJac2thZFhQZkFNb0lnX0RtWEtFcWI1cXVxT0xacndVLWpHOGY4UWYweFVGOE5JTTNFRDV2Yks5ZDAzNlg4UkxJSEp0NkZMWTVLODRnYTctVzRfbjFmaWIzMnlRUFRHU2VMdHF5SmllVmNadncwNEhMLUhaaThNR3RObnRHYkdOTlgteFlvVVh0VlBPVDRYbV9KN28ybnY2MXVIV1RLRlU2blNuTkp5ZVp4Q2JCdjR4NWpKWXV3RzI0Nnl4em5VWVE0UWVTWTIyVUUycllydXhz?oc=5",
-      "source": "TNT Sports",
-      "date": "Sat, 02 Jan 2027 12:24",
-      "published_at": "2027-01-02T12:24:00+00:00",
+      "title": "Man United transfer news: LIVE updates, rumours and deals - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUENWbURHRjBSR2x4Q2VMNTJWV2RJTGh2ckc0YnJIQms3UXBGZzBhdzUzQXpkY1QtQnlveVh0SlNEbVZTQ2hxT3o5T0pBZmtYa3I2UWUyMjlWUWN0Tk0yQ3p5VHJwYTY0UHdoUnZ0eExhNWlZU0dhT0FORlVBMmdIWVRrLXV1ZkFz?oc=5",
+      "source": "ESPN",
+      "date": "Sat, 02 Jan 2027 12:23",
+      "published_at": "2027-01-02T12:23:15+00:00",
       "category": "Football"
     },
     {
@@ -896,11 +944,11 @@
       "category": "Middle East"
     },
     {
-      "title": "Man Utd XI vs Brighton: Starting lineup and confirmed team news - London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeWpRY2RHOVBFRmJKVU9yZ1RLRTg5TERRWXVHNGFZV0ZmblJWanZyWVN5WGljR0JzRHFsM3NpMDUxa0FMTmMydTdHcV9SWGtkYWx4UDNhVW90YTlmUnBJbXdhQU9Jbkx5WlB2N2EwSE5melg1S2d2VXlpZ2hBb1BmUll3OTJIU2wyZU0xUmNhQ19Oc2ltNWw4TXdDbGRDWUNjdFFUSlI1WHk4YkhXOURBeVMtLXVqYkVKSF9kS2V6bVNiRUJKc1pr?oc=5",
-      "source": "London Evening Standard",
-      "date": "Sat, 02 Jan 2027 12:14",
-      "published_at": "2027-01-02T12:14:38+00:00",
+      "title": "Ipswich appoint Benitez as new manager - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclZMZlNhbWFJQUs4OEY3di1IeG5fMm1uSnJ4aXFVcTNBak5iX0laRnhITmtsVkNRMElORDlJY1V2VThySkY3LWxfUDMwam1BS1JEczI3Q2hBa1pfTXhIeVR2Y0NZVjZxeWg0U0hCeXpSTGVpZG5PazFCQnIzWFJjc2E0YU42OHJKN2JpTlFB?oc=5",
+      "source": "Reuters",
+      "date": "Sat, 02 Jan 2027 12:16",
+      "published_at": "2027-01-02T12:16:48+00:00",
       "category": "Football"
     },
     {
@@ -928,20 +976,12 @@
       "category": "Football"
     },
     {
-      "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 02 Jan 2027 11:59",
-      "published_at": "2027-01-02T11:59:05+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Middle East flight cancellations: What travellers need to know - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUdya2dMaVY1VGFMMXNIbnNpZEgtbG9vcnN5SkRHeFNNaWl2dFpzTGVZcmRHNTNTVDMyNlNBNTh4VFB3VWgyaXh2MWowNUNWSFM5QjNaOGE2eHUwM3gyS0lUdlAyNVEwclJ4dnVGUTRuN1UyUnpGRk92OGYwT2VTTnVnLWI1WTV4RmNESHB4RTc5OVAyLWZXRXlPempncTBIWEdRZXFJSHBxNHFkNGMtVFRON0xidkY3TTVn?oc=5",
-      "source": "Euronews.com",
-      "date": "Sat, 02 Jan 2027 11:58",
-      "published_at": "2027-01-02T11:58:21+00:00",
-      "category": "Middle East"
+      "title": "China's major-country diplomacy in 2026: A year of historic milestones - CGTN",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOFlJR1V1QUtLYXd6cHJRTmI3YjlEc09yQUI4NmFSQzU2eS1ZMXlpcEtYT2xzc0g1TVF6U1R1UkwzaEZabVo2M04wSkpyUUN5bU1wOEVPMlBBdjlGTWhIMzNld1R3YnlldmNkX3Vtd1lyX2hTWW9RSlAyVTg1UGRLdXRQZzViYURxeldaVzVoN05zS2pvM3BFQ25iV01MazRoTm5QVUs3RWJod2dNSGxWQzZwLWRWcVJzU08zUFIyeGEteC1v?oc=5",
+      "source": "CGTN",
+      "date": "Sat, 02 Jan 2027 12:01",
+      "published_at": "2027-01-02T12:01:13+00:00",
+      "category": "Politics"
     },
     {
       "title": "Trump insists always - Diari ARA",
@@ -976,6 +1016,14 @@
       "category": "Europe"
     },
     {
+      "title": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58 - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0o4Yk85TkRrVEdHT1JJUlQtUzFmTW9FTFNhNVRwUy1KMnhaaEY4MjY2Qk5EckxlbW9lS3dXTmhTY1RZMkZXWGFUbGFtUk5fVkwzWjZoamRzQVB3RVIxNHA3S2ZHU19neU44OXIta2FLQzRfVWtqUEVPSWVxVU1KMDhNSHZTYlJBd2wySDlRTDBsMC1hVW5QTUJyYmEta0k4Sld4SERmYURvanA0R1hWVHVLU2ZTS1hBUHVF0gG7AUFVX3lxTE1rSjhiTzlORGtUR0dPUklSVC1TMWZNb0VMU2E1VHBTLUoyeFpoRjgyNjZCTkRyTGVtb2VLd1dOaFNjVFkyRldYYVRsYW1STl9WTDNaNmhqZHNBUHdFUjE0cDdLZkdTX2d5Tjg5ci1rYUtDNF9Va2pQRU9JZXFVTUowOE1IdlNiUkF3bDJIOVFMMGwwLWFVblBNQnJiYS1rSThKV3hIRGZhRG9qcDRHWFZUdUtTZlNLWEFQdUU?oc=5",
+      "source": "Africanews",
+      "date": "Sat, 02 Jan 2027 11:45",
+      "published_at": "2027-01-02T11:45:48+00:00",
+      "category": "Africa"
+    },
+    {
       "title": "Global economy is changing its centre of gravity in 2027 - Today.Az",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xVkVtWHBhRU5aaTNEcXhGUWpwaDRjbURlSkp2cFJtX3NZZWVRT21IMHFudkVfUmNQSXVpUFpoNWpod2pTSHF5UlFUcS1ZWUFKRDJ0bTdLTHp2UQ?oc=5",
       "source": "Today.Az",
@@ -984,20 +1032,20 @@
       "category": "Business"
     },
     {
-      "title": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58 - Africanews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU29pU1NYYkhFbUtIemI3Q3dWN3EyUDRPaC0yRW1iU3A0eFJFM21OZUxiWS1QVUV3UlUxazQ3azZvV19aakdDV29meGJObFdfaDRTZlRXbUswVkRjeXlMS0FDMDBNajNsUVVKZWRUdUViU0Z2bzlWT3IwOXgxRWtVNUE0M2tlSVhEeFB5WGNvLW55QXZNYjNJeFM2OWdTSXUwaXFfb2Z4OG1KR0YwdVkyTGpWVXJ4QdIBuwFBVV95cUxNa0o4Yk85TkRrVEdHT1JJUlQtUzFmTW9FTFNhNVRwUy1KMnhaaEY4MjY2Qk5EckxlbW9lS3dXTmhTY1RZMkZXWGFUbGFtUk5fVkwzWjZoamRzQVB3RVIxNHA3S2ZHU19neU44OXIta2FLQzRfVWtqUEVPSWVxVU1KMDhNSHZTYlJBd2wySDlRTDBsMC1hVW5QTUJyYmEta0k4Sld4SERmYURvanA0R1hWVHVLU2ZTS1hBUHVF?oc=5",
-      "source": "Africanews",
-      "date": "Sat, 02 Jan 2027 11:43",
-      "published_at": "2027-01-02T11:43:39+00:00",
-      "category": "Africa"
-    },
-    {
       "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war - ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "date": "Sat, 02 Jan 2027 11:39",
       "published_at": "2027-01-02T11:39:51+00:00",
       "category": "Asia"
+    },
+    {
+      "title": "🤯 English football's top contender for 2027's most bizarre goal; watch - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVl9DMERZWW56ZHJYTm9fZjlyaHdkLWdvdTJPaEQwWEhweGpOWkx1b2ZtdHNUTmwydzhYd1V5MHlRQTFLLTJ0WTA2WHEwRGVEUTZpY2pSdXZ4a0g3VUtPb3pNM0VwQXpEV1hMdjVvYnZsU3U5bldBWGU5RUg2dFJUazQ3NlhVU29mbUlPYjA0TjhxZ2hiOG5tNQ?oc=5",
+      "source": "Yahoo Sports",
+      "date": "Sat, 02 Jan 2027 11:37",
+      "published_at": "2027-01-02T11:37:00+00:00",
+      "category": "Football"
     },
     {
       "title": "Nigeria grant tax relief: President Bola Tinubu introduce measures to reduce cost of living - BBC",
@@ -1016,11 +1064,11 @@
       "category": "Asia"
     },
     {
-      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVFldEhXcW5xMVFYbUphMG9PVWwwV0JIdGlSWmRuX2IwTTE1MldfY1ZFZjJlNkMzOFBOa1A1UkJwR3VOU1Q5RDVPY183UWFBeVJ6TjJQZUZ2Q3ZpdlZ5MUlBS3YzdkoxS21GUC1QR3FSc1FuM055aU5HdVNWWHhYb0dtNDN6OGJOTWJ2S2w4RXU3Ynk3QU9pU3hwNEZFU0VxSmJvcFNBYUVFaUt2OUc0OGFB?oc=5",
-      "source": "Sky Sports",
+      "title": "McInnes: We Must Deliver A Big Performance - Rangers Football Club",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdWNWR3RUWVRDMm9lZVVCaEVSOWIxc3lHLWlKQUY4TVNjRm9kQURrZ3h6aWtjVmRkUzhEUFpVaWs5b3NPRnc1N0hvdDkxTUJOcUxCYkMtdzJZdk9tVlgtU2xhZjBjZkZodTdLUmEtR2ZYTXlJNm92TnFB?oc=5",
+      "source": "Rangers Football Club",
       "date": "Sat, 02 Jan 2027 11:31",
-      "published_at": "2027-01-02T11:31:10+00:00",
+      "published_at": "2027-01-02T11:31:32+00:00",
       "category": "Football"
     },
     {
@@ -1032,12 +1080,36 @@
       "category": "Nigeria"
     },
     {
+      "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 02 Jan 2027 11:29",
+      "published_at": "2027-01-02T11:29:04+00:00",
+      "category": "Football"
+    },
+    {
+      "title": "'A little bit more clarity' - David Ornstein reveals what Manchester City can expect after appeals process finishes - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJPOTBsV3owSWxtQmt4MzQ4bk1lWUlqRGwtMjNkbnBnQ2hOZ0xBTGZCSS14SmhPVmlhVkZJRmJhRGhfaFozaFRaOXFBZHZBenFrOGdKQTBDYmVuY01WX0oxWHJMSV92Ynl2UDR2NVBHSFJ4dVVvWEFFVkFVWnhYMFNEclVSeFBlYThyd3hmLWMybERCUTFua2ZUeUlrXzExVjY2VW1tbHFpZjV0YzdwX1dQeFg5djQ1YjZ6QmhoM2hUci0ySFVXcGVpUQ?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 02 Jan 2027 11:28",
+      "published_at": "2027-01-02T11:28:00+00:00",
+      "category": "Football"
+    },
+    {
       "title": "GFA transfers full $5m 2026 World Cup payment into Sports Fund - Asaase Radio",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkJ5RHlydUJqaHl6eFAxRFQ1MmZncU9HT3RteGZGekgtNk9DTWZwaW1sMi10aThJbVF2d096NUVhN0hnYnFfUGQ0V2pCTFF5ZTJRTnktTnRFV2FCSHVHV0dtU1JkRlpvVWxMWm9vaDYxWEVQQTIteTRlbnVpZnoyc21rU2JEYXp4bllvcXBSNA?oc=5",
       "source": "Asaase Radio",
       "date": "Sat, 02 Jan 2027 11:25",
       "published_at": "2027-01-02T11:25:14+00:00",
       "category": "Sports"
+    },
+    {
+      "title": "Germany Urges Iran and US to Return to Talks After New Strikes - upday News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2tDbkZRSXlZWlFMeHEyVHYtbXFPaWtkWXZzTGRNaVF1TTlnQ183UzVSWmRzeVBvMFIzLThoM24tOXcyQmo5YW1lZDc2X2dNY3JMUThSX2RIVmh3RU5XbVZsc2dEb0VJdjQteDRMTno4NUl4cWFuNE1FeTZzSFE4YVJBcjJ0WTdaLWh3MVlqeUZMRjZGdmZDMHJvNA?oc=5",
+      "source": "upday News",
+      "date": "Sat, 02 Jan 2027 11:24",
+      "published_at": "2027-01-02T11:24:49+00:00",
+      "category": "Germany"
     },
     {
       "title": "Rafael Benitez appointed Ipswich Town manager until 2029 - FootballTransfers.com",
@@ -1184,14 +1256,6 @@
       "category": "America"
     },
     {
-      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 02 Jan 2027 10:39",
-      "published_at": "2027-01-02T10:39:32+00:00",
-      "category": "Sports"
-    },
-    {
       "title": "PSL January window opens 4 January: Sundowns full on five foreigners after Méndez - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0TWVVZldNaEd3SXMzV0d2U05uaGtzSVJwQXMxektPQ0tDZ0N1b0RUSU10ZVM1R0pocXl2V1lsa0FBTmRfN0s3M3dUcy1wYUU?oc=5",
       "source": "懂球帝",
@@ -1233,7 +1297,7 @@
     },
     {
       "title": "European airlines suspend flights to Middle East amid Iran attacks - The Local Europe",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOc3FOdGI0Zkx4MGxXZ1JfcXNXMU9sdWo3NHJ2andMVGdKVWxnakZkanpDcmduYXZ0MWNlbHFLWlY2b05mcmd5VGlNQ3h3VkY2cktPcmxJR2JmalI3QVp5MUZIY0pwd2dFOTM4Uy0wa0dKalRrUTBUSjFHRmQxTWZUS3NxbjFHbzViSEthV3BILUdZanpPa2FnN01EWk9SQzAweWNJamJOeFdMTExIUFdSUlI3YjFGQ2lqYTNfNWZ1ZlFOQng0TWhiZEtnR0VWVmNlODN2Q3JvQS0zZjdnOGxPdmxqSFVzeF9tS2haVW52TFowV1FWSGxiWkM5MUpxdUhvRnJ2WXhwNW1hb0ozVDA2RUtxdmotemJHNG15cmpIeWhhaFhXLTdaT2dkdnoxQ2RkQ2NCZmY2MEVVT1lramZYOFhDZVlVQ3RrcTFoTHBITWUzQ2d3LW9BWXZNLThqYnpaV0pGU1Q4MnA0X0pJLTlJVG5fMjJNTS1JdVJlSUhqTXVpV2tvdUZmQ2FMX0hRUjNrOElRWjdkR2lHZ2VpTkdUeXk2eUIzaW8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNYVFvTG0tWFdkYjNuQXBSTlM0SF9rSU9zd0wxcUJ3bk5RYVV4a1N6SzNyUl9LN3V4eHJqeUFqaVZ3aVFoQjVLMTBWWWxxVERRMnN5QTF6VmpxenB2Um50RDlYUWtQbjZjRnFuQUJtMk53UFdGUWxVd0taTHg0bXpGeHEwSEgtemxmaE9IZUdyczl5VHNUQjFjOXZBdFY2RkdEUTZPWHZNeHJCU2ZMSHlnb3RSb2FMb1ZQWHp3RWRrWHhLWE5MUTg2OEpILTJESERVNXk5ajJJRVRiRDcwektpU2Q0RGN2Y3VvUkdCczVoR3VGX2lkd2ZaV1VBQkxHQ1VKeGdVTjJlRWxBZ2NNUDA0RW9La0VkY1VRNkJ1cVplU2VMZEwwbjBmQUxaT3pzTk1TNWd4aFJKZEp5b3d3VDJwa2F2UVEwRzJReGVNc3pCZEhWZDB1M1BHNjZjcWpfOWQySTVENm41M0ptOTI4eVdyRzNkWjFLQk9ndXFkRVhsQzVrSVdCbUhidm4tMGdEY2V0eUN0bFlUeWpEcW9Fc3J5YTlwdDF3T1k?oc=5",
       "source": "The Local Europe",
       "date": "Sat, 02 Jan 2027 10:20",
       "published_at": "2027-01-02T10:20:16+00:00",
@@ -1261,14 +1325,6 @@
       "source": "AFP.com",
       "date": "Sat, 02 Jan 2027 10:03",
       "published_at": "2027-01-02T10:03:22+00:00",
-      "category": "Middle East"
-    },
-    {
-      "title": "Statement by President Costa and President von der Leyen on the situation in the Middle East - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelF4VTNJeUczVDg0TG5ySGVIZFhsV0J5YV90d2tyVTM3UGNBZVl0QWtnX1dMbnhGN0tMWG40MG1vNDBHbENrTDBPTzZBdTc5ZjJ3VUtSYzZwQU14VW5fU2Y5bzdmVV96R1Nfc3dLUWVXclNMYXIyQVV4aDZYMTVCNExQNjNVTldqSHlfQ0J5Y2dITkllVkpzeGVzTU1NVnFPS2ZpbUlSMFRXb0pqWThTTXAzUXlFdktjd1haVTZhYlhka1c5SnAyYmMyUjBiWlA5MjRURi1kazZHY1F3MVZ4LXNRSS1hNko1c3YyTjgwWG5NQQ?oc=5",
-      "source": "Council, European Union",
-      "date": "Sat, 02 Jan 2027 10:02",
-      "published_at": "2027-01-02T10:02:33+00:00",
       "category": "Middle East"
     },
     {
@@ -1392,19 +1448,19 @@
       "category": "Business"
     },
     {
-      "title": "Against all odds - The 30 most unlikely league champions in football history - FourFourTwo",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJYOFdfZWZqUjBodlhVV3FuVnRjMExDRl9VRng0RnNOMWNUbWhYWWlKRk05NjVPdzhuazduS0swRXlhX3ZzOEgtdENmTVBtTGphMl94aTRlSVM1U0todDlZc2lESDdhbWw0UlpQSHFKblpZTVZxOFNvZFl6WnpZZ2RRZ05NZFpsa043WGsxS0c2VDJQR29nc21KQ1ZlSG9HNFFYVXhNWk8xU1k?oc=5",
-      "source": "FourFourTwo",
+      "title": "Will Brighton's relentless attack be too much for Man United's makeshift defence? - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjX2JZOEdpdENNN2g0NHFvbVRTb2Q1Tm5qRnRZUTJxclJYck1FRUNjcmM3bHA2ZjdJbks1WUp6X2NtTmo3VlotX2xKOVA4X19fVWJvUHlVdVJRZnpyMmc0VWNOTlc4VENsbzkxSUNHZl8zSF9jbmVxNWhZR1NMaV9TRkN0RnNBWDBSSVZrNFRrb296d2VKSWlfUkh5QUE1dC1yeVc1bVBfbjM5OWlhZktiaGFpdw?oc=5",
+      "source": "DAZN",
       "date": "Sat, 02 Jan 2027 09:00",
       "published_at": "2027-01-02T09:00:00+00:00",
       "category": "Football"
     },
     {
-      "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
-      "source": "Sky Sports",
-      "date": "Sat, 02 Jan 2027 08:58",
-      "published_at": "2027-01-02T08:58:21+00:00",
+      "title": "Against all odds - The 30 most unlikely league champions in football history - FourFourTwo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJYOFdfZWZqUjBodlhVV3FuVnRjMExDRl9VRng0RnNOMWNUbWhYWWlKRk05NjVPdzhuazduS0swRXlhX3ZzOEgtdENmTVBtTGphMl94aTRlSVM1U0todDlZc2lESDdhbWw0UlpQSHFKblpZTVZxOFNvZFl6WnpZZ2RRZ05NZFpsa043WGsxS0c2VDJQR29nc21KQ1ZlSG9HNFFYVXhNWk8xU1k?oc=5",
+      "source": "FourFourTwo",
+      "date": "Sat, 02 Jan 2027 09:00",
+      "published_at": "2027-01-02T09:00:00+00:00",
       "category": "Football"
     },
     {
@@ -1456,6 +1512,14 @@
       "category": "Business"
     },
     {
+      "title": "Transfers News - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZDdhWXU3eThyb3NaWUNHNWJCX0dYRTRic2ZGLTFIYUl4ZUdzYjRqbEM2TWRTUE9ibjJrVS1wWHNVZkFVYklENFR1V1ZZRTFCQWFZZDBMeFItN2xZSndmcnpZRmYyZW04VWdmdnFoSm5Rd3d2X29yOFNWdzZ1UFZXU2E4M0NLYmU4R3ZaZG16T2ZYQmF4T0FIY0ZFQ0g0MzBRN1pHVWxQLTRlTTJiSU5XMktlQ01tZlBNdXlSWDVrbk9qM01QbTJWVURHX2JwRWxnRzkwLTFfYmJIV3hoUVd1X294enRxbWRtcl8zZ2FHeWFSNW5oR2Y0ZEpCTjlFOXkyRzdKakF4ejN6aGFBUE93N0kwX091RVRkeVE2OGdRSnlNWjBmN1RManRBTENIQnZoUDVEVEV3?oc=5",
+      "source": "TNT Sports",
+      "date": "Sat, 02 Jan 2027 08:23",
+      "published_at": "2027-01-02T08:23:00+00:00",
+      "category": "Football"
+    },
+    {
       "title": "\"The whole world is looking for that\": Schalke 04 flop joins Champions League club in record deal - Goal.com",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFV3LTNLTFhhTkxGdkEtNnpOSVVWbkh6Umd5YzZVY0FSNy1mOWNTNkphWkk5eDFLOTFKNkptOGVHQVd1M1poTXNmM2Z4WUExQ0FMM2FwM2V0R1g1Y1FjT3NOelVXblpSRjV2WWt3UHlVYy02V0szenVpVDc3OENYc201SHllckxjRlN3UVJNNnYtZTFac2UzSXRtOEdoNVFSTHp3REhwVmJWMmV4eXBrZlRXdlBneHBRRE01RVZYYlhqM05RRGp5clFFVEN1UUhGT3hLa3FSc2JJWTA?oc=5",
       "source": "Goal.com",
@@ -1470,6 +1534,14 @@
       "date": "Sat, 02 Jan 2027 07:59",
       "published_at": "2027-01-02T07:59:12+00:00",
       "category": "Asia"
+    },
+    {
+      "title": "Everton fans are right to demand more from their team - The Athletic - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUVDUEI4d1djZkhuWk41X3RmSXRpOXJZZUEtbHZGc2htcmlQQXlVQUpvMndNYW5zY2VxMkZSdmwtNTRuUzlES01zMlhMZWI5ejFjQXllWk0zUWpUSFg0MUd6NnZBcUhlV1B0bjIxbGJpVG9XR1lnYWM1QkVZeUlXNC1aWkF4MVRNSVFv?oc=5",
+      "source": "The New York Times",
+      "date": "Sat, 02 Jan 2027 07:42",
+      "published_at": "2027-01-02T07:42:11+00:00",
+      "category": "Football"
     },
     {
       "title": "What Iran strikes mean for world economy - Sky News",
@@ -1488,6 +1560,14 @@
       "category": "Nigeria"
     },
     {
+      "title": "Coventry transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnlTZzRmcHFLcW9RQVJNM29IR0tNVDBDOUFabTNjSGs1U05BSWVqbEs3eVJlN1E4Z1NiMzdUbWFpWVVvc0tETVZmY25heFc4OVgzTGVjMmJnbVhRcHREWXlSVWZyUGhpWTBIQVlPeFpwX2dKclRvS2tNeUpqa0NfV2QzUGNDZmRJZHo4TUR2dm9oejNjakRBR0E2aktfQWJ1TmRQR1VCVTZRYkt3NGJ2eUxCNkJiUVUyN09RMEMzYkppQk93YjhFb29TNmJxWjVualNn?oc=5",
+      "source": "Sky Sports",
+      "date": "Sat, 02 Jan 2027 07:24",
+      "published_at": "2027-01-02T07:24:38+00:00",
+      "category": "Football"
+    },
+    {
       "title": "Explosions seen across Iran amid US-Israeli strikes - Sky News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0JGYkZlWlY4R0ZqWVZ1MGVYM3htQ09FQ3U4YVZxTVh2UllPN3hpOW5xc05FT3pSMlg2MW1lSFZBSTVyX1hGOWxEZGxhUUtTTGE5N1E1N2M5TTFvdGIyZHV3WlhXVlJ3WFdjSTNDSlZOSTQ3MVRJVmo1Zl95WFI3RDh0ZFhiV2dleTZrdjVhdXg?oc=5",
       "source": "Sky News",
@@ -1502,14 +1582,6 @@
       "date": "Sat, 02 Jan 2027 07:23",
       "published_at": "2027-01-02T07:23:46+00:00",
       "category": "Nigeria"
-    },
-    {
-      "title": "Historic 2027 AFCON Headlines Exciting Year for African Football - Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblcyZGxHMk5icHROQ3VaS3M2cTdSckFBU3A1QnptdU1UekVvZnV2cmcteFdpa3ZXVjY0Y2xzd1NjWnFkR01zLVoySGFmS1pKZjhZblNianZYaWlqUk1CbmQ5SllVOFhwNTFlb3ZMYllWLVRJUkxDY0NESnpmMUpvXzRSbU9IXzllVUEycg?oc=5",
-      "source": "Voice of Nigeria",
-      "date": "Sat, 02 Jan 2027 07:08",
-      "published_at": "2027-01-02T07:08:00+00:00",
-      "category": "Football"
     },
     {
       "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky - BBC",
@@ -1622,78 +1694,6 @@
       "date": "Sat, 02 Jan 2027 03:01",
       "published_at": "2027-01-02T03:01:39+00:00",
       "category": "Politics"
-    },
-    {
-      "title": "Turkish exporters look beyond Europe as EU share slips - Hürriyet Daily News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUZrLWEwTXdFdnVkREJlME8tbmNObGJjRGkxZTBpaEwtcUVRZksyeENwUk5wVnVzM3plNnZUc3g5NHJ3d2phZjVSSFF5ZXYwdlJoeTFaS0dyZUpDSUZyTUU2cV92OHJEMTZTX3FQekpPUjhWRmMwcW10azZQejlEY0VLa051SGt2ZHhfWmY1MDlOZG1DVWgxMXpoQQ?oc=5",
-      "source": "Hürriyet Daily News",
-      "date": "Sat, 02 Jan 2027 03:00",
-      "published_at": "2027-01-02T03:00:39+00:00",
-      "category": "Europe"
-    },
-    {
-      "title": "Premier League 2026-27 table and standings · SNA - Sport News Africa",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eHRnMG1LazgyeXo0a2FwVml5SXpMeWh4eHM5WDd2bEUtMjdiSi1BMEUwUnBRRGx5TXpKQnJ5RWdmSldPcjJYSzNnUEswaFNoeEE1ZFZiTVl0R09nWTI0TTg1TnlXYWZCWUZIRWdR?oc=5",
-      "source": "Sport News Africa",
-      "date": "Sat, 02 Jan 2027 03:00",
-      "published_at": "2027-01-02T03:00:21+00:00",
-      "category": "Africa"
-    },
-    {
-      "title": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales - CAFOnline.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMW11dmVsTE1qemFTMGVXX1liWEE3Z3NXWTNneEF5bTN2eFRIVHZra1RLNjN4ZUdIa3dwRTFiQUdrOHN1eW9BY0lIS3RWWDlrVE1YNlo3MDdxc1pkcE5SVHdXYzJzZ3NsQndjVnhscENQSDBfekJzbEFCOGY0Q0RRczNZWUVZYTB1V2lySVIzRFQtMldnc2hfSnQ4WDFJWG5VOS1OZmREUFY2eDliT2lDYl8tZmRIXzlramgzcXZzN2ljMmRVZ1VZMDI3REd2LThE?oc=5",
-      "source": "CAFOnline.com",
-      "date": "Sat, 02 Jan 2027 02:33",
-      "published_at": "2027-01-02T02:33:54+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "When is the Champions League draw? - Manchester United",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2NZMk5RSURpcmlaZ2Y3ME1SWHk4UVhEaXFGWklhS2ZiWW9uMWZxakY0ZHV3WWtPMENFdTNpRGRRWmFVV25selFmcnBmZFpKSWYtbG40dUV5eEo4YVpnVEo5NHg2WXRkeC1YUVM5S0Vib3JLXzVZZHFsS2V2bENqVDI4V0tncDNqLWVaVTRn?oc=5",
-      "source": "Manchester United",
-      "date": "Sat, 02 Jan 2027 02:28",
-      "published_at": "2027-01-02T02:28:34+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Former Premier League star warns over City punishment: mass exodus of players and we will become like Germany - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOHFnZGNCVXU4cjlMTTNKMTJUNGRPeE1WM2Y4YnJqdTBsc2RaaDVsVldmaS1GNnliMklKYWwxZDNCaVF0NzJ6UEIza0JwVFlRa2tmeHlsaXAxUDVycjNkMkRhU2V3RFJiNElmRDJGaVNNcEZYY1RYUlNPTVpydmF2SGVzWHFVaTBtWkZRZ1oxVlRjRkNOeHdVU3VITjB5QkltaXJNa1U4MFEwS0lyYXhYeGFoekVpRzVnbVEyUFdYX200YkV6S0psMDJtekVsMTRPWXAxOWFLMmFUWnM2cHNKM1FOSTBnQzEtSzhreTRn?oc=5",
-      "source": "Goal.com",
-      "date": "Sat, 02 Jan 2027 02:10",
-      "published_at": "2027-01-02T02:10:09+00:00",
-      "category": "Germany"
-    },
-    {
-      "title": "Miranda Cosgrove’s Dating History: All the Celebrities She’s Been Linked to Over the Years - Just Jared",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDQ0bF9xNDcwZDNfYi1hN2daVWpVWDdlU3JfM2VvWTJUTzM2VzY3UXRoUGFtWHJYMW1xX1Uxek5Mc1NZc1JjbDZFQVV4Vk8wZnNoV3BzR1hFLUthMWJvOWhXNnZJekhrWHMtWjlfVWdTdTE2Ump6STBhcVRQaDJfN2phWTNod3FteW1reGVKemc3bm51aU9RSFVFSDdFQ3RIcnBsVmNyYk9lU3hCNk10eGpwYjlaSkdIOWFpY0dxWmZ1QnM?oc=5",
-      "source": "Just Jared",
-      "date": "Sat, 02 Jan 2027 02:00",
-      "published_at": "2027-01-02T02:00:23+00:00",
-      "category": "Entertainment"
-    },
-    {
-      "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PZDd4Sm1kSk9acmRmTWNmejcwUWFqUVZWbG5URV9RU2FDOU1iZ3N0SUZYQkFKMlgzS0E1YXlsbVEwUXNicXNocVZjMzZXX1ZlQlhpZ2NWS2pzaXhEdkhB?oc=5",
-      "source": "WSJ",
-      "date": "Sat, 02 Jan 2027 02:00",
-      "published_at": "2027-01-02T02:00:00+00:00",
-      "category": "America"
-    },
-    {
-      "title": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tLUpfd3h4SFAwU2JqRXBPWUFCTHdoNDBmX3RiM2RPNUNGcXQzSlNUaE8xdzZNRzFNZGpreGRBSkZrMHQ5VEtORXBtNDlDaXB5MjFnR2s5aVhrQ3oxX21CRkZaQQ?oc=5",
-      "source": "BBC",
-      "date": "Sat, 02 Jan 2027 00:37",
-      "published_at": "2027-01-02T00:37:26+00:00",
-      "category": "Football"
-    },
-    {
-      "title": "Evangeline Lilly Announces Divorce from Partner Norman Kali After 16 Years Together - Just Jared",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVl9RamxIRUNrVWlnOFIyQjRpU1ZxUzdlMUE3bVRrOUhLQU9QcmpvS1E1NVJXN1paN1RDT0hBeWc4VzVLV2h0OTh2UDVOaVN1NnV1YW8wRHlucDhEUV9NNWVKSTVnY3RueHhwVU9NMUJieTNMU1dQdkl4OWJ2Sm14QWVUWFQ2ME9TQU5lMEc0bVBHNEZxZ1JpcWpFTjAyS2dYZVVpQXZVVzdCdkM3WHN3dVlieW9vTVNTbGZaUVVB?oc=5",
-      "source": "Just Jared",
-      "date": "Fri, 01 Jan 2027 23:08",
-      "published_at": "2027-01-01T23:08:20+00:00",
-      "category": "Entertainment"
     }
   ],
   "jobs": [
